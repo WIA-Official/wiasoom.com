@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-პირველი 5-in-1 სერვერის ოპერაციების პლატფორმა</strong></p>
 <p align="center">
 SSH ტერმინალი + AI აგენტი + კოდის რედაქტორი + SFTP + მონიტორინგი<br>
-ყველაფერი ერთ აპლიკაციაში. უფასო. ღია წყარო. 254 ენა.
+ყველაფერი ერთ აპლიკაციაში. უფასო გეგმა ხელმისაწვდომია. 88 ენა.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH ტერმინალი + AI აგენტი + კოდის რე
 <p align="center"><em>SUI (Soom User Interface) — შეიტანეთ სიცოცხლე, AI ცოცხლდება.</em></p>
 
 <p align="center">
-  <a href="#download">ჩამოტვირთვა</a> · <a href="https://wiasoom.com">ვებსაიტი</a> · <a href="#-whats-never-been-done-before">რა არის ახალი</a> · <a href="#features">მახასიათებლები</a> · <a href="#pricing">ფასები</a>
+  <a href="#download">ჩამოტვირთვა</a> · <a href="https://wiasoom.com">ვებსაიტი</a> · <a href="#-რით-გამოირჩევა">რა არის ახალი</a> · <a href="#features">მახასიათებლები</a> · <a href="#pricing">ფასები</a>
 </p>
 
 <p align="center">
   🌐 <strong>წაიკითხეთ თქვენს ენაზე:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ყველა 255 ენა →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ყველა 87 ენა →</a>
 </p>
 
 ---
 
-## 🔥 რა არასოდეს ყოფილა გაკეთებული
+## 🔥 რით გამოირჩევა
 
-### 1. გამოსახულების, ფაილის და ვიდეოს ატვირთვა SSH ტერმინალში — მსოფლიოს პირველი
+### 1. გამოსახულების, ფაილის და ვიდეოს ატვირთვა SSH ტერმინალში
 
-ამაზე უკეთესი CLI კლიენტი არ არსებობს. ჩვენ შევქმნეთ ეს.
+აჩვენეთ AI-ს ის, რასაც თქვენ ხედავთ — პირდაპირ ტერმინალიდან.
 
 შეცდომის სკრინშოტი ჩასვით თქვენს SSH ტერმინალში. გადაიტანეთ ლოგ ფაილი. ჩამოაგდეთ წარუმატებელი განთავსების ვიდეო. AI ხედავს ამას, ანალიზებს და გეუბნებათ, რა არის არასწორი — ყველაფერი ტერმინალის სესიაში.
 
@@ -43,7 +43,7 @@ SSH ტერმინალი + AI აგენტი + კოდის რე
 - **ვიდეოს კლავიატურის ჩაწერა** — ffmpeg ანალიზებს ვიდეოს თითოეულ ჩარჩოზე
 - **ყველა 3 AI პროვაიდერი** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ამ ფუნქციას არასოდეს ჰქონია ადგილი ნებისმიერ ტერმინალ კლიენტში — არსად.
+ფაილების წინასწარ სერვერიდან კოპირება საჭირო არ არის — ყველაფერი ტერმინალის სესიაში ხდება.
 
 ### 2. AI არენა — მრავალ აგენტიანი ბრძოლა
 
@@ -72,9 +72,9 @@ WIA SOOM-ის AI აგენტი აღმოაჩენს პრობ�
 | Postman / Bruno | ჩაშენებული API კლიენტი (REST/GraphQL/WS) | **უფასო** |
 | crontab.guru / Doppler | ვიზუალური ქრონ რედაქტორი + .env მენეჯერი | **უფასო** |
 
-### 5. ეს README არსებობს 255 ვერსიაში
+### 5. ეს README არსებობს 87 ვერსიაში
 
-254 ენა + ბრაილი. მათ შორის ადგილობრივი და უმცირესობის ენები. რადგან ყოველი პროგრამისტი დედამიწაზე იმსახურებს, რომ წაიკითხოს თავისი ინსტრუმენტების შესახებ თავის ენაზე.
+86 ენა + ბრაილი. მათ შორის ადგილობრივი და უმცირესობის ენები. რადგან ყოველი პროგრამისტი დედამიწაზე იმსახურებს, რომ წაიკითხოს თავისი ინსტრუმენტების შესახებ თავის ენაზე.
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM-ის AI აგენტი აღმოაჩენს პრობ�
 
 **ხმის ინტერფეისი** — ბრძანებების თქმაც, პასუხების მოსმენა. ხელების გარეშე სერვერის მართვა.
 
-### მრავალმხრივი ატვირთვა (მსოფლიოში პირველი CLI-ში)
+### მრავალმხრივი ატვირთვა ტერმინალში
 
 გამოსახულებების ჩასმა, ფაილების გადატანა, ვიდეოების ჩამოგდება — პირდაპირ თქვენს SSH ტერმინალის სესიაში. AI ანალიზებს ყველაფერს: შეცდომის სკრინშოტები, კონფიგურაციის ფაილები, განთავსების ვიდეოები, არქიტექტურის დიაგრამები.
 
@@ -163,7 +163,7 @@ WIA SOOM-ის AI აგენტი აღმოაჩენს პრობ�
 
 ### ყველასთვის
 
-**254 ენა** — ყველა ენა, ყველა სკრიპტი, RTL მხარდაჭერა. არანაირი საზღვრები.
+**88 ენა** — ყველა ენა, ყველა სკრიპტი, RTL მხარდაჭერა. არანაირი საზღვრები.
 
 **სრული ხელმისაწვდომობა** — ეკრანის მკითხველი (ARIA), ბრაილის ტერმინალის გამოსავალი, მაღალი კონტრასტის რეჟიმი, ხმის ბრძანებები, კლავიატურის ნავიგაცია, შრიფტის ზომის რეგულირება.
 
@@ -189,11 +189,11 @@ AI-მ უპასუხა: *"დიახ, მე შემიძლია �
 
 AI-მ უპასუხა: *"დიახ, მე შემიძლია გამოსახულებების კითხვა! რა გჭირდებათ?"*
 
-ეს ორი კითხვა, რომელიც ჩემს აპლიკაციაში დაისვა იმ ადამიანმა, ვინც არ იცოდა, რა იყო "შეუძლებელი" CLI ტერმინალში, გახდა მსოფლიოს პირველი SSH ტერმინალი გამოსახულების ატვირთვით.
+ეს ორი კითხვა, რომელიც ჩემს აპლიკაციაში დაისვა იმ ადამიანმა, ვინც არ იცოდა, რა იყო "შეუძლებელი" CLI ტერმინალში, გახდა SSH ტერმინალი, რომელშიც შეგიძლიათ გადაათრიოთ გამოსახულებები, ფაილები და ვიდეო.
 
-7 დღის შემდეგ: 67,000+ კოდის ხაზები. 59 პლაგინი. 254 ენა. AI არენა. თვითმკურნალობის აგენტები.
+7 დღის შემდეგ: 67,000+ კოდის ხაზები. 59 პლაგინი. 88 ენა. AI არენა. თვითმკურნალობის აგენტები.
 
-გამოცდილი პროგრამისტები ამას არასოდეს შექმნიდნენ — რადგან "იცოდნენ", რომ გამოსახულებები არ მუშაობს CLI ტერმინალებში. მე არ ვიცოდი ეს. ამიტომ უბრალოდ ვკითხე.
+მე არ ვიცოდი, რომ გამოსახულებები CLI ტერმინალში არ უნდა მუშაობდეს. ამიტომ უბრალოდ ვკითხე.
 
 > *მზადება 2 წელი გაგრძელდა. მშენებლობა 1 კვირა.*
 > *მშრალი ხე 2 წელი იყო დაგროვილი. 1 წამში გაწვავდა.*
@@ -220,7 +220,7 @@ AI-მ უპასუხა: *"დიახ, მე შემიძლია �
 | SSH + SFTP + რედაქტორი | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | მრავალმხრივი ატვირთვა | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (უსასრულო) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 ენა | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 ენა | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ხელმისაწვდომობა | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI აგენტი / ავტომატური დასრულება | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | არენა / საბჭო | 33 ტესტირება | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## წვლილი
 
-ჩვენ ვიღებთ წვლილს! იხილეთ [CONTRIBUTING.md](CONTRIBUTING.md) სახელმძღვანელოებისთვის.
+WIA SOOM არის საკუთრებითი (proprietary) პროგრამული უზრუნველყოფა. შეცდომების შესახებ შეტყობინებები და ფუნქციების მოთხოვნები მისასალმებელია — იხილეთ [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

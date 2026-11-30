@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Эхлэгч 5-in-1 Серверийн Үйлдлийн Платформ</strong></p>
 <p align="center">
 SSH Терминал + AI Агент + Код Засварлагч + SFTP + Хяналт<br>
-Бүх зүйл нэг програмд. Үнэгүй. Нээлттэй Эх Код. 254 Хэл.
+Бүх зүйл нэг програмд. Үнэгүй төлөвлөгөөтэй. 88 Хэл.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Хэл">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Хэл">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Плагин">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Лиценз">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Платформ">
@@ -20,21 +20,21 @@ SSH Терминал + AI Агент + Код Засварлагч + SFTP + Хя
 <p align="center"><em>SUI (Soom Хэрэглэгчийн Интерфейс) — Амьсгалаа авчир, AI амилна.</em></p>
 
 <p align="center">
-  <a href="#download">Татаж авах</a> · <a href="https://wiasoom.com">Вэбсайт</a> · <a href="#-whats-never-been-done-before">Шинэ зүйлс</a> · <a href="#features">Онцлог</a> · <a href="#pricing">Үнэ</a>
+  <a href="#download">Татаж авах</a> · <a href="https://wiasoom.com">Вэбсайт</a> · <a href="#-юугаараа-ялгаатай-вэ">Шинэ зүйлс</a> · <a href="#features">Онцлог</a> · <a href="#pricing">Үнэ</a>
 </p>
 
 <p align="center">
   🌐 <strong>Таны хэлээр унших:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Бүх 255 Хэл →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Бүх 87 Хэл →</a>
 </p>
 
 ---
 
-## 🔥 Шинэ зүйлс
+## 🔥 Юугаараа ялгаатай вэ
 
-### 1. SSH Терминалд Зураг, Файл & Видео Ачаалах — Дэлхийн Анхдагч
+### 1. SSH Терминалд Зураг, Файл & Видео Ачаалах
 
-Дэлхий дээрх ямар ч CLI клиент үүнийг хийх боломжийг олгодоггүй. Бид үүнийг бүтээсэн.
+AI-д өөрийн харж буй зүйлийг үзүүл — шууд терминалаасаа.
 
 Алдаа гарсан дэлгэцийн зураглалыг SSH терминалдаа наана. Лог файлыг чирнэ. Амжилтгүй байршуулалтын видео хаяна. AI үүнийг харж, шинжилж, юу буруу байгааг танд хэлнэ — бүгд терминалын сессийн дотор.
 
@@ -43,7 +43,7 @@ SSH Терминал + AI Агент + Код Засварлагч + SFTP + Хя
 - **Видеоны түлхүүр фреймийн олборлолт** — ffmpeg видео бүрийн фреймийг шинжилнэ
 - **Бүх 3 AI ханган нийлүүлэгч** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Энэ онцлог нь ямар ч терминал клиентэд хэзээ ч байгаагүй — хаана ч.
+Эхлээд файлуудыг серверээс хуулах шаардлагагүй — бүх зүйл терминалын сессийн дотор явагдана.
 
 ### 2. AI Арена — Олон Агентын Тэмцээн
 
@@ -72,9 +72,9 @@ WIA SOOM-ийн AI агент асуудлыг илрүүлж, үндсэн ша
 | Postman / Bruno | Вэб API клиент (REST/GraphQL/WS) | **Үнэгүй** |
 | crontab.guru / Doppler | Визуал cron засварлагч + .env менежер | **Үнэгүй** |
 
-### 5. Энэ README 255 Хувилбартай
+### 5. Энэ README 87 Хувилбартай
 
-254 хэл + Брайль. Орон нутгийн болон цөөнхийн хэлүүдийг багтаасан. Учир нь дэлхий дээрх бүх хөгжүүлэгчид өөрсдийн хэлээрээ хэрэгслээ унших эрхтэй.
+86 хэл + Брайль. Орон нутгийн болон цөөнхийн хэлүүдийг багтаасан. Учир нь дэлхий дээрх бүх хөгжүүлэгчид өөрсдийн хэлээрээ хэрэгслээ унших эрхтэй.
 
 ---
 
@@ -126,7 +126,7 @@ WIA SOOM-ийн AI агент асуудлыг илрүүлж, үндсэн ша
 
 **Дууны Интерфейс** — Командыг ярина, хариуг сонсох. Гаргүй серверийн менежмент.
 
-### Олон Модал Ачаалалт (CLI-д Дэлхийн Анхдагч)
+### Олон Модал Ачаалалт (Терминалд)
 
 Зургийг наана, файлыг чирж, видеог хаяна — шууд SSH терминалын сессид. AI бүх зүйлийг шинжилнэ: алдааны дэлгэцийн зураг, тохиргооны файлууд, байршуулалтын видеонууд, архитектурын диаграммууд.
 
@@ -162,7 +162,7 @@ WIA SOOM-ийн AI агент асуудлыг илрүүлж, үндсэн ша
 
 ### Бүгдэд
 
-**254 Хэл** — Бүх хэл, бүх бичиг, RTL дэмжлэг. Хил хязгааргүй.
+**88 Хэл** — Бүх хэл, бүх бичиг, RTL дэмжлэг. Хил хязгааргүй.
 
 **Бүрэн Хандалт** — Дэлгэц уншигч (ARIA), брайль терминалын гаралт, өндөр контрастын горим, дууны командыг, түлхүүрийн навигаци, фонтын хэмжээ тохируулах.
 
@@ -188,11 +188,11 @@ AI хариулав: *"Тийм, би ярих чадвартай. Чи нада
 
 AI хариулав: *"Тийм, би зургийг уншиж чадна! Чи юу хэрэгтэй вэ?"*
 
-Эдгээр хоёр асуулт, миний өөрийн програмд "CLI терминалд юу "боломжгүй" болохыг мэдээгүй хүн асуусан, дэлхийн анхны SSH терминалын зураг ачаалах боломжийг олгосон.
+Эдгээр хоёр асуулт, миний өөрийн програмд "CLI терминалд юу "боломжгүй" болохыг мэдээгүй хүн асуусан, зураг, файл, видеог чирж оруулах боломжтой SSH терминал болгосон.
 
-7 хоногийн дараа: 67,000+ кодын мөр. 59 плагин. 254 хэл. AI Арена. Өөрийгөө эмчлэх агентууд.
+7 хоногийн дараа: 67,000+ кодын мөр. 59 плагин. 88 хэл. AI Арена. Өөрийгөө эмчлэх агентууд.
 
-Туршлагатай хөгжүүлэгчид үүнийг хэзээ ч бүтээж байгаагүй — учир нь тэд "зургийг CLI терминалд ажилладаггүй" гэж "мэдэж" байсан. Би үүнийг мэдээгүй. Тиймээс би зүгээр л асуусан.
+Зураг CLI терминалд ажиллах ёсгүй гэдгийг би мэдээгүй. Тиймээс би зүгээр л асуусан.
 
 > *Бэлтгэл 2 жил зарцуулсан. Бүтээн байгуулалт 1 долоо хоног зарцуулсан.*
 > *Хуурай мод 2 жил хураагдсан. 1 секундын дотор гал авсан.*
@@ -219,7 +219,7 @@ AI хариулав: *"Тийм, би зургийг уншиж чадна! Чи
 | SSH + SFTP + Засварлагч | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Олон Модал Ачаалалт | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (хязгааргүй) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Хэл | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Хэл | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Хандалт | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Агент / Автомат дүүргэлт | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Арена / Зөвлөл | 33 туршилт | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Оролцох
 
-Бид оролцохыг угтан авна! [CONTRIBUTING.md](CONTRIBUTING.md) -д зааварчилгааг харна уу.
+WIA SOOM нь өмчийн (proprietary) програм хангамж юм. Алдааны мэдээлэл болон шинэ онцлогийн хүсэлтийг угтан авна — [CONTRIBUTING.md](CONTRIBUTING.md)-г үзнэ үү.
 
 ---
 

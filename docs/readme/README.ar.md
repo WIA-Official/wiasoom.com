@@ -6,12 +6,12 @@
 <p align="center"><strong>منصة عمليات الخادم 5 في 1 مع التركيز على الذكاء الاصطناعي</strong></p>
 <p align="center">
 طرفية SSH + وكيل AI + محرر كود + SFTP + قابلية المراقبة<br>
-كل ذلك في تطبيق واحد. مجاني. مفتوح المصدر. 254 لغة.
+كل ذلك في تطبيق واحد. خطة مجانية متاحة. 88 لغة.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@
 <p align="center"><em>SUI (واجهة مستخدم سووم) — أضف الحياة، ويبدأ الذكاء الاصطناعي في الظهور.</em></p>
 
 <p align="center">
-  <a href="#download">تنزيل</a> · <a href="https://wiasoom.com">الموقع الإلكتروني</a> · <a href="#-whats-never-been-done-before">ما هو جديد</a> · <a href="#features">الميزات</a> · <a href="#pricing">التسعير</a>
+  <a href="#download">تنزيل</a> · <a href="https://wiasoom.com">الموقع الإلكتروني</a> · <a href="#-ما-الذي-يميّزه">ما هو جديد</a> · <a href="#features">الميزات</a> · <a href="#pricing">التسعير</a>
 </p>
 
 <p align="center">
   🌐 <strong>اقرأ بلغتك:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (برايل)</a> · <a href="docs/readme/">جميع اللغات الـ 255 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (برايل)</a> · <a href="docs/readme/">جميع اللغات الـ 90 →</a>
 </p>
 
 ---
 
-## 🔥 ما لم يتم القيام به من قبل
+## 🔥 ما الذي يميّزه
 
-### 1. تحميل الصور والملفات والفيديو في طرفية SSH — الأولى في العالم
+### 1. تحميل الصور والملفات والفيديو في طرفية SSH
 
-لا يوجد عميل CLI على وجه الأرض يتيح لك القيام بذلك. لقد بنيناها.
+أرِ الذكاء الاصطناعي ما تراه أنت — مباشرة من الطرفية.
 
 الصق لقطة شاشة لخطأ في طرفية SSH الخاصة بك. اسحب ملف سجل. أضف فيديو لنشر فاشل. يرى الذكاء الاصطناعي ذلك، ويحلله، ويخبرك ما الخطأ — كل ذلك داخل جلسة الطرفية.
 
@@ -43,7 +43,7 @@
 - **استخراج الإطارات الرئيسية من الفيديو** — ffmpeg يحلل الفيديو إطارًا بإطار
 - **جميع مزودي الذكاء الاصطناعي الثلاثة** — GPT-4o Vision، Gemini Vision، Claude Vision
 
-لم توجد هذه الميزة في أي عميل طرفية — في أي مكان.
+لا حاجة لنسخ الملفات من الخادم أولًا — كل شيء يتم داخل جلسة الطرفية.
 
 ### 2. ساحة الذكاء الاصطناعي — معركة متعددة الوكلاء
 
@@ -72,9 +72,9 @@
 | Postman / Bruno | عميل API مدمج (REST/GraphQL/WS) | **مجاني** |
 | crontab.guru / Doppler | محرر كرون بصري + مدير .env | **مجاني** |
 
-### 5. هذا README موجود في 255 نسخة
+### 5. هذا README موجود في 87 نسخة
 
-254 لغة + برايل. بما في ذلك اللغات الأصلية والأقليات. لأن كل مطور على وجه الأرض يستحق أن يقرأ عن أدواته بلغته الخاصة.
+86 لغة + برايل. بما في ذلك اللغات الأصلية والأقليات. لأن كل مطور على وجه الأرض يستحق أن يقرأ عن أدواته بلغته الخاصة.
 
 ---
 
@@ -127,7 +127,7 @@
 
 **واجهة صوتية** — تحدث بالأوامر، واستمع إلى الردود. إدارة الخادم بدون استخدام اليدين.
 
-### تحميل متعدد الأوضاع (الأولى في العالم في CLI)
+### تحميل متعدد الأوضاع في الطرفية
 
 الصق الصور، اسحب الملفات، أضف الفيديوهات — مباشرة إلى جلسة طرفية SSH الخاصة بك. يحلل الذكاء الاصطناعي كل شيء: لقطات شاشة للأخطاء، ملفات التكوين، فيديوهات النشر، مخططات الهندسة.
 
@@ -163,7 +163,7 @@
 
 ### للجميع
 
-**254 لغة** — كل لغة، كل نص، دعم RTL. لا حدود.
+**88 لغة** — كل لغة، كل نص، دعم RTL. لا حدود.
 
 **إمكانية الوصول الكاملة** — قارئ الشاشة (ARIA)، مخرجات طرفية برايل، وضع التباين العالي، الأوامر الصوتية، التنقل عبر لوحة المفاتيح، ضبط حجم الخط.
 
@@ -189,11 +189,11 @@
 
 رد الذكاء الاصطناعي: *"نعم، يمكنني قراءة الصور! ماذا تحتاج؟"*
 
-هذان السؤالان، اللذان تم طرحهما داخل تطبيقي الخاص من قبل شخص لم يكن يعرف ما هو "المستحيل" في طرفية CLI، أصبحا أول طرفية SSH في العالم مع تحميل الصور.
+هذان السؤالان، اللذان تم طرحهما داخل تطبيقي الخاص من قبل شخص لم يكن يعرف ما هو "المستحيل" في طرفية CLI، أصبحا طرفية SSH يمكنك سحب الصور والملفات والفيديو وإفلاتها فيها.
 
-بعد 7 أيام: أكثر من 67,000 سطر من الكود. 59 ملحقًا. 254 لغة. ساحة الذكاء الاصطناعي. وكلاء قادرون على الشفاء الذاتي.
+بعد 7 أيام: أكثر من 67,000 سطر من الكود. 59 ملحقًا. 88 لغة. ساحة الذكاء الاصطناعي. وكلاء قادرون على الشفاء الذاتي.
 
-لم يبني المطورون ذوو الخبرة هذا — لأنهم "عرفوا" أن الصور لا تعمل في طرفيات CLI. لم أكن أعرف ذلك. لذلك سألت فقط.
+لم أكن أعرف أن الصور لا يُفترض أن تعمل في طرفية CLI. لذلك سألت فقط.
 
 > *استغرق التحضير عامين. استغرق البناء أسبوعًا واحدًا.*
 > *تم تكديس الخشب الجاف لمدة عامين. اشتعلت النار في ثانية واحدة.*
@@ -220,7 +220,7 @@
 | SSH + SFTP + محرر | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | تحميل متعدد الأوضاع | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (غير محدود) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 لغة | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 لغة | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | إمكانية الوصول | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | وكيل الذكاء الاصطناعي / الإكمال التلقائي | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ساحة / مجلس | 33 تجربة | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · محرر موناكو · ssh2 
 
 ## المساهمة
 
-نرحب بالمساهمات! راجع [CONTRIBUTING.md](CONTRIBUTING.md) للحصول على الإرشادات.
+WIA SOOM برنامج مملوك (غير مفتوح المصدر). نرحب ببلاغات الأخطاء وطلبات الميزات — راجع [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

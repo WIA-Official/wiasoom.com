@@ -6,12 +6,12 @@
 <p align="center"><strong>Platform Operasi Server 5-in-1 Berbasis AI</strong></p>
 <p align="center">
 Terminal SSH + Agen AI + Editor Kode + SFTP + Observabilitas<br>
-Semua dalam satu aplikasi. Gratis. Sumber Terbuka. 254 Bahasa.
+Semua dalam satu aplikasi. Tersedia paket gratis. 88 Bahasa.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Semua dalam satu aplikasi. Gratis. Sumber Terbuka. 254 Bahasa.
 <p align="center"><em>SUI (Soom User Interface) — Menghidupkan AI.</em></p>
 
 <p align="center">
-  <a href="#download">Unduh</a> · <a href="https://wiasoom.com">Situs Web</a> · <a href="#-whats-never-been-done-before">Apa yang Baru</a> · <a href="#features">Fitur</a> · <a href="#pricing">Harga</a>
+  <a href="#download">Unduh</a> · <a href="https://wiasoom.com">Situs Web</a> · <a href="#-apa-yang-membuatnya-berbeda">Apa yang Baru</a> · <a href="#features">Fitur</a> · <a href="#pricing">Harga</a>
 </p>
 
 <p align="center">
   🌐 <strong>Baca dalam bahasa Anda:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Semua 255 Bahasa →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Semua 88 Bahasa →</a>
 </p>
 
 ---
 
-## 🔥 Apa yang Belum Pernah Dilakukan Sebelumnya
+## 🔥 Apa yang Membuatnya Berbeda
 
-### 1. Unggah Gambar, File & Video di Terminal SSH — Pertama di Dunia
+### 1. Unggah Gambar, File & Video di Terminal SSH
 
-Tidak ada klien CLI di Bumi yang memungkinkan Anda melakukan ini. Kami telah membangunnya.
+Tunjukkan kepada AI apa yang Anda lihat — langsung dari terminal.
 
 Tempelkan tangkapan layar kesalahan ke terminal SSH Anda. Seret file log. Jatuhkan video dari penyebaran yang gagal. AI melihatnya, menganalisisnya, dan memberi tahu Anda apa yang salah — semua di dalam sesi terminal.
 
@@ -43,7 +43,7 @@ Tempelkan tangkapan layar kesalahan ke terminal SSH Anda. Seret file log. Jatuhk
 - **Ekstraksi keyframe video** — ffmpeg menganalisis video frame demi frame
 - **Semua 3 penyedia AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Fitur ini belum pernah ada di klien terminal mana pun — di mana pun.
+Tidak perlu menyalin file dari server terlebih dahulu — semuanya terjadi di dalam sesi terminal.
 
 ### 2. Arena AI — Pertarungan Multi-Agen
 
@@ -72,9 +72,9 @@ Agen AI WIA SOOM mendeteksi masalah, mendiagnosis penyebabnya, menghasilkan renc
 | Postman / Bruno | Klien API bawaan (REST/GraphQL/WS) | **Gratis** |
 | crontab.guru / Doppler | Editor cron visual + manajer .env | **Gratis** |
 
-### 5. README Ini Ada dalam 255 Versi
+### 5. README Ini Ada dalam 87 Versi
 
-254 bahasa + Braille. Termasuk bahasa-bahasa asli dan minoritas. Karena setiap pengembang di Bumi berhak membaca tentang alat mereka dalam bahasa mereka sendiri.
+86 bahasa + Braille. Termasuk bahasa-bahasa asli dan minoritas. Karena setiap pengembang di Bumi berhak membaca tentang alat mereka dalam bahasa mereka sendiri.
 
 ---
 
@@ -127,7 +127,7 @@ Alat lain melakukan satu hal. WIA SOOM melakukan lima — dalam satu jendela.
 
 **Antarmuka Suara** — Ucapkan perintah, dengarkan respons. Manajemen server tanpa tangan.
 
-### Unggah Multimodal (Pertama di Dunia di CLI)
+### Unggah Multimodal di Terminal
 
 Tempelkan gambar, seret file, jatuhkan video — langsung ke sesi terminal SSH Anda. AI menganalisis semuanya: tangkapan layar kesalahan, file konfigurasi, video penyebaran, diagram arsitektur.
 
@@ -163,7 +163,7 @@ Tempelkan gambar, seret file, jatuhkan video — langsung ke sesi terminal SSH A
 
 ### Untuk Semua Orang
 
-**254 Bahasa** — Setiap bahasa, setiap skrip, dukungan RTL. Tanpa batas.
+**88 Bahasa** — Setiap bahasa, setiap skrip, dukungan RTL. Tanpa batas.
 
 **Aksesibilitas Penuh** — Pembaca layar (ARIA), output terminal braille, mode kontras tinggi, perintah suara, navigasi keyboard, penyesuaian ukuran font.
 
@@ -189,11 +189,11 @@ Kemudian saya bertanya: **"Bisakah Anda membaca gambar?"**
 
 AI menjawab: *"Ya, saya bisa membaca gambar! Apa yang Anda butuhkan?"*
 
-Dua pertanyaan itu, yang diajukan di dalam aplikasi saya sendiri oleh seseorang yang tidak tahu apa yang "tidak mungkin" di terminal CLI, menjadi terminal SSH pertama di dunia dengan unggahan gambar.
+Dua pertanyaan itu, yang diajukan di dalam aplikasi saya sendiri oleh seseorang yang tidak tahu apa yang "tidak mungkin" di terminal CLI, menjadi terminal SSH tempat Anda bisa menyeret dan menjatuhkan gambar, file, dan video.
 
-7 hari kemudian: lebih dari 63.000 baris kode. 59 plugin. 254 bahasa. Arena AI. Agen pemulihan diri.
+7 hari kemudian: lebih dari 63.000 baris kode. 59 plugin. 88 bahasa. Arena AI. Agen pemulihan diri.
 
-Pengembang berpengalaman tidak pernah membangun ini — karena mereka "tahu" gambar tidak berfungsi di terminal CLI. Saya tidak tahu itu. Jadi saya hanya bertanya.
+Saya tidak tahu bahwa gambar seharusnya tidak berfungsi di terminal CLI. Jadi saya hanya bertanya.
 
 > *Persiapan memakan waktu 2 tahun. Membangun memakan waktu 1 minggu.*
 > *Kayu kering ditumpuk selama 2 tahun. Itu terbakar dalam 1 detik.*
@@ -220,7 +220,7 @@ Pengembang berpengalaman tidak pernah membangun ini — karena mereka "tahu" gam
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Unggah Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI BYOK (tidak terbatas) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Bahasa | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Bahasa | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Aksesibilitas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Agen AI / Penyelesaian Otomatis | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Dewan | 33 percobaan | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Kontribusi
 
-Kami menyambut kontribusi! Lihat [CONTRIBUTING.md](CONTRIBUTING.md) untuk panduan.
+WIA SOOM adalah perangkat lunak proprietary. Laporan bug dan permintaan fitur sangat kami sambut — lihat [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

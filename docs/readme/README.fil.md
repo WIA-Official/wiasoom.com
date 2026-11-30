@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Lahat sa isang app. Libre. Open Source. 254 Wika.
+Lahat sa isang app. May libreng plano. 88 Wika.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Lahat sa isang app. Libre. Open Source. 254 Wika.
 <p align="center"><em>SUI (Soom User Interface) — Pumapasok ang buhay, nagiging buhay ang AI.</em></p>
 
 <p align="center">
-  <a href="#download">I-download</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-whats-never-been-done-before">Ano ang Bago</a> · <a href="#features">Mga Tampok</a> · <a href="#pricing">Pagpepresyo</a>
+  <a href="#download">I-download</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-ano-ang-nagpapaiba-dito">Ano ang Bago</a> · <a href="#features">Mga Tampok</a> · <a href="#pricing">Pagpepresyo</a>
 </p>
 
 <p align="center">
   🌐 <strong>Basahin sa iyong wika:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Lahat ng 255 Wika →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Lahat ng 90 Wika →</a>
 </p>
 
 ---
 
-## 🔥 Ano ang Hindi Pa Nagagawa Noon
+## 🔥 Ano ang Nagpapaiba Dito
 
-### 1. Pag-upload ng Larawan, File & Video sa SSH Terminal — Unang sa Mundo
+### 1. Pag-upload ng Larawan, File & Video sa SSH Terminal
 
-Walang CLI client sa Mundo ang nagpapahintulot sa iyo na gawin ito. Ginawa namin ito.
+Ipakita sa AI ang nakikita mo — direkta mula sa terminal.
 
 I-paste ang screenshot ng isang error sa iyong SSH terminal. I-drag ang isang log file. I-drop ang isang video ng nabigong deployment. Nakikita ito ng AI, sinusuri ito, at sinasabi sa iyo kung ano ang mali — lahat sa loob ng session ng terminal.
 
@@ -43,7 +43,7 @@ I-paste ang screenshot ng isang error sa iyong SSH terminal. I-drag ang isang lo
 - **Pagkuha ng keyframe ng video** — sinusuri ng ffmpeg ang video frame by frame
 - **Lahat ng 3 AI providers** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ang tampok na ito ay hindi pa umiiral sa anumang terminal client — kahit saan.
+Hindi mo na kailangang kopyahin muna ang mga file mula sa server — nangyayari ang lahat sa loob ng session ng terminal.
 
 ### 2. AI Arena — Multi-Agent Battle
 
@@ -72,9 +72,9 @@ Natutukoy ng AI agent ng WIA SOOM ang problema, sinusuri ang ugat na sanhi, bumu
 | Postman / Bruno | Built-in API client (REST/GraphQL/WS) | **Libre** |
 | crontab.guru / Doppler | Visual cron editor + .env manager | **Libre** |
 
-### 5. Ang README na Ito ay Umiiral sa 255 Bersyon
+### 5. Ang README na Ito ay Umiiral sa 87 Bersyon
 
-254 wika + Braille. Kasama ang mga katutubo at minoryang wika. Dahil bawat developer sa Mundo ay nararapat na makabasa tungkol sa kanilang mga tool sa kanilang sariling wika.
+86 wika + Braille. Kasama ang mga katutubo at minoryang wika. Dahil bawat developer sa Mundo ay nararapat na makabasa tungkol sa kanilang mga tool sa kanilang sariling wika.
 
 ---
 
@@ -127,7 +127,7 @@ Ang ibang mga tool ay isang bagay lamang ang ginagawa. Ang WIA SOOM ay limang ba
 
 **Voice Interface** — Magsalita ng mga command, marinig ang mga sagot. Hands-free na pamamahala ng server.
 
-### Multimodal Upload (Unang sa Mundo sa CLI)
+### Multimodal Upload sa Terminal
 
 I-paste ang mga larawan, i-drag ang mga file, i-drop ang mga video — direkta sa iyong session ng SSH terminal. Sinusuri ng AI ang lahat: mga screenshot ng error, mga config file, mga video ng deployment, mga diagram ng arkitektura.
 
@@ -163,7 +163,7 @@ I-paste ang mga larawan, i-drag ang mga file, i-drop ang mga video — direkta s
 
 ### Para sa Lahat
 
-**254 Wika** — Bawat wika, bawat script, RTL support. Walang hangganan.
+**88 Wika** — Bawat wika, bawat script, RTL support. Walang hangganan.
 
 **Buong Accessibility** — Screen reader (ARIA), braille terminal output, high contrast mode, voice commands, keyboard navigation, font size adjustment.
 
@@ -189,11 +189,11 @@ Pagkatapos tinanong ko: **"Maaari ka bang magbasa ng mga larawan?"**
 
 Sumagot ang AI: *"Oo, maaari kong basahin ang mga larawan! Ano ang kailangan mo?"*
 
-Ang dalawang tanong na iyon, na itinatanong sa loob ng aking sariling app ng isang tao na hindi alam kung ano ang "imposible" sa isang CLI terminal, ay naging unang SSH terminal sa mundo na may pag-upload ng larawan.
+Ang dalawang tanong na iyon, na itinatanong sa loob ng aking sariling app ng isang tao na hindi alam kung ano ang "imposible" sa isang CLI terminal, ay naging isang SSH terminal na maaari mong pag-drag and drop ng mga larawan, file, at video.
 
-7 araw mamaya: higit sa 67,000 linya ng code. 59 plugins. 254 wika. AI Arena. Self-healing agents.
+7 araw mamaya: higit sa 67,000 linya ng code. 59 plugins. 88 wika. AI Arena. Self-healing agents.
 
-Ang mga batikang developer ay hindi kailanman nakabuo nito — dahil "alam" nila na hindi gumagana ang mga larawan sa CLI terminals. Hindi ko alam iyon. Kaya't nagtanong lang ako.
+Hindi ko alam na hindi dapat gumana ang mga larawan sa isang CLI terminal. Kaya nagtanong lang ako.
 
 > *Ang paghahanda ay tumagal ng 2 taon. Ang pagtatayo ay tumagal ng 1 linggo.*
 > *Ang tuyong kahoy ay naipon sa loob ng 2 taon. Ito ay nagliyab sa loob ng 1 segundo.*
@@ -220,7 +220,7 @@ Ang mga batikang developer ay hindi kailanman nakabuo nito — dahil "alam" nila
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (walang limitasyon) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Wika | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Wika | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Accessibility | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 trials | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Pagsusumite
 
-Malugod naming tinatanggap ang mga kontribusyon! Tingnan ang [CONTRIBUTING.md](CONTRIBUTING.md) para sa mga alituntunin.
+Ang WIA SOOM ay proprietary software. Malugod na tinatanggap ang mga bug report at feature request — tingnan ang [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

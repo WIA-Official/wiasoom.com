@@ -6,12 +6,12 @@
 <p align="center"><strong>פלטפורמת פעולות שרתים 5-ב-1 עם AI בראש</strong></p>
 <p align="center">
 טרמינל SSH + סוכן AI + עורך קוד + SFTP + יכולת תצפית<br>
-הכל באפליקציה אחת. חינם. קוד פתוח. 254 שפות.
+הכל באפליקציה אחת. תוכנית חינמית זמינה. 88 שפות.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@
 <p align="center"><em>SUI (ממשק משתמש של Soom) — הכנס חיים, ה-AI מתעורר.</em></p>
 
 <p align="center">
-  <a href="#download">הורד</a> · <a href="https://wiasoom.com">אתר</a> · <a href="#-whats-never-been-done-before">מה חדש</a> · <a href="#features">תכונות</a> · <a href="#pricing">מחירים</a>
+  <a href="#download">הורד</a> · <a href="https://wiasoom.com">אתר</a> · <a href="#-מה-שמייחד-אותה">מה חדש</a> · <a href="#features">תכונות</a> · <a href="#pricing">מחירים</a>
 </p>
 
 <p align="center">
   🌐 <strong>קרא בשפה שלך:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">כל 255 השפות →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">כל 87 השפות →</a>
 </p>
 
 ---
 
-## 🔥 מה שמעולם לא נעשה לפני כן
+## 🔥 מה שמייחד אותה
 
-### 1. העלאת תמונות, קבצים ווידאו בטרמינל SSH — הראשון בעולם
+### 1. העלאת תמונות, קבצים ווידאו בטרמינל SSH
 
-אין לקוח CLI על פני האדמה שמאפשר לך לעשות זאת. אנחנו בנינו את זה.
+הראה ל-AI את מה שאתה רואה — ישירות מהטרמינל.
 
 הדבק צילום מסך של שגיאה בטרמינל SSH שלך. גרור קובץ יומן. שחרר ווידאו של פריסה שנכשלה. ה-AI רואה את זה, מנתח את זה, ואומר לך מה לא בסדר — הכל בתוך מושב הטרמינל.
 
@@ -43,7 +43,7 @@
 - **חילוץ מפת מפתח ווידאו** — ffmpeg מנתח ווידאו פריים אחרי פריים
 - **כל 3 ספקי AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-תכונה זו מעולם לא הייתה קיימת בכל לקוח טרמינל — בשום מקום.
+בלי להעתיק קודם קבצים מהשרת — הכל קורה בתוך מושב הטרמינל.
 
 ### 2. זירת AI — קרב רב-סוכנים
 
@@ -72,9 +72,9 @@ CPU של השרת שלך עולה. הדיסק מלא. שירות קרס ב-3 ב�
 | Postman / Bruno | לקוח API מובנה (REST/GraphQL/WS) | **חינם** |
 | crontab.guru / Doppler | עורך קרון חזותי + מנהל .env | **חינם** |
 
-### 5. קובץ README זה קיים ב-255 גרסאות
+### 5. קובץ README זה קיים ב-90 גרסאות
 
-254 שפות + ברייל. כולל שפות ילידיות ומיעוטים. כי כל מפתח על פני האדמה זכאי לקרוא על הכלים שלו בשפה שלו.
+86 שפות + ברייל. כולל שפות ילידיות ומיעוטים. כי כל מפתח על פני האדמה זכאי לקרוא על הכלים שלו בשפה שלו.
 
 ---
 
@@ -127,7 +127,7 @@ CPU של השרת שלך עולה. הדיסק מלא. שירות קרס ב-3 ב�
 
 **ממשק קולי** — דיבור פקודות, שמיעת תגובות. ניהול שרת ללא ידיים.
 
-### העלאה מרובת מודלים (הראשון בעולם ב-CLI)
+### העלאה מרובת מודלים בטרמינל
 
 הדבק תמונות, גרור קבצים, שחרר ווידאו — ישירות למושב הטרמינל שלך ב-SSH. AI מנתח הכל: צילומי מסך של שגיאות, קבצי קונפיגורציה, ווידאו של פריסות, דיאגרמות ארכיטקטורה.
 
@@ -163,7 +163,7 @@ CPU של השרת שלך עולה. הדיסק מלא. שירות קרס ב-3 ב�
 
 ### לכולם
 
-**254 שפות** — כל שפה, כל כתב, תמיכה ב-RTL. ללא גבולות.
+**88 שפות** — כל שפה, כל כתב, תמיכה ב-RTL. ללא גבולות.
 
 **נגישות מלאה** — קורא מסך (ARIA), פלט טרמינל בברייל, מצב ניגודיות גבוהה, פקודות קוליות, ניווט במקלדת, התאמת גודל גופן.
 
@@ -189,11 +189,11 @@ WIA SOOM נוצרה משגיאה ומסך שבור.
 
 ה-AI ענה: *"כן, אני יכול לקרוא תמונות! מה אתה צריך?"*
 
-שתי השאלות הללו, שנשאלו בתוך האפליקציה שלי על ידי מישהו שלא ידע מה "בלתי אפשרי" בטרמינל CLI, הפכו לטרמינל SSH הראשון בעולם עם העלאת תמונות.
+שתי השאלות הללו, שנשאלו בתוך האפליקציה שלי על ידי מישהו שלא ידע מה "בלתי אפשרי" בטרמינל CLI, הפכו לטרמינל SSH שאפשר לגרור אליו תמונות, קבצים וווידאו.
 
-7 ימים לאחר מכן: 67,000+ שורות קוד. 59 תוספים. 254 שפות. זירת AI. סוכנים מתקן את עצמם.
+7 ימים לאחר מכן: 67,000+ שורות קוד. 59 תוספים. 88 שפות. זירת AI. סוכנים מתקן את עצמם.
 
-מפתחים מנוסים מעולם לא בנו את זה — כי הם "ידעו" שתמונות לא עובדות בטרמינלים CLI. אני לא ידעתי את זה. אז פשוט שאלתי.
+לא ידעתי שתמונות לא אמורות לעבוד בטרמינל CLI. אז פשוט שאלתי.
 
 > *ההכנה לקחה 2 שנים. הבנייה לקחה שבוע אחד.*
 > *העץ היבש נערם במשך 2 שנים. הוא התלקח בשנייה אחת.*
@@ -220,7 +220,7 @@ WIA SOOM נוצרה משגיאה ומסך שבור.
 | SSH + SFTP + עורך | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | העלאה מרובת מודלים | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (ללא הגבלה) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 שפות | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 שפות | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | נגישות | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | סוכן AI / השלמה אוטומטית | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | זירה / מועצה | 33 ניסיונות | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## תרומות
 
-אנו מקבלים תרומות! ראה [CONTRIBUTING.md](CONTRIBUTING.md) להנחיות.
+WIA SOOM היא תוכנה קניינית. דיווחי באגים ובקשות לתכונות יתקבלו בברכה — ראה [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

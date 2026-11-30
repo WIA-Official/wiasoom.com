@@ -6,12 +6,12 @@
 <p align="center"><strong>Платформаи амалиёти сервери 5-in-1 бо AI</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Ҳама дар як барнома. Ройгон. Кодекси кушода. 254 Забон.
+Ҳама дар як барнома. Нақшаи ройгон мавҷуд аст. 88 Забон.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 <p align="center"><em>SUI (Soom User Interface) — Ҳаётро нафас гиред, AI зинда мешавад.</em></p>
 
 <p align="center">
-  <a href="#download">Паст кардан</a> · <a href="https://wiasoom.com">Вебсайт</a> · <a href="#-whats-never-been-done-before">Чӣ нав аст</a> · <a href="#features">Хусусиятҳо</a> · <a href="#pricing">Нархи</a>
+  <a href="#download">Паст кардан</a> · <a href="https://wiasoom.com">Вебсайт</a> · <a href="#-чӣ-чиз-онро-фарқ-мекунонад">Чӣ нав аст</a> · <a href="#features">Хусусиятҳо</a> · <a href="#pricing">Нархи</a>
 </p>
 
 <p align="center">
   🌐 <strong>Дар забони худ хонед:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Ҳамаи 255 Забон →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Ҳамаи 90 Забон →</a>
 </p>
 
 ---
 
-## 🔥 Чӣ нав аст
+## 🔥 Чӣ чиз онро фарқ мекунонад
 
-### 1. Бор кардани тасвир, файл ва видео дар SSH Terminal — аввалин дар ҷаҳон
+### 1. Бор кардани тасвир, файл ва видео дар SSH Terminal
 
-Ҳеҷ клиенти CLI дар Замин ба шумо имкон намедиҳад, ки ин корро кунед. Мо онро сохтем.
+Он чизеро, ки худ мебинед, ба AI нишон диҳед — мустақиман аз терминал.
 
 Скриншоти хатоеро дар SSH терминали худ часпонед. Файли логро кашед. Видеои нокомии интишорро гузоред. AI онро мебинад, таҳлил мекунад ва ба шумо мегӯяд, ки чӣ хато аст — ҳама дар дохили сессияи терминал.
 
@@ -43,7 +43,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 - **Ихтилофи видеокадр** — ffmpeg видеоро кадр ба кадр таҳлил мекунад
 - **Ҳамаи 3 провайдери AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ин хусусият дар ҳеҷ клиенти терминал вуҷуд надошт — дар куҷо.
+Аввал нусхабардории файлҳо аз сервер лозим нест — ҳама чиз дар дохили сессияи терминал рӯй медиҳад.
 
 ### 2. AI Arena — Ҷанги Мулти-агент
 
@@ -72,9 +72,9 @@ Agent-и AI-и WIA SOOM мушкилотро шеносо мекунад, саб
 | Postman / Bruno | Мизоҷи API-и сохташударо (REST/GraphQL/WS) | **Ройгон** |
 | crontab.guru / Doppler | Визуалии редактори cron + менеджери .env | **Ройгон** |
 
-### 5. Ин README дар 255 версия вуҷуд дорад
+### 5. Ин README дар 87 версия вуҷуд дорад
 
-254 забон + Брайл. Шомили забонҳои маҳаллӣ ва ками. Зеро ҳар як барномасоз дар Замин ҳаққи хондан дар бораи асбобҳои худ дар забони худ дорад.
+86 забон + Брайл. Шомили забонҳои маҳаллӣ ва ками. Зеро ҳар як барномасоз дар Замин ҳаққи хондан дар бораи асбобҳои худ дар забони худ дорад.
 
 ---
 
@@ -127,7 +127,7 @@ Agent-и AI-и WIA SOOM мушкилотро шеносо мекунад, саб
 
 **Voice Interface** — Фармонҳоро гӯед, посухҳоро бишнавед. Идоракунии сервери бидуни даст.
 
-### Боркунии мултимодалӣ (Аввалин дар CLI)
+### Боркунии мултимодалӣ дар терминал
 
 Тасвирҳоро часпонед, файлҳоро кашед, видеоҳоро гузоред — мустақиман ба сессияи SSH терминали шумо. AI ҳама чизро таҳлил мекунад: скриншотҳои хато, файлҳои конфиг, видеои интишор, диаграммаҳои архитектура.
 
@@ -163,7 +163,7 @@ Agent-и AI-и WIA SOOM мушкилотро шеносо мекунад, саб
 
 ### Барои ҳама
 
-**254 Забон** — Ҳар забон, ҳар скрипт, дастгирии RTL. Ҳеҷ марз нест.
+**88 Забон** — Ҳар забон, ҳар скрипт, дастгирии RTL. Ҳеҷ марз нест.
 
 **Дастрасии пурра** — Хонандаи экран (ARIA), натиҷаи терминали Брайл, режимҳои контрасти баланд, фармонҳои овозӣ, навигацияи клавиатура, танзими андозаи шрифт.
 
@@ -189,11 +189,11 @@ AI посух дод: *"Ҳа, ман гап зада метавонам. Чӣ к
 
 AI посух дод: *"Ҳа, ман тасвирҳоро хонда метавонам! Шумо чӣ лозим доред?"*
 
-Ин ду савол, ки дар дохили барномаи худ аз ҷониби касе, ки намедонист, ки "нобуд" дар терминали CLI чист, зада шуданд, аввалин терминали SSH бо бор кардани тасвир дар ҷаҳон гардид.
+Ин ду савол, ки дар дохили барномаи худ аз ҷониби касе, ки намедонист, ки "нобуд" дар терминали CLI чист, зада шуданд, терминали SSH гардид, ки ба он тасвир, файл ва видеоро кашида гузоштан мумкин аст.
 
-7 рӯз пас: 67,000+ хатти код. 59 плагин. 254 забон. AI Arena. Агентҳои худ-табобаткунанда.
+7 рӯз пас: 67,000+ хатти код. 59 плагин. 88 забон. AI Arena. Агентҳои худ-табобаткунанда.
 
-Барномасозони таҷрибадор инро сохта наметавонистанд — зеро онҳо "медонистанд", ки тасвирҳо дар терминалҳои CLI кор намекунанд. Ман намедонистам. Пас ман танҳо пурсидем.
+Ман намедонистам, ки тасвирҳо набояд дар терминали CLI кор кунанд. Пас ман танҳо пурсидем.
 
 > *Тайёрӣ 2 сол гирифт. Сохтани 1 ҳафта.*
 > *Дарахти хушки 2 сол ҷамъ шуд. Он дар 1 сония оташ гирифт.*
@@ -220,7 +220,7 @@ AI посух дод: *"Ҳа, ман тасвирҳоро хонда метав�
 | SSH + SFTP + Редактор | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Боркунии мултимодалӣ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (бепоён) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Забон | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Забон | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Дастрасӣ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Автопуркунӣ | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 озмоиш | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Мусоидат
 
-Мо мусоидатҳоро хуш омадед! Бинед [CONTRIBUTING.md](CONTRIBUTING.md) барои дастурҳо.
+WIA SOOM нармафзори хусусӣ аст. Гузориши хатоҳо ва дархости хусусиятҳо қабул карда мешаванд — [CONTRIBUTING.md](CONTRIBUTING.md)-ро бинед.
 
 ---
 

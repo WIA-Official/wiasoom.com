@@ -6,12 +6,12 @@
 <p align="center"><strong>Plataforma de Operacións de Servidor 5-en-1 con AI</strong></p>
 <p align="center">
 Terminal SSH + Axente AI + Editor de Código + SFTP + Observabilidade<br>
-Todo nunha única aplicación. Gratuita. Código aberto. 254 idiomas.
+Todo nunha única aplicación. Plan gratuíto dispoñible. 88 idiomas.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Todo nunha única aplicación. Gratuita. Código aberto. 254 idiomas.
 <p align="center"><em>SUI (Interfaz de Usuario Soom) — Respira vida, a AI cobra vida.</em></p>
 
 <p align="center">
-  <a href="#download">Descargar</a> · <a href="https://wiasoom.com">Sitio web</a> · <a href="#-whats-never-been-done-before">Novidades</a> · <a href="#features">Características</a> · <a href="#pricing">Prezos</a>
+  <a href="#download">Descargar</a> · <a href="https://wiasoom.com">Sitio web</a> · <a href="#-o-que-o-fai-diferente">Novidades</a> · <a href="#features">Características</a> · <a href="#pricing">Prezos</a>
 </p>
 
 <p align="center">
   🌐 <strong>Le o teu idioma:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Todos os 255 idiomas →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Todos os 88 idiomas →</a>
 </p>
 
 ---
 
-## 🔥 Novidades que nunca se fixeron antes
+## 🔥 O que o fai diferente
 
-### 1. Carga de Imaxes, Ficheiros e Vídeos no Terminal SSH — Primeiro no Mundo
+### 1. Carga de Imaxes, Ficheiros e Vídeos no Terminal SSH
 
-Ningún cliente CLI na Terra permite isto. Nós construímo-lo.
+Móstralle á AI o que ves ti — directamente desde o terminal.
 
 Pega unha captura de pantalla dun erro no teu terminal SSH. Arrastra un ficheiro de rexistro. Solta un vídeo dunha implementación fallida. A AI vese, analízase e díxoche que está mal — todo dentro da sesión do terminal.
 
@@ -43,7 +43,7 @@ Pega unha captura de pantalla dun erro no teu terminal SSH. Arrastra un ficheiro
 - **Extracción de fotogramas de vídeo** — ffmpeg analiza o vídeo fotograma a fotograma
 - **Todos os 3 provedores de AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Esta característica nunca existiu en ningún cliente de terminal — en ningún lugar.
+Sen copiar antes os ficheiros fóra do servidor — todo ocorre dentro da sesión do terminal.
 
 ### 2. Arena AI — Batalla Multi-AXente
 
@@ -72,9 +72,9 @@ O axente AI de WIA SOOM detecta o problema, diagnostica a causa raíz, xera un p
 | Postman / Bruno | Cliente API integrado (REST/GraphQL/WS) | **Gratuito** |
 | crontab.guru / Doppler | Editor visual de cron + xestor de .env | **Gratuito** |
 
-### 5. Este README Existe en 255 Versións
+### 5. Este README Existe en 87 Versións
 
-254 idiomas + Braille. Incluíndo idiomas indíxenas e minoritarios. Porque cada desenvolvedor na Terra merece ler sobre as súas ferramentas no seu propio idioma.
+86 idiomas + Braille. Incluíndo idiomas indíxenas e minoritarios. Porque cada desenvolvedor na Terra merece ler sobre as súas ferramentas no seu propio idioma.
 
 ---
 
@@ -126,7 +126,7 @@ Outras ferramentas fan unha cousa. WIA SOOM fai cinco — nunha única ventá.
 
 **Interface de Voz** — Fala comandos, escoita respostas. Xestión do servidor sen mans.
 
-### Carga Multimodal (Primeiro no Mundo en CLI)
+### Carga Multimodal no Terminal
 
 Pega imaxes, arrastra ficheiros, solta vídeos — directamente na túa sesión do terminal SSH. A AI analiza todo: capturas de pantalla de erros, ficheiros de configuración, vídeos de implementación, diagramas de arquitectura.
 
@@ -162,7 +162,7 @@ Pega imaxes, arrastra ficheiros, solta vídeos — directamente na túa sesión 
 
 ### Para Todos
 
-**254 Idiomas** — Cada idioma, cada script, soporte RTL. Sen fronteiras.
+**88 Idiomas** — Cada idioma, cada script, soporte RTL. Sen fronteiras.
 
 **Accesibilidade Completa** — Leitor de pantalla (ARIA), saída de terminal en braille, modo de alto contraste, comandos de voz, navegación por teclado, axuste de tamaño de fonte.
 
@@ -188,11 +188,11 @@ Logo preguntei: **"Podes ler imaxes?"**
 
 A AI respondeu: *"Si, podo ler imaxes! Que precisas?"*
 
-Esas dúas preguntas, feitas dentro da miña propia aplicación por alguén que non sabía o que era "imposible" nun terminal CLI, converteron-se no primeiro terminal SSH do mundo con carga de imaxes.
+Esas dúas preguntas, feitas dentro da miña propia aplicación por alguén que non sabía o que era "imposible" nun terminal CLI, converteron-se nun terminal SSH ao que podes arrastrar e soltar imaxes, ficheiros e vídeos.
 
-7 días despois: máis de 67,000 liñas de código. 59 plugins. 254 idiomas. Arena AI. Axentes de auto-reparación.
+7 días despois: máis de 67,000 liñas de código. 59 plugins. 88 idiomas. Arena AI. Axentes de auto-reparación.
 
-Os desenvolvedores experimentados nunca construíron isto — porque "sabían" que as imaxes non funcionan en terminais CLI. Eu non sabía iso. Así que simplemente preguntei.
+Eu non sabía que as imaxes non debían funcionar nun terminal CLI. Así que simplemente preguntei.
 
 > *Preparar levou 2 anos. Construír levou 1 semana.*
 > *A madeira seca estivo apilada durante 2 anos. Prendeu lume en 1 segundo.*
@@ -219,7 +219,7 @@ Os desenvolvedores experimentados nunca construíron isto — porque "sabían" q
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Carga Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI BYOK (sen límites) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Idiomas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Idiomas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Accesibilidade | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Axente AI / Autocompletar | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Consello | 33 probas | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Contribuíndo
 
-Damos a benvida a contribucións! Vexa [CONTRIBUTING.md](CONTRIBUTING.md) para as directrices.
+WIA SOOM é software propietario. Os informes de erros e as solicitudes de funcionalidades son benvidos — consulta [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>以AI为首的5合1服务器操作平台</strong></p>
 <p align="center">
 SSH终端 + AI代理 + 代码编辑器 + SFTP + 可观察性<br>
-一款应用，免费，开源，支持254种语言。
+一款应用，提供免费方案，支持88种语言。
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH终端 + AI代理 + 代码编辑器 + SFTP + 可观察性<br>
 <p align="center"><em>SUI (Soom用户界面) — 赋予生命，AI活过来。</em></p>
 
 <p align="center">
-  <a href="#download">下载</a> · <a href="https://wiasoom.com">网站</a> · <a href="#-whats-never-been-done-before">新特性</a> · <a href="#features">功能</a> · <a href="#pricing">定价</a>
+  <a href="#download">下载</a> · <a href="https://wiasoom.com">网站</a> · <a href="#-它有何不同">新特性</a> · <a href="#features">功能</a> · <a href="#pricing">定价</a>
 </p>
 
 <p align="center">
   🌐 <strong>以您的语言阅读：</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">所有255种语言 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">所有90种语言 →</a>
 </p>
 
 ---
 
-## 🔥 从未做过的事情
+## 🔥 它有何不同
 
-### 1. SSH终端中的图像、文件和视频上传 — 世界首创
+### 1. SSH终端中的图像、文件和视频上传
 
-地球上没有任何CLI客户端可以做到这一点。我们做到了。
+把您所看到的展示给AI——直接在终端里完成。
 
 将错误的截图粘贴到您的SSH终端中。拖动日志文件。放下失败部署的视频。AI会看到它，分析它，并告诉您哪里出错 — 所有这些都在终端会话中完成。
 
@@ -43,7 +43,7 @@ SSH终端 + AI代理 + 代码编辑器 + SFTP + 可观察性<br>
 - **视频关键帧提取** — ffmpeg逐帧分析视频
 - **所有3个AI提供商** — GPT-4o Vision，Gemini Vision，Claude Vision
 
-这个功能在任何终端客户端中从未存在过 — 无处不在。
+无需先把文件从服务器复制出来 — 一切都在终端会话中完成。
 
 ### 2. AI竞技场 — 多代理对战
 
@@ -72,9 +72,9 @@ WIA SOOM的AI代理检测到问题，诊断根本原因，生成修复计划，�
 | Postman / Bruno | 内置API客户端（REST/GraphQL/WS） | **免费** |
 | crontab.guru / Doppler | 可视化cron编辑器 + .env管理器 | **免费** |
 
-### 5. 本README存在255个版本
+### 5. 本README存在87个版本
 
-254种语言 + 盲文。包括土著和少数民族语言。因为地球上的每位开发者都应该用自己的语言了解他们的工具。
+86种语言 + 盲文。包括土著和少数民族语言。因为地球上的每位开发者都应该用自己的语言了解他们的工具。
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM的AI代理检测到问题，诊断根本原因，生成修复计划，�
 
 **语音接口** — 说出命令，听取响应。免提服务器管理。
 
-### 多模态上传（CLI中的世界首创）
+### 终端中的多模态上传
 
 将图像粘贴、拖动文件、放下视频 — 直接进入您的SSH终端会话。AI分析所有内容：错误截图、配置文件、部署视频、架构图。
 
@@ -163,7 +163,7 @@ WIA SOOM的AI代理检测到问题，诊断根本原因，生成修复计划，�
 
 ### 面向所有人
 
-**254种语言** — 每种语言，每种脚本，支持RTL。没有边界。
+**88种语言** — 每种语言，每种脚本，支持RTL。没有边界。
 
 **全面无障碍** — 屏幕阅读器（ARIA），盲文终端输出，高对比度模式，语音命令，键盘导航，字体大小调整。
 
@@ -189,11 +189,11 @@ AI回答：*“是的，我能说话。我能帮您做什么？”*
 
 AI回答：*“是的，我能读图像！你需要什么？”*
 
-这两个问题，由一个不知道在CLI终端中什么是“不可能”的人问出，成为了世界上第一个支持图像上传的SSH终端。
+这两个问题，由一个不知道在CLI终端中什么是“不可能”的人问出，成为了一个可以将图像、文件和视频拖放进去的SSH终端。
 
-7天后：超过67,000行代码。59个插件。254种语言。AI竞技场。自愈代理。
+7天后：超过67,000行代码。59个插件。88种语言。AI竞技场。自愈代理。
 
-有经验的开发者从未构建过这个 — 因为他们“知道”图像在CLI终端中无法工作。我不知道这一点。所以我只是问了。
+我不知道图像在CLI终端中本不该能用。所以我只是问了。
 
 > *准备花了2年。构建只花了1周。*
 > *干木头堆了2年。1秒钟就着火了。*
@@ -220,7 +220,7 @@ AI回答：*“是的，我能读图像！你需要什么？”*
 | SSH + SFTP + 编辑器 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 多模态上传 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI（无限） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254种语言 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88种语言 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 可访问性 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI代理 / 自动补全 | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 竞技场 / 委员会 | 33次试用 | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## 贡献
 
-我们欢迎贡献！请参阅[CONTRIBUTING.md](CONTRIBUTING.md)以获取指南。
+WIA SOOM是专有软件。欢迎提交错误报告和功能请求 — 请参阅[CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ---
 

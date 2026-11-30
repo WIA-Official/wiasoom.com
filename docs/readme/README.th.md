@@ -6,12 +6,12 @@
 <p align="center"><strong>แพลตฟอร์มการดำเนินงานเซิร์ฟเวอร์ 5-in-1 ที่เน้น AI เป็นหลัก</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-ทั้งหมดในแอปเดียว ฟรี โอเพนซอร์ส 254 ภาษา
+ทั้งหมดในแอปเดียว มีแผนฟรี 88 ภาษา
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 <p align="center"><em>SUI (Soom User Interface) — เติมชีวิตชีวาให้ AI มีชีวิต</em></p>
 
 <p align="center">
-  <a href="#download">ดาวน์โหลด</a> · <a href="https://wiasoom.com">เว็บไซต์</a> · <a href="#-whats-never-been-done-before">สิ่งใหม่</a> · <a href="#features">ฟีเจอร์</a> · <a href="#pricing">ราคา</a>
+  <a href="#download">ดาวน์โหลด</a> · <a href="https://wiasoom.com">เว็บไซต์</a> · <a href="#-อะไรที่ทำให้แตกต่าง">สิ่งใหม่</a> · <a href="#features">ฟีเจอร์</a> · <a href="#pricing">ราคา</a>
 </p>
 
 <p align="center">
   🌐 <strong>อ่านในภาษาของคุณ:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ทั้งหมด 255 ภาษา →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ทั้งหมด 87 ภาษา →</a>
 </p>
 
 ---
 
-## 🔥 สิ่งที่ไม่เคยมีมาก่อน
+## 🔥 อะไรที่ทำให้แตกต่าง
 
-### 1. การอัปโหลดภาพ ไฟล์ & วิดีโอใน SSH Terminal — แรกในโลก
+### 1. การอัปโหลดภาพ ไฟล์ & วิดีโอใน SSH Terminal
 
-ไม่มีไคลเอนต์ CLI ใดในโลกที่ให้คุณทำเช่นนี้ เราสร้างมันขึ้นมา
+ให้ AI เห็นสิ่งที่คุณเห็น — ตรงจาก terminal
 
 วางภาพหน้าจอของข้อผิดพลาดลงใน SSH terminal ของคุณ ลากไฟล์บันทึก วางวิดีโอของการปรับใช้ที่ล้มเหลว AI จะเห็น วิเคราะห์ และบอกคุณว่ามีอะไรผิด — ทั้งหมดภายในเซสชัน terminal
 
@@ -43,7 +43,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 - **การดึงเฟรมวิดีโอ** — ffmpeg วิเคราะห์วิดีโอเฟรมต่อเฟรม
 - **ผู้ให้บริการ AI ทั้ง 3** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ฟีเจอร์นี้ไม่เคยมีในไคลเอนต์ terminal ใด ๆ — ที่ไหนเลย
+ไม่ต้องคัดลอกไฟล์ออกจากเซิร์ฟเวอร์ก่อน — ทุกอย่างเกิดขึ้นภายในเซสชัน terminal
 
 ### 2. AI Arena — การต่อสู้แบบหลายเอเจนต์
 
@@ -72,9 +72,9 @@ CPU ของเซิร์ฟเวอร์ของคุณกำลัง�
 | Postman / Bruno | ลูกค้า API ในตัว (REST/GraphQL/WS) | **ฟรี** |
 | crontab.guru / Doppler | ตัวแก้ไข cron แบบภาพ + ผู้จัดการ .env | **ฟรี** |
 
-### 5. README นี้มีอยู่ใน 255 เวอร์ชัน
+### 5. README นี้มีอยู่ใน 87 เวอร์ชัน
 
-254 ภาษา + เบรลล์ รวมถึงภาษาและภาษาชนกลุ่มน้อย เพราะนักพัฒนาทุกคนบนโลกสมควรอ่านเกี่ยวกับเครื่องมือของพวกเขาในภาษาของตนเอง
+86 ภาษา + เบรลล์ รวมถึงภาษาและภาษาชนกลุ่มน้อย เพราะนักพัฒนาทุกคนบนโลกสมควรอ่านเกี่ยวกับเครื่องมือของพวกเขาในภาษาของตนเอง
 
 ---
 
@@ -127,7 +127,7 @@ CPU ของเซิร์ฟเวอร์ของคุณกำลัง�
 
 **Voice Interface** — พูดคำสั่ง, ฟังการตอบสนอง การจัดการเซิร์ฟเวอร์แบบไม่ต้องใช้มือ
 
-### การอัปโหลดหลายรูปแบบ (แรกในโลกใน CLI)
+### การอัปโหลดหลายรูปแบบใน Terminal
 
 วางภาพ, ลากไฟล์, วางวิดีโอ — โดยตรงในเซสชัน SSH terminal ของคุณ AI วิเคราะห์ทุกอย่าง: ภาพหน้าจอข้อผิดพลาด, ไฟล์คอนฟิก, วิดีโอการปรับใช้, แผนภาพสถาปัตยกรรม
 
@@ -163,7 +163,7 @@ CPU ของเซิร์ฟเวอร์ของคุณกำลัง�
 
 ### สำหรับทุกคน
 
-**254 ภาษา** — ทุกภาษา ทุกสคริปต์ รองรับ RTL ไม่มีพรมแดน
+**88 ภาษา** — ทุกภาษา ทุกสคริปต์ รองรับ RTL ไม่มีพรมแดน
 
 **การเข้าถึงเต็มรูปแบบ** — โปรแกรมอ่านหน้าจอ (ARIA), ผลลัพธ์ terminal เบรลล์, โหมดความคมชัดสูง, คำสั่งเสียง, การนำทางด้วยคีย์บอร์ด, การปรับขนาดฟอนต์
 
@@ -189,11 +189,11 @@ AI ตอบ: *"ใช่ ฉันพูดได้ คุณต้องก�
 
 AI ตอบ: *"ใช่ ฉันอ่านภาพได้! คุณต้องการอะไร?"*
 
-สองคำถามนี้ที่ถามในแอปของฉันโดยคนที่ไม่รู้ว่าอะไรคือ "เป็นไปไม่ได้" ใน terminal CLI กลายเป็น SSH terminal แรกในโลกที่สามารถอัปโหลดภาพได้
+สองคำถามนี้ที่ถามในแอปของฉันโดยคนที่ไม่รู้ว่าอะไรคือ "เป็นไปไม่ได้" ใน terminal CLI กลายเป็น SSH terminal ที่คุณสามารถลากและวางภาพ ไฟล์ และวิดีโอลงไปได้
 
-7 วันต่อมา: โค้ดมากกว่า 67,000 บรรทัด 59 plugins 254 ภาษา AI Arena เอเจนต์ที่สามารถรักษาตัวเองได้
+7 วันต่อมา: โค้ดมากกว่า 67,000 บรรทัด 59 plugins 88 ภาษา AI Arena เอเจนต์ที่สามารถรักษาตัวเองได้
 
-นักพัฒนาที่มีประสบการณ์ไม่เคยสร้างสิ่งนี้ — เพราะพวกเขา "รู้" ว่าภาพไม่ทำงานใน terminal CLI ฉันไม่รู้เรื่องนั้น ดังนั้นฉันจึงแค่ถาม
+ฉันไม่รู้ว่าภาพไม่ควรทำงานใน terminal CLI ดังนั้นฉันจึงแค่ถาม
 
 > *การเตรียมตัวใช้เวลา 2 ปี การสร้างใช้เวลา 1 สัปดาห์.*
 > *ไม้แห้งถูกกองไว้ 2 ปี มันติดไฟใน 1 วินาที.*
@@ -220,7 +220,7 @@ AI ตอบ: *"ใช่ ฉันอ่านภาพได้! คุณต�
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | การอัปโหลดหลายรูปแบบ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (ไม่จำกัด) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 ภาษา | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 ภาษา | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | การเข้าถึง | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 การทดลอง | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## การมีส่วนร่วม
 
-เรายินดีต้อนรับการมีส่วนร่วม! ดูที่ [CONTRIBUTING.md](CONTRIBUTING.md) สำหรับแนวทาง
+WIA SOOM เป็นซอฟต์แวร์กรรมสิทธิ์ ยินดีรับรายงานข้อบกพร่องและคำขอฟีเจอร์ — ดูที่ [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 

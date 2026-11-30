@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-ਪਹਿਲਾਂ 5-ਇੱਕ ਸਰਵਰ ਓਪਰੇਸ਼ਨ ਪਲੇਟਫਾਰਮ</strong></p>
 <p align="center">
 SSH ਟਰਮੀਨਲ + AI ਏਜੰਟ + ਕੋਡ ਐਡੀਟਰ + SFTP + ਨਿਗਰਾਨੀ<br>
-ਇੱਕ ਹੀ ਐਪ ਵਿੱਚ। ਮੁਫਤ। ਖੁੱਲਾ ਸੋਰਸ। 254 ਭਾਸ਼ਾਵਾਂ।
+ਇੱਕ ਹੀ ਐਪ ਵਿੱਚ। ਮੁਫਤ ਪਲਾਨ ਉਪਲਬਧ। 88 ਭਾਸ਼ਾਵਾਂ।
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH ਟਰਮੀਨਲ + AI ਏਜੰਟ + ਕੋਡ ਐਡੀਟਰ + SFTP + �
 <p align="center"><em>SUI (Soom User Interface) — ਜੀਵਨ ਵਿੱਚ ਸਾਹ ਲਓ, AI ਜੀਵੰਤ ਹੋ ਜਾਂਦਾ ਹੈ।</em></p>
 
 <p align="center">
-  <a href="#download">ਡਾਊਨਲੋਡ</a> · <a href="https://wiasoom.com">ਵੈਬਸਾਈਟ</a> · <a href="#-whats-never-been-done-before">ਨਵਾਂ ਕੀ ਹੈ</a> · <a href="#features">ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ</a> · <a href="#pricing">ਕੀਮਤ</a>
+  <a href="#download">ਡਾਊਨਲੋਡ</a> · <a href="https://wiasoom.com">ਵੈਬਸਾਈਟ</a> · <a href="#-ਇਹ-ਵੱਖਰਾ-ਕਿਉਂ-ਹੈ">ਨਵਾਂ ਕੀ ਹੈ</a> · <a href="#features">ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ</a> · <a href="#pricing">ਕੀਮਤ</a>
 </p>
 
 <p align="center">
   🌐 <strong>ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹੋ:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ਸਭ 255 ਭਾਸ਼ਾਵਾਂ →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ਸਭ 90 ਭਾਸ਼ਾਵਾਂ →</a>
 </p>
 
 ---
 
-## 🔥 ਨਵਾਂ ਕੀ ਹੈ
+## 🔥 ਇਹ ਵੱਖਰਾ ਕਿਉਂ ਹੈ
 
-### 1. SSH ਟਰਮੀਨਲ ਵਿੱਚ ਚਿੱਤਰ, ਫਾਈਲ ਅਤੇ ਵੀਡੀਓ ਅਪਲੋਡ — ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ
+### 1. SSH ਟਰਮੀਨਲ ਵਿੱਚ ਚਿੱਤਰ, ਫਾਈਲ ਅਤੇ ਵੀਡੀਓ ਅਪਲੋਡ
 
-ਧਰਤੀ 'ਤੇ ਕੋਈ ਵੀ CLI ਕਲਾਇੰਟ ਤੁਹਾਨੂੰ ਇਹ ਕਰਨ ਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦਾ। ਅਸੀਂ ਇਸਨੂੰ ਬਣਾਇਆ ਹੈ।
+AI ਨੂੰ ਉਹ ਦਿਖਾਓ ਜੋ ਤੁਸੀਂ ਦੇਖਦੇ ਹੋ — ਸਿੱਧਾ ਟਰਮੀਨਲ ਤੋਂ।
 
 ਆਪਣੇ SSH ਟਰਮੀਨਲ ਵਿੱਚ ਗਲਤੀ ਦਾ ਸਕ੍ਰੀਨਸ਼ੌਟ ਪੇਸਟ ਕਰੋ। ਇੱਕ ਲੌਗ ਫਾਈਲ ਖਿੱਚੋ। ਇੱਕ ਫੇਲ ਹੋ ਰਹੀ ਡਿਪਲੋਇਮੈਂਟ ਦਾ ਵੀਡੀਓ ਛੱਡੋ। AI ਇਸਨੂੰ ਦੇਖਦਾ ਹੈ, ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਨੂੰ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਗਲਤ ਹੈ — ਸਭ ਕੁਝ ਟਰਮੀਨਲ ਸੈਸ਼ਨ ਦੇ ਅੰਦਰ।
 
@@ -43,7 +43,7 @@ SSH ਟਰਮੀਨਲ + AI ਏਜੰਟ + ਕੋਡ ਐਡੀਟਰ + SFTP + �
 - **ਵੀਡੀਓ ਕੀਫਰੇਮ ਨਿਕਾਸ** — ffmpeg ਵੀਡੀਓ ਨੂੰ ਫਰੇਮ ਵਾਰ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ
 - **ਸਾਰੇ 3 AI ਪ੍ਰਦਾਤਾ** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ਇਹ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਸੇ ਵੀ ਟਰਮੀਨਲ ਕਲਾਇੰਟ ਵਿੱਚ ਕਦੇ ਵੀ ਮੌਜੂਦ ਨਹੀਂ ਸੀ — ਕਿਤੇ ਵੀ।
+ਪਹਿਲਾਂ ਫਾਈਲਾਂ ਨੂੰ ਸਰਵਰ ਤੋਂ ਕਾਪੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ — ਸਭ ਕੁਝ ਟਰਮੀਨਲ ਸੈਸ਼ਨ ਦੇ ਅੰਦਰ ਹੀ ਹੁੰਦਾ ਹੈ।
 
 ### 2. AI ਅਰੇਨਾ — ਬਹੁ-ਏਜੰਟ ਲੜਾਈ
 
@@ -72,9 +72,9 @@ WIA SOOM ਦਾ AI ਏਜੰਟ ਸਮੱਸਿਆ ਦਾ ਪਤਾ ਲਗਾਉ
 | Postman / Bruno | ਬਣਿਆ ਹੋਇਆ API ਕਲਾਇੰਟ (REST/GraphQL/WS) | **ਮੁਫਤ** |
 | crontab.guru / Doppler | ਵਿਜ਼ੂਅਲ ਕਰੋਨ ਐਡੀਟਰ + .env ਪ੍ਰਬੰਧਕ | **ਮੁਫਤ** |
 
-### 5. ਇਹ README 255 ਸੰਸਕਰਣਾਂ ਵਿੱਚ ਮੌਜੂਦ ਹੈ
+### 5. ਇਹ README 87 ਸੰਸਕਰਣਾਂ ਵਿੱਚ ਮੌਜੂਦ ਹੈ
 
-254 ਭਾਸ਼ਾਵਾਂ + ਬ੍ਰੇਲ। ਦੇਸ਼ੀ ਅਤੇ ਨੌਜਵਾਨ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨਾ। ਕਿਉਂਕਿ ਧਰਤੀ 'ਤੇ ਹਰ ਵਿਕਾਸਕ ਨੂੰ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਆਪਣੇ ਟੂਲਾਂ ਬਾਰੇ ਪੜ੍ਹਨ ਦਾ ਹੱਕ ਹੈ।
+86 ਭਾਸ਼ਾਵਾਂ + ਬ੍ਰੇਲ। ਦੇਸ਼ੀ ਅਤੇ ਨੌਜਵਾਨ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨਾ। ਕਿਉਂਕਿ ਧਰਤੀ 'ਤੇ ਹਰ ਵਿਕਾਸਕ ਨੂੰ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਆਪਣੇ ਟੂਲਾਂ ਬਾਰੇ ਪੜ੍ਹਨ ਦਾ ਹੱਕ ਹੈ।
 
 ---
 
@@ -126,7 +126,7 @@ WIA SOOM ਦਾ AI ਏਜੰਟ ਸਮੱਸਿਆ ਦਾ ਪਤਾ ਲਗਾਉ
 
 **ਵਾਇਸ ਇੰਟਰਫੇਸ** — ਕਮਾਂਡਾਂ ਨੂੰ ਬੋਲੋ, ਜਵਾਬ ਸੁਣੋ। ਹੱਥ-ਫ਼ਰੀ ਸਰਵਰ ਪ੍ਰਬੰਧਨ।
 
-### ਬਹੁ-ਮੋਡਲ ਅਪਲੋਡ (CLI ਵਿੱਚ ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ)
+### ਟਰਮੀਨਲ ਵਿੱਚ ਬਹੁ-ਮੋਡਲ ਅਪਲੋਡ
 
 ਚਿੱਤਰ ਪੇਸਟ ਕਰੋ, ਫਾਈਲਾਂ ਖਿੱਚੋ, ਵੀਡੀਓ ਛੱਡੋ — ਸਿੱਧਾ ਆਪਣੇ SSH ਟਰਮੀਨਲ ਸੈਸ਼ਨ ਵਿੱਚ। AI ਹਰ ਚੀਜ਼ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ: ਗਲਤੀ ਦੇ ਸਕ੍ਰੀਨਸ਼ੌਟ, ਸੰਰਚਨਾ ਫਾਈਲਾਂ, ਡਿਪਲੋਇਮੈਂਟ ਵੀਡੀਓ, ਆਰਕੀਟੈਕਚਰ ਨਕਸ਼ੇ।
 
@@ -162,7 +162,7 @@ WIA SOOM ਦਾ AI ਏਜੰਟ ਸਮੱਸਿਆ ਦਾ ਪਤਾ ਲਗਾਉ
 
 ### ਸਭ ਲਈ
 
-**254 ਭਾਸ਼ਾਵਾਂ** — ਹਰ ਭਾਸ਼ਾ, ਹਰ ਲਿਪੀ, RTL ਸਹਾਇਤਾ। ਕੋਈ ਸਰਹੱਦਾਂ ਨਹੀਂ।
+**88 ਭਾਸ਼ਾਵਾਂ** — ਹਰ ਭਾਸ਼ਾ, ਹਰ ਲਿਪੀ, RTL ਸਹਾਇਤਾ। ਕੋਈ ਸਰਹੱਦਾਂ ਨਹੀਂ।
 
 **ਪੂਰੀ ਪਹੁੰਚਯੋਗਤਾ** — ਸਕ੍ਰੀਨ ਰੀਡਰ (ARIA), ਬ੍ਰੇਲ ਟਰਮੀਨਲ ਆਉਟਪੁੱਟ, ਉੱਚ ਵਿਰੋਧਤਾ ਮੋਡ, ਵਾਇਸ ਕਮਾਂਡ, ਕੀਬੋਰਡ ਨੈਵੀਗੇਸ਼ਨ, ਫੋਂਟ ਆਕਾਰ ਦਾ ਸਹੀ ਕਰਨਾ।
 
@@ -188,11 +188,11 @@ AI ਨੇ ਜਵਾਬ ਦਿੱਤਾ: *"ਹਾਂ, ਮੈਂ ਗੱਲ ਕਰ 
 
 AI ਨੇ ਜਵਾਬ ਦਿੱਤਾ: *"ਹਾਂ, ਮੈਂ ਚਿੱਤਰ ਪੜ੍ਹ ਸਕਦਾ ਹਾਂ! ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ?"*
 
-ਇਹ ਦੋ ਸਵਾਲ, ਜੋ ਮੇਰੇ ਆਪਣੇ ਐਪ ਵਿੱਚ ਕਿਸੇ ਨੇ ਪੁੱਛੇ ਜੋ ਨਹੀਂ ਜਾਣਦਾ ਸੀ ਕਿ CLI ਟਰਮੀਨਲ ਵਿੱਚ "ਅਸੰਭਵ" ਕੀ ਹੈ, ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ SSH ਟਰਮੀਨਲ ਬਣ ਗਏ ਜਿਸ ਵਿੱਚ ਚਿੱਤਰ ਅਪਲੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।
+ਇਹ ਦੋ ਸਵਾਲ, ਜੋ ਮੇਰੇ ਆਪਣੇ ਐਪ ਵਿੱਚ ਕਿਸੇ ਨੇ ਪੁੱਛੇ ਜੋ ਨਹੀਂ ਜਾਣਦਾ ਸੀ ਕਿ CLI ਟਰਮੀਨਲ ਵਿੱਚ "ਅਸੰਭਵ" ਕੀ ਹੈ, ਇੱਕ ਅਜਿਹਾ SSH ਟਰਮੀਨਲ ਬਣ ਗਏ ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਚਿੱਤਰ, ਫਾਈਲਾਂ ਅਤੇ ਵੀਡੀਓ ਡ੍ਰੈਗ ਅਤੇ ਡ੍ਰਾਪ ਕਰ ਸਕਦੇ ਹੋ।
 
-7 ਦਿਨ ਬਾਅਦ: 67,000+ ਕੋਡ ਦੀਆਂ ਲਾਈਨਾਂ। 59 ਪਲੱਗਇਨ। 254 ਭਾਸ਼ਾਵਾਂ। AI ਅਰੇਨਾ। ਸਵੈ-ਸੁਧਾਰ ਏਜੰਟ।
+7 ਦਿਨ ਬਾਅਦ: 67,000+ ਕੋਡ ਦੀਆਂ ਲਾਈਨਾਂ। 59 ਪਲੱਗਇਨ। 88 ਭਾਸ਼ਾਵਾਂ। AI ਅਰੇਨਾ। ਸਵੈ-ਸੁਧਾਰ ਏਜੰਟ।
 
-ਅਨੁਭਵੀ ਵਿਕਾਸਕਾਂ ਨੇ ਇਹ ਨਹੀਂ ਬਣਾਇਆ — ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ "ਜਾਣਿਆ" ਕਿ CLI ਟਰਮੀਨਲ ਵਿੱਚ ਚਿੱਤਰ ਕੰਮ ਨਹੀਂ ਕਰਦੇ। ਮੈਨੂੰ ਇਹ ਨਹੀਂ ਪਤਾ ਸੀ। ਇਸ ਲਈ ਮੈਂ ਸਿਰਫ ਪੁੱਛਿਆ।
+ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ ਸੀ ਕਿ CLI ਟਰਮੀਨਲ ਵਿੱਚ ਚਿੱਤਰਾਂ ਦਾ ਕੰਮ ਕਰਨਾ ਮੰਨਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਇਸ ਲਈ ਮੈਂ ਸਿਰਫ ਪੁੱਛਿਆ।
 
 > *ਤਿਆਰੀ ਵਿੱਚ 2 ਸਾਲ ਲੱਗੇ। ਬਣਾਉਣ ਵਿੱਚ 1 ਹਫ਼ਤਾ ਲੱਗਾ।*
 > *ਸੁੱਕੀ ਲੱਕੜ 2 ਸਾਲਾਂ ਲਈ ਢੇਰ ਕੀਤੀ ਗਈ। ਇਹ 1 ਸਕਿੰਟ ਵਿੱਚ ਅੱਗ ਲੱਗ ਗਈ।*
@@ -219,7 +219,7 @@ AI ਨੇ ਜਵਾਬ ਦਿੱਤਾ: *"ਹਾਂ, ਮੈਂ ਚਿੱਤਰ �
 | SSH + SFTP + ਐਡੀਟਰ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ਬਹੁ-ਮੋਡਲ ਅਪਲੋਡ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (ਅਨੰਤ) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 ਭਾਸ਼ਾਵਾਂ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 ਭਾਸ਼ਾਵਾਂ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ਪਹੁੰਚਯੋਗਤਾ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI ਏਜੰਟ / ਆਟੋਪੂਰਨਤਾ | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ਅਰੇਨਾ / ਕੌਂਸਲ | 33 ਟ੍ਰਾਇਲ | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## ਯੋਗਦਾਨ
 
-ਅਸੀਂ ਯੋਗਦਾਨਾਂ ਦਾ ਸਵਾਗਤ ਕਰਦੇ ਹਾਂ! ਦਿਸੋ [CONTRIBUTING.md](CONTRIBUTING.md) ਨੀਤੀਆਂ ਲਈ।
+WIA SOOM ਮਲਕੀਅਤੀ ਸੌਫਟਵੇਅਰ ਹੈ। ਬੱਗ ਰਿਪੋਰਟਾਂ ਅਤੇ ਫੀਚਰ ਬੇਨਤੀਆਂ ਦਾ ਸਵਾਗਤ ਹੈ — ਦੇਖੋ [CONTRIBUTING.md](CONTRIBUTING.md)।
 
 ---
 

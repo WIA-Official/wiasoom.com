@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Konke kukhulu kuhlelo olulodwa. Mahhala. Umthombo Ovulekile. Izilimi eziyi-254.
+Konke kukhulu kuhlelo olulodwa. Uhlelo lwamahhala luyatholakala. Izilimi eziyi-88.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Konke kukhulu kuhlelo olulodwa. Mahhala. Umthombo Ovulekile. Izilimi eziyi-254.
 <p align="center"><em>SUI (Soom User Interface) — Phuma impilo, AI ivela ephilile.</em></p>
 
 <p align="center">
-  <a href="#download">Landa</a> · <a href="https://wiasoom.com">Iwebhusayithi</a> · <a href="#-whats-never-been-done-before">Okusha</a> · <a href="#features">Izici</a> · <a href="#pricing">Izindleko</a>
+  <a href="#download">Landa</a> · <a href="https://wiasoom.com">Iwebhusayithi</a> · <a href="#-okuyenza-ihluke">Okusha</a> · <a href="#features">Izici</a> · <a href="#pricing">Izindleko</a>
 </p>
 
 <p align="center">
   🌐 <strong>Funda ngolimi lwakho:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Zonke Izilimi eziyi-255 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Zonke Izilimi eziyi-90 →</a>
 </p>
 
 ---
 
-## 🔥 Okungakaze kwenzeke ngaphambili
+## 🔥 Okuyenza Ihluke
 
-### 1. Ukulayisha Isithombe, Ifayela & Ividiyo ku-SSH Terminal — Okokuqala emhlabeni
+### 1. Ukulayisha Isithombe, Ifayela & Ividiyo ku-SSH Terminal
 
-Akukho CLI client emhlabeni evumela lokhu. Sikwakhe.
+Libonise i-AI lokho okukubonayo — ngqo ku-terminal.
 
 Faka isithombe sesikhala sephutha ku-SSH terminal yakho. Donsa ifayela le-log. Phonsa ividiyo yokuphuma engaphumeleli. I-AI iyakubona, iyahlaziya, futhi ikutshele ukuthi kukhona okungalungile — konke ngaphakathi kweseshini ye-terminal.
 
@@ -43,7 +43,7 @@ Faka isithombe sesikhala sephutha ku-SSH terminal yakho. Donsa ifayela le-log. P
 - **Ukukhishwa kwe-keyframe yevidiyo** — ffmpeg ihlaziya ividiyo isithombe ngesithombe
 - **Bonke abahlinzeki be-AI abathathu** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Le feature ayikaze ibe khona kunoma iyiphi client ye-terminal — noma kuphi.
+Akukho ukukopishela amafayela kuseva kuqala — konke kwenzeka ngaphakathi kweseshini ye-terminal.
 
 ### 2. AI Arena — Impi Yezinhlamvu Eziningi
 
@@ -72,9 +72,9 @@ I-agent ye-AI ye-WIA SOOM ibona inkinga, iyahlola imbangela, ikhiqiza uhlelo lok
 | Postman / Bruno | Ikhclient ye-API eyakhelwe ngaphakathi (REST/GraphQL/WS) | **Mahhala** |
 | crontab.guru / Doppler | Umhleli we-cron obonakalayo + umphathi we-.env | **Mahhala** |
 
-### 5. Le README Ikhona Ngemibhalo Engama-255
+### 5. Le README Ikhona Ngemibhalo Engama-90
 
-Izilimi eziyi-254 + Braille. Kubandakanya izilimi zomdabu nezincane. Ngoba wonke umthuthukisi emhlabeni ufanele ukufunda ngama-tools abo ngolimi lwabo.
+Izilimi eziyi-86 + Braille. Kubandakanya izilimi zomdabu nezincane. Ngoba wonke umthuthukisi emhlabeni ufanele ukufunda ngama-tools abo ngolimi lwabo.
 
 ---
 
@@ -127,7 +127,7 @@ Amathuluzi amanye enza into eyodwa. I-WIA SOOM iyenza emithonjeni emihlanu — e
 
 **Voice Interface** — Khuluma imiyalo, uzwe izimpendulo. Ukuphatha iseva ngaphandle kwezandla.
 
-### Multimodal Upload (Okokuqala emhlabeni ku-CLI)
+### Multimodal Upload ku-Terminal
 
 Faka izithombe, udonse amafayela, phonsa ama-video — ngqo ku-seshini yakho ye-SSH terminal. I-AI ihlaziya konke: izithombe zephutha, amafayela wokumisa, ama-video okuphuma, ama-diagram wezakhiwo.
 
@@ -163,7 +163,7 @@ Faka izithombe, udonse amafayela, phonsa ama-video — ngqo ku-seshini yakho ye-
 
 ### For Everyone
 
-**Izilimi eziyi-254** — Zonke izilimi, zonke izincwadi, ukwesekwa kwe-RTL. Akukho mikhawulo.
+**Izilimi eziyi-88** — Zonke izilimi, zonke izincwadi, ukwesekwa kwe-RTL. Akukho mikhawulo.
 
 **Ukufinyeleleka Okugcwele** — Umfundi wesikrini (ARIA), ukuphuma kwe-terminal ye-braille, imodi yokuphikisana, imiyalo yephimbo, ukuhamba ngekhibhodi, ukulungiswa kwesisindo sefonti.
 
@@ -189,11 +189,11 @@ Bese ngibuza: **"Ungafunda izithombe?"**
 
 I-AI yaphendula: *"Yebo, ngiyakwazi ukufunda izithombe! Uthanda ini?"*
 
-Le mibuzo emibili, ebuzwa ngaphakathi kohlelo lwami ngothile ongazange azi ukuthi "akunakwenzeka" ku-terminal ye-CLI, yaba yi-terminal yokuqala ye-SSH emhlabeni enokulayisha izithombe.
+Le mibuzo emibili, ebuzwa ngaphakathi kohlelo lwami ngothile ongazange azi ukuthi "akunakwenzeka" ku-terminal ye-CLI, yaba yi-terminal ye-SSH ongafaka kuyo izithombe, amafayela nevidiyo ngokudonsela nokuphonsa.
 
-Ezinsukwini ezi-7 ezilandelayo: imigqa engaphezu kuka-67,000 yekhodi. Amathuluzi angama-59. Izilimi eziyi-254. I-AI Arena. Abagibeli abazitholayo.
+Ezinsukwini ezi-7 ezilandelayo: imigqa engaphezu kuka-67,000 yekhodi. Amathuluzi angama-59. Izilimi eziyi-88. I-AI Arena. Abagibeli abazitholayo.
 
-Abathuthukisi abanolwazi bangeke bakhe lokhu — ngoba "bazi" ukuthi izithombe azisebenzi ku-terminal ye-CLI. Angizange ngazi lokho. Ngakho ngabuza nje.
+Angizange ngazi ukuthi izithombe azizange zihlose ukusebenza ku-terminal ye-CLI. Ngakho ngabuza nje.
 
 > *Ukulungiselela kuthathe iminyaka emibili. Ukwakhiwa kuthathe isonto elilodwa.*
 > *I-wood eyomile ibhujiswe iminyaka emibili. Yaqhuma emzuzwini owodwa.*
@@ -220,7 +220,7 @@ Abathuthukisi abanolwazi bangeke bakhe lokhu — ngoba "bazi" ukuthi izithombe a
 | SSH + SFTP + Umhleli | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (unlimited) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Izilimi eziyi-254 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Izilimi eziyi-88 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ukufinyeleleka | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | I-AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 trials | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Ukubambisana
 
-Siyakwamukela ukufaka! Bheka [CONTRIBUTING.md](CONTRIBUTING.md) ukuze uthole iziqondiso.
+I-WIA SOOM iyisofthiwe enemvume yobunikazi. Imibiko yamaphutha nezicelo zezici ziyamukelwa — bheka [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

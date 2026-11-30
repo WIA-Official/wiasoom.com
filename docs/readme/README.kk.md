@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Алдымен 5-in-1 Сервер Операциялары Платформасы</strong></p>
 <p align="center">
 SSH Терминалы + AI Агенті + Код Редакторы + SFTP + Көріну<br>
-Барлығы бір қосымшада. Тегін. Ашық Код. 254 Тіл.
+Барлығы бір қосымшада. Тегін жоспар бар. 88 Тіл.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Терминалы + AI Агенті + Код Редакторы + SFTP + К
 <p align="center"><em>SUI (Soom Пайдаланушы Интерфейсі) — Тіршілік енгізіңіз, AI тірі болады.</em></p>
 
 <p align="center">
-  <a href="#download">Жүктеп алу</a> · <a href="https://wiasoom.com">Веб-сайт</a> · <a href="#-whats-never-been-done-before">Жаңа не бар</a> · <a href="#features">Мүмкіндіктер</a> · <a href="#pricing">Бағалар</a>
+  <a href="#download">Жүктеп алу</a> · <a href="https://wiasoom.com">Веб-сайт</a> · <a href="#-оның-айырмашылығы-неде">Жаңа не бар</a> · <a href="#features">Мүмкіндіктер</a> · <a href="#pricing">Бағалар</a>
 </p>
 
 <p align="center">
   🌐 <strong>Сіздің тіліңізде оқыңыз:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Барлық 255 Тіл →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Барлық 90 Тіл →</a>
 </p>
 
 ---
 
-## 🔥 Жаңа не бар
+## 🔥 Оның айырмашылығы неде
 
-### 1. SSH Терминалында Сурет, Файл & Бейне Жүктеу — Дүниежүзіндегі Бірінші
+### 1. SSH Терминалында Сурет, Файл & Бейне Жүктеу
 
-Жер бетінде ешбір CLI клиенті мұны істей алмайды. Біз оны жасадық.
+AI-ға өзіңіз көріп тұрғанды көрсетіңіз — тікелей терминалдан.
 
 SSH терминалына қате туралы скриншотты қойыңыз. Лог файлын сүйреңіз. Сәтсіз орналастырудың бейнесін тастаңыз. AI оны көреді, талдайды және не дұрыс емес екенін айтады — барлығы терминал сессиясының ішінде.
 
@@ -43,7 +43,7 @@ SSH терминалына қате туралы скриншотты қойың
 - **Бейне кадрларын шығару** — ffmpeg бейнені кадр бойынша талдайды
 - **Барлық 3 AI провайдері** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Бұл функция ешбір терминал клиентінде болған емес — еш жерде.
+Алдымен файлдарды серверден көшірудің қажеті жоқ — бәрі терминал сессиясының ішінде орындалады.
 
 ### 2. AI Аренасы — Көп-агентті Бәсекелестік
 
@@ -72,9 +72,9 @@ WIA SOOM-ның AI агенті мәселені анықтайды, түпкі 
 | Postman / Bruno | Интеграцияланған API клиенті (REST/GraphQL/WS) | **Тегін** |
 | crontab.guru / Doppler | Көрнекі cron редакторы + .env менеджері | **Тегін** |
 
-### 5. Бұл README 255 Нұсқада Бар
+### 5. Бұл README 87 Нұсқада Бар
 
-254 тіл + Брайль. Жергілікті және азшылық тілдерін қамтиды. Өйткені жер бетіндегі әрбір әзірлеуші өз құралдары туралы өз тілінде оқуға құқылы.
+86 тіл + Брайль. Жергілікті және азшылық тілдерін қамтиды. Өйткені жер бетіндегі әрбір әзірлеуші өз құралдары туралы өз тілінде оқуға құқылы.
 
 ---
 
@@ -126,7 +126,7 @@ WIA SOOM-ның AI агенті мәселені анықтайды, түпкі 
 
 **Дыбыстық Интерфейс** — Командаларды айтыңыз, жауаптарды естіңіз. Қолсыз серверді басқару.
 
-### Көпмодальды Жүктеу (CLI-де Дүниежүзіндегі Бірінші)
+### Терминалда Көпмодальды Жүктеу
 
 Суреттерді қойыңыз, файлдарды сүйреңіз, бейнелерді тастаңыз — тікелей SSH терминал сессиясына. AI бәрін талдайды: қате скриншоттары, конфигурация файлдары, орналастыру бейнелері, архитектура диаграммалары.
 
@@ -162,7 +162,7 @@ WIA SOOM-ның AI агенті мәселені анықтайды, түпкі 
 
 ### Барлығына
 
-**254 Тіл** — Әр тіл, әр жазу, RTL қолдауы. Шекаралар жоқ.
+**88 Тіл** — Әр тіл, әр жазу, RTL қолдауы. Шекаралар жоқ.
 
 **Толық Қолжетімділік** — Экран оқырманы (ARIA), Брайль терминал шығуы, жоғары контраст режимі, дыбыстық командалар, пернетақта навигациясы, шрифт өлшемін реттеу.
 
@@ -188,11 +188,11 @@ AI жауап берді: *"Иә, мен сөйлей аламын. Сізге �
 
 AI жауап берді: *"Иә, мен суреттерді оқи аламын! Сізге не қажет?"*
 
-Бұл екі сұрақ, CLI терминалында "мүмкін емес" не екенін білмейтін адам тарапынан менің өз қосымшамда қойылған, әлемдегі бірінші SSH терминалын сурет жүктеумен жасады.
+Бұл екі сұрақ, CLI терминалында "мүмкін емес" не екенін білмейтін адам тарапынан менің өз қосымшамда қойылған, суреттерді, файлдарды және бейнені сүйреп апарып тастауға болатын SSH терминалын жасады.
 
-7 күннен кейін: 67,000-нан астам код жолдары. 59 плагин. 254 тіл. AI Аренасы. Өз-өзін жөндейтін агенттер.
+7 күннен кейін: 67,000-нан астам код жолдары. 59 плагин. 88 тіл. AI Аренасы. Өз-өзін жөндейтін агенттер.
 
-Тәжірибелі әзірлеушілер мұны ешқашан жасаған емес — өйткені олар "суреттердің CLI терминалдарында жұмыс істемейтінін" "білді". Мен мұны білмедім. Сондықтан мен тек сұрадым.
+Мен суреттердің CLI терминалында жұмыс істемеуі тиіс екенін білмедім. Сондықтан мен тек сұрадым.
 
 > *Дайындық 2 жыл алды. Құрастыру 1 апта алды.*
 > *Құрғақ ағаш 2 жыл бойы жиналды. 1 секундта отқа оранды.*
@@ -219,7 +219,7 @@ AI жауап берді: *"Иә, мен суреттерді оқи аламы�
 | SSH + SFTP + Редактор | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Көпмодальды Жүктеу | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (шексіз) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Тіл | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Тіл | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Қолжетімділік | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Агент / Автотолтыру | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Арена / Кеңес | 33 сынақ | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Қатысу
 
-Біз қатысуларды қуана қабылдаймыз! Нұсқаулықтар үшін [CONTRIBUTING.md](CONTRIBUTING.md) қараңыз.
+WIA SOOM — жеке меншік бағдарламалық жасақтама. Қателер туралы хабарламалар мен функция сұраныстары қабылданады — [CONTRIBUTING.md](CONTRIBUTING.md) қараңыз.
 
 ---
 

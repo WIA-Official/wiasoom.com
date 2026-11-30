@@ -6,12 +6,12 @@
 <p align="center"><strong>Ardán Oibríochtaí Freastala AI-First 5-in-1</strong></p>
 <p align="center">
 SSH Terminal + Gníomhaire AI + Editor Cód + SFTP + Feasacht<br>
-Gach rud i gclár amháin. Saor. Foinse Oscailte. 254 Teangacha.
+Gach rud i gclár amháin. Plean saor ar fáil. 88 Teangacha.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Gach rud i gclár amháin. Saor. Foinse Oscailte. 254 Teangacha.
 <p align="center"><em>SUI (Comhoibriú Úsáideora Soom) — Anáil isteach, tagann AI chun beatha.</em></p>
 
 <p align="center">
-  <a href="#download">Íoslódáil</a> · <a href="https://wiasoom.com">Suíomh Gréasáin</a> · <a href="#-whats-never-been-done-before">Cad atá Nua</a> · <a href="#features">Gnéithe</a> · <a href="#pricing">Praghsáil</a>
+  <a href="#download">Íoslódáil</a> · <a href="https://wiasoom.com">Suíomh Gréasáin</a> · <a href="#-cad-a-fhágann-go-bhfuil-sé-difriúil">Cad atá Nua</a> · <a href="#features">Gnéithe</a> · <a href="#pricing">Praghsáil</a>
 </p>
 
 <p align="center">
   🌐 <strong>Léigh i do theanga:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Gach 255 Teanga →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Gach 90 Teanga →</a>
 </p>
 
 ---
 
-## 🔥 Cad atá Nua
+## 🔥 Cad a Fhágann go bhfuil sé Difriúil
 
-### 1. Uaslódáil Íomhá, Comhad & Físeán i gTerminal SSH — An chéad uair ar domhan
+### 1. Uaslódáil Íomhá, Comhad & Físeán sa gTerminal SSH
 
-Níl aon chliant CLI ar domhan a ligeann duit é seo a dhéanamh. Rinneamar é.
+Taispeáin don AI an rud a fheiceann tú — díreach ón gterminal.
 
 Greamaigh scáileán de earráid isteach i do gterminal SSH. Tarraing comhad loga. Cuir físeán de thógáil a theip isteach. Feiceann an AI é, déanann sé anailís air, agus insíonn sé duit cad atá mícheart — uile laistigh de sheisiún an gterminal.
 
@@ -43,7 +43,7 @@ Greamaigh scáileán de earráid isteach i do gterminal SSH. Tarraing comhad log
 - **Bainistíocht eochairfhíse** — déanann ffmpeg anailís ar fhíseán ar gach fráma
 - **Gach 3 soláthraí AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ní raibh an gné seo ann i gcliant gterminal ar bith — in áit ar bith.
+Gan comhaid a chóipeáil amach ón bhfreastalaí ar dtús — tarlaíonn gach rud laistigh de sheisiún an gterminal.
 
 ### 2. Arena AI — Comhoibriú Ilghníomhach
 
@@ -72,9 +72,9 @@ Tugann gníomhaire AI WIA SOOM faoi deara an fhadhb, déanann sé diagnóis ar a
 | Postman / Bruno | Cliant API comhoibrithe (REST/GraphQL/WS) | **Saor** |
 | crontab.guru / Doppler | Eagarthóir crontab amhairc + bainisteoir .env | **Saor** |
 
-### 5. Tá an README seo ann i 255 leagan
+### 5. Tá an README seo ann i 87 leagan
 
-254 teanga + Braille. Áireamh teangacha dúchasacha agus mionlaigh. Toisc go bhfuil ceart ag gach forbróir ar domhan a bheith in ann a gcuid uirlisí a léamh ina dteanga féin.
+86 teanga + Braille. Áireamh teangacha dúchasacha agus mionlaigh. Toisc go bhfuil ceart ag gach forbróir ar domhan a bheith in ann a gcuid uirlisí a léamh ina dteanga féin.
 
 ---
 
@@ -127,7 +127,7 @@ Déanann uirlisí eile rud amháin. Déanann WIA SOOM cúig — i gconair amhái
 
 **Comhoibriú Gutha** — Labhair orduithe, éist le freagraí. Bainistíocht freastalaí gan lámha.
 
-### Uaslódáil Ilghníomhach (An chéad uair ar domhan i CLI)
+### Uaslódáil Ilghníomhach sa gTerminal
 
 Greamaigh íomhánna, tarraing comhoibrithe, cuir físeáin isteach — go díreach isteach i do sheisiún gterminal SSH. Déanann AI anailís ar gach rud: scáileáin earráid, comhoibrithe comhoibrithe, físeáin tógála, léarscáileanna ailtireachta.
 
@@ -163,7 +163,7 @@ Greamaigh íomhánna, tarraing comhoibrithe, cuir físeáin isteach — go díre
 
 ### Do Gach Duine
 
-**254 Teangacha** — Gach teanga, gach script, tacaíocht RTL. Gan teorainneacha.
+**88 Teangacha** — Gach teanga, gach script, tacaíocht RTL. Gan teorainneacha.
 
 **Rochtain Iomlán** — Léitheoir scáileáin (ARIA), aschur gterminal braille, mód ard-choibhneasta, orduithe gutha, nascleanúint ar an eochair, coigeartú méid cló.
 
@@ -189,11 +189,11 @@ Ansin d'iarr mé: **"An féidir leat íomhánna a léamh?"**
 
 D'fhreagair an AI: *"Is féidir, is féidir liom íomhánna a léamh! Cad atá uait?"*
 
-Bhí na dhá cheist sin, a cuireadh isteach i mo chláir féin ag duine nach raibh a fhios aige cad a bhí "dodhéanta" i gterminal CLI, mar thoradh ar an gterminal SSH ar domhan le uaslódáil íomhá.
+Bhí na dhá cheist sin, a cuireadh isteach i mo chláir féin ag duine nach raibh a fhios aige cad a bhí "dodhéanta" i gterminal CLI, mar thoradh ar gterminal SSH inar féidir leat íomhánna, comhaid agus físeáin a tharraingt & a scaoileadh isteach ann.
 
-7 lá ina dhiaidh sin: 67,000+ líne cód. 59 plugins. 254 teangacha. Arena AI. Gníomhaire leigheas féin.
+7 lá ina dhiaidh sin: 67,000+ líne cód. 59 plugins. 88 teangacha. Arena AI. Gníomhaire leigheas féin.
 
-Níor thóg forbróirí taithí é seo — toisc go "bhí a fhios acu" nach n-oibríonn íomhánna i gcliant gterminal CLI. Ní raibh a fhios agam sin. Mar sin, d'iarr mé.
+Ní raibh a fhios agam nár cheart d'íomhánna oibriú i dterminal CLI. Mar sin, d'iarr mé.
 
 > *Tógáil thóg 2 bhliain. Tógáil thóg 1 seachtain.*
 > *Bhí an adhmad tirim leagtha ar feadh 2 bhliain. Dhoirt sé lasair i 1 soicind.*
@@ -220,7 +220,7 @@ Níor thóg forbróirí taithí é seo — toisc go "bhí a fhios acu" nach n-oi
 | SSH + SFTP + Eagarthóir | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Uaslódáil Ilghníomhach | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (neamhtheoranta) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Teangacha | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Teangacha | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Rochtain | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Gníomhaire AI / Uathoibriú | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Conradh | 33 triail | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Contributing
 
-Fáiltímid roimh chúnamh! Féach [CONTRIBUTING.md](CONTRIBUTING.md) le haghaidh treoracha.
+Is bogearraí dílseánaigh é WIA SOOM. Fáiltear roimh thuairiscí fabht agus iarratais ar ghnéithe — féach [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

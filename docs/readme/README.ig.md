@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Ihe niile n'otu ngwa. N'efu. Open Source. Asụsụ 254.
+Ihe niile n'otu ngwa. Atụmatụ n'efu dị. Asụsụ 88.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Ihe niile n'otu ngwa. N'efu. Open Source. Asụsụ 254.
 <p align="center"><em>SUI (Soom User Interface) — Nwee ndụ n'ime, AI na-abịa ndụ.</em></p>
 
 <p align="center">
-  <a href="#download">Budata</a> · <a href="https://wiasoom.com">Websaịtị</a> · <a href="#-whats-never-been-done-before">Kedu ihe ọhụrụ</a> · <a href="#features">Njirimara</a> · <a href="#pricing">Ọnụahịa</a>
+  <a href="#download">Budata</a> · <a href="https://wiasoom.com">Websaịtị</a> · <a href="#-ihe-na-eme-ka-ọ-dị-iche">Kedu ihe ọhụrụ</a> · <a href="#features">Njirimara</a> · <a href="#pricing">Ọnụahịa</a>
 </p>
 
 <p align="center">
   🌐 <strong>Gụọ na asụsụ gị:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All 255 Languages →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All Languages →</a>
 </p>
 
 ---
 
-## 🔥 Kedu ihe a na-emeghị mgbe ọ bụla
+## 🔥 Ihe Na-eme ka ọ dị iche
 
-### 1. Nkwado Foto, Faịlụ & Vidiyo na SSH Terminal — Nke mbụ n'ụwa
+### 1. Nkwado Foto, Faịlụ & Vidiyo na SSH Terminal
 
-Enweghị CLI onye ahịa n'ala na-enye gị ohere ime nke a. Anyị wuru ya.
+Gosi AI ihe ị na-ahụ — ozugbo site na terminal.
 
 Tinye foto nke njehie na SSH terminal gị. Dọrọ faịlụ ndekọ. Tinye vidiyo nke nkwado na-adịghị arụ ọrụ. AI na-ahụ ya, na-enyocha ya, na-agwa gị ihe na-ezighị ezi — niile n'ime oge terminal.
 
@@ -43,7 +43,7 @@ Tinye foto nke njehie na SSH terminal gị. Dọrọ faịlụ ndekọ. Tinye vi
 - **Nwepụta vidiyo keyframe** — ffmpeg na-enyocha vidiyo n'ogologo
 - **All 3 AI providers** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Njirimara a adịghịzi na onye ahịa terminal ọ bụla — n'ebe ọ bụla.
+Enweghị mkpa ibu faịlụ ahụ si na sava buru ụzọ — ihe niile na-eme n'ime oge terminal.
 
 ### 2. AI Arena — Mgbatị Multi-Agent
 
@@ -72,9 +72,9 @@ AI agent nke WIA SOOM na-achọpụta nsogbu ahụ, na-enyocha isi ihe kpatara y
 | Postman / Bruno | Onye ahịa API etinyere (REST/GraphQL/WS) | **N'efu** |
 | crontab.guru / Doppler | Onye nchịkọta cron nke na-ahụ anya + njikwa .env | **N'efu** |
 
-### 5. README a dị na ụdị 255
+### 5. README a dị na ụdị 87
 
-Asụsụ 254 + Braille. Gụnyere asụsụ ndị a na-ahụkarị na ndị na-erughị eru. N'ihi na onye mmepe ọ bụla n'ala kwesịrị ịgụ banyere ngwaọrụ ha n'asụsụ ha.
+Asụsụ 86 + Braille. Gụnyere asụsụ ndị a na-ahụkarị na ndị na-erughị eru. N'ihi na onye mmepe ọ bụla n'ala kwesịrị ịgụ banyere ngwaọrụ ha n'asụsụ ha.
 
 ---
 
@@ -127,7 +127,7 @@ Ngwa ndị ọzọ na-eme otu ihe. WIA SOOM na-eme ise — n'otu windo.
 
 **Voice Interface** — Kwụọ iwu, nụ nzaghachi. Nchekwa sava na-enweghị aka.
 
-### Multimodal Upload (Nke mbụ n'ụwa na CLI)
+### Multimodal Upload na Terminal
 
 Tinye foto, dọrọ faịlụ, tinye vidiyo — ozugbo na oge SSH terminal gị. AI na-enyocha ihe niile: foto njehie, faịlụ nhazi, vidiyo nkwado, eserese nhazi.
 
@@ -163,7 +163,7 @@ Tinye foto, dọrọ faịlụ, tinye vidiyo — ozugbo na oge SSH terminal gị
 
 ### Maka Onye Ọ bụla
 
-**Asụsụ 254** — Asụsụ niile, ederede niile, nkwado RTL. Enweghị oke.
+**Asụsụ 88** — Asụsụ niile, ederede niile, nkwado RTL. Enweghị oke.
 
 **Nchekwa zuru ezu** — Ntụgharị anya (ARIA), output terminal braille, ọnọdụ dị elu, iwu olu, ịnyagharịa keyboard, nhazi nha font.
 
@@ -189,11 +189,11 @@ Mgbe ahụ, m jụrụ: **"Ị nwere ike ịgụ foto?"**
 
 AI zara: *"Ee, m nwere ike ịgụ foto! Kedu ihe ị chọrọ?"*
 
-Ajụjụ abụọ a, jụrụ n'ime ngwa m nke onye na-amaghị ihe bụ "nweghị ike" na terminal CLI, ghọrọ terminal SSH mbụ n'ụwa nwere nkwado foto.
+Ajụjụ abụọ a, jụrụ n'ime ngwa m nke onye na-amaghị ihe bụ "nweghị ike" na terminal CLI, ghọrọ terminal SSH ebe ị nwere ike ịdọrọ ma tinye foto, faịlụ na vidiyo.
 
-Ụbọchị 7 ka e mesịrị: 67,000+ ahịrị koodu. 59 plugins. Asụsụ 254. AI Arena. Ndị na-agba ọsọ onwe ha.
+Ụbọchị 7 ka e mesịrị: 67,000+ ahịrị koodu. 59 plugins. Asụsụ 88. AI Arena. Ndị na-agba ọsọ onwe ha.
 
-Ndị mmepe nwere ahụmịhe anaghị arụ ọrụ a — n'ihi na ha "mara" na foto adịghị arụ ọrụ na terminal CLI. Amaghị m nke ahụ. Ya mere, m jụrụ.
+Amaghị m na foto ekwesịghị ịrụ ọrụ na terminal CLI. Ya mere, m jụrụ.
 
 > *Ikwadebe were afọ 2. Wulite were izu 1.*
 > *Wood na-adịghị mmiri a na-edozi afọ 2. O jidere ọkụ na nkeji 1.*
@@ -220,7 +220,7 @@ Ndị mmepe nwere ahụmịhe anaghị arụ ọrụ a — n'ihi na ha "mara" na
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (na-enweghị oke) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Asụsụ 254 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Asụsụ 88 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Nchekwa | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 nnwale | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Ikwado
 
-Anyị na-anabata nkwado! Lee [CONTRIBUTING.md](CONTRIBUTING.md) maka ntuziaka.
+WIA SOOM bụ sọftụwia nke nwe ya. A na-anabata akụkọ njehie na arịrịọ njirimara — lee [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

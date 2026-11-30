@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Ensimmäinen 5-in-1 Palvelin Toimintojen Alusta</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Koodieditori + SFTP + Havainnointi<br>
-Kaikki yhdessä sovelluksessa. Ilmainen. Avoin lähdekoodi. 254 Kieltä.
+Kaikki yhdessä sovelluksessa. Ilmainen suunnitelma saatavilla. 88 Kieltä.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Julkaisu"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Kieltä">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Kieltä">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Laajennusta">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Lisenssi">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Alustat">
@@ -20,21 +20,21 @@ Kaikki yhdessä sovelluksessa. Ilmainen. Avoin lähdekoodi. 254 Kieltä.
 <p align="center"><em>SUI (Soom Käyttöliittymä) — Anna elämän virrata, AI herää eloon.</em></p>
 
 <p align="center">
-  <a href="#download">Lataa</a> · <a href="https://wiasoom.com">Verkkosivusto</a> · <a href="#-whats-never-been-done-before">Uutta</a> · <a href="#features">Ominaisuudet</a> · <a href="#pricing">Hinnat</a>
+  <a href="#download">Lataa</a> · <a href="https://wiasoom.com">Verkkosivusto</a> · <a href="#-mikä-tekee-siitä-erilaisen">Uutta</a> · <a href="#features">Ominaisuudet</a> · <a href="#pricing">Hinnat</a>
 </p>
 
 <p align="center">
   🌐 <strong>Lue omalla kielelläsi:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Kaikki 255 Kieltä →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Kaikki 87 Kieltä →</a>
 </p>
 
 ---
 
-## 🔥 Uutta, mitä ei ole koskaan ennen tehty
+## 🔥 Mikä tekee siitä erilaisen
 
-### 1. Kuvien, Tiedostojen & Videoiden Lataus SSH Terminalissa — Maailman Ensimmäinen
+### 1. Kuvien, Tiedostojen & Videoiden Lataus SSH Terminalissa
 
-Mikään CLI-asiakasohjelma ei salli tätä. Me rakennimme sen.
+Näytä AI:lle se, minkä itse näet — suoraan terminaalista.
 
 Liitä virhekuva SSH-terminaliisi. Vedä lokitiedosto. Pudota video epäonnistuneesta käyttöönotosta. AI näkee sen, analysoi sen ja kertoo, mikä on vialla — kaikki terminaalisession sisällä.
 
@@ -43,7 +43,7 @@ Liitä virhekuva SSH-terminaliisi. Vedä lokitiedosto. Pudota video epäonnistun
 - **Videon avainkuvakeanalyysi** — ffmpeg analysoi videota kuva kerrallaan
 - **Kaikki 3 AI-toimittajaa** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Tätä ominaisuutta ei ole koskaan ollut missään terminaali-asiakasohjelmassa — missään.
+Ei tarvitse ensin kopioida tiedostoja palvelimelta — kaikki tapahtuu terminaalisession sisällä.
 
 ### 2. AI Arena — Moni-Agentti Taistelu
 
@@ -72,9 +72,9 @@ WIA SOOMin AI-agentti havaitsee ongelman, diagnosoi juurisyyn, laatii korjaussuu
 | Postman / Bruno | Sisäänrakennettu API-asiakas (REST/GraphQL/WS) | **Ilmainen** |
 | crontab.guru / Doppler | Visuaalinen cron-editori + .env-hallinta | **Ilmainen** |
 
-### 5. Tämä README On Saatavilla 255 Versiossa
+### 5. Tämä README On Saatavilla 87 Versiossa
 
-254 kieltä + Braille. Mukana alkuperäiskansojen ja vähemmistökielten. Koska jokaisella kehittäjällä maapallolla on oikeus lukea työkaluistaan omalla kielellään.
+86 kieltä + Braille. Mukana alkuperäiskansojen ja vähemmistökielten. Koska jokaisella kehittäjällä maapallolla on oikeus lukea työkaluistaan omalla kielellään.
 
 ---
 
@@ -127,7 +127,7 @@ Muut työkalut tekevät yhden asian. WIA SOOM tekee viisi — yhdessä ikkunassa
 
 **Ääniliittymä** — Puhu komentoja, kuule vastauksia. Käsivapaa palvelinhallinta.
 
-### Monimuotoinen Lataus (Maailman Ensimmäinen CLI:ssä)
+### Monimuotoinen Lataus Terminaalissa
 
 Liitä kuvia, vedä tiedostoja, pudota videoita — suoraan SSH-terminalisessioon. AI analysoi kaiken: virhekuvakaappaukset, konfiguraatiotiedostot, käyttöönotto videot, arkkitehtuurikaaviot.
 
@@ -163,7 +163,7 @@ Liitä kuvia, vedä tiedostoja, pudota videoita — suoraan SSH-terminalisessioo
 
 ### Kaikille
 
-**254 Kieltä** — Jokainen kieli, jokainen kirjoitusmuoto, RTL-tuki. Ei rajoja.
+**88 Kieltä** — Jokainen kieli, jokainen kirjoitusmuoto, RTL-tuki. Ei rajoja.
 
 **Täydellinen Esteettömyys** — Näytönlukija (ARIA), braille-terminaalilähtö, korkean kontrastin tila, äänikomennot, näppäimistön navigointi, fonttikoon säätö.
 
@@ -189,11 +189,11 @@ Sitten kysyin: **"Voitko lukea kuvia?"**
 
 AI vastasi: *"Kyllä, voin lukea kuvia! Mitä tarvitset?"*
 
-Nämä kaksi kysymystä, jotka esitettiin omassa sovelluksessani henkilön toimesta, joka ei tiennyt, mikä oli "mahdotonta" CLI-terminaalissa, muuttui maailman ensimmäiseksi SSH-terminaaliksi, jossa on kuvien lataus.
+Nämä kaksi kysymystä, jotka esitettiin omassa sovelluksessani henkilön toimesta, joka ei tiennyt, mikä oli "mahdotonta" CLI-terminaalissa, muuttui SSH-terminaaliksi, johon voi vetää ja pudottaa kuvia, tiedostoja ja videoita.
 
-7 päivää myöhemmin: yli 58 000 koodiriviä. 59 laajennusta. 254 kieltä. AI Arena. Itseparantavat agentit.
+7 päivää myöhemmin: yli 58 000 koodiriviä. 59 laajennusta. 88 kieltä. AI Arena. Itseparantavat agentit.
 
-Kokeneet kehittäjät eivät koskaan rakentaneet tätä — koska he "tiesivät", että kuvat eivät toimi CLI-terminaaleissa. En tiennyt sitä. Joten kysyin vain.
+En tiennyt, ettei kuvien pitänyt toimia CLI-terminaalissa. Joten kysyin vain.
 
 > *Valmistelu kesti 2 vuotta. Rakentaminen kesti 1 viikon.*
 > *Kuiva puu oli pinottu 2 vuotta. Se syttyi tuleen 1 sekunnissa.*
@@ -220,7 +220,7 @@ Kokeneet kehittäjät eivät koskaan rakentaneet tätä — koska he "tiesivät"
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Monimuotoinen Lataus | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (rajattomasti) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Kieltä | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Kieltä | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Esteettömyys | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agentti / Automaattinen Täydennys | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Neuvosto | 33 kokeilua | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Osallistuminen
 
-Tervetuloa osallistumaan! Katso [CONTRIBUTING.md](CONTRIBUTING.md) ohjeita varten.
+WIA SOOM on suljetun lähdekoodin ohjelmisto. Virheraportit ja ominaisuuspyynnöt ovat tervetulleita — katso [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

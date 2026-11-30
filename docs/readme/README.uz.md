@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Barchasi bitta ilovada. Bepul. Ochiq manba. 254 til.
+Barchasi bitta ilovada. Bepul reja mavjud. 88 til.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Barchasi bitta ilovada. Bepul. Ochiq manba. 254 til.
 <p align="center"><em>SUI (Soom User Interface) — Hayot bering, AI jonlanadi.</em></p>
 
 <p align="center">
-  <a href="#download">Yuklab olish</a> · <a href="https://wiasoom.com">Veb-sayt</a> · <a href="#-whats-never-been-done-before">Yangi nimalar</a> · <a href="#features">Xususiyatlar</a> · <a href="#pricing">Narxlar</a>
+  <a href="#download">Yuklab olish</a> · <a href="https://wiasoom.com">Veb-sayt</a> · <a href="#-uni-nima-farqlantiradi">Yangi nimalar</a> · <a href="#features">Xususiyatlar</a> · <a href="#pricing">Narxlar</a>
 </p>
 
 <p align="center">
   🌐 <strong>O'z tilingizda o'qing:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Barcha 255 til →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Barcha 90 til →</a>
 </p>
 
 ---
 
-## 🔥 Yana hech qachon amalga oshirilmagan narsa
+## 🔥 Uni nima farqlantiradi
 
-### 1. SSH Terminalda Rasm, Fayl va Video Yuklash — Dunyoning birinchi
+### 1. SSH Terminalda Rasm, Fayl va Video Yuklash
 
-Yerda hech qanday CLI mijoz sizga buni qilishga ruxsat bermaydi. Biz buni yaratdik.
+AIga o'zingiz ko'rgan narsani ko'rsating — to'g'ridan-to'g'ri terminaldan.
 
 SSH terminalingizga xato skrinshotini joylashtiring. Log faylini torting. Muvaffaqiyatsiz joylashtirish videosini tashlang. AI buni ko'radi, tahlil qiladi va terminal sessiyasi ichida nima noto'g'ri ekanligini aytadi.
 
@@ -43,7 +43,7 @@ SSH terminalingizga xato skrinshotini joylashtiring. Log faylini torting. Muvaff
 - **Video kalit ramkalarini chiqarish** — ffmpeg har bir video ramkasini tahlil qiladi
 - **Barcha 3 AI ta'minotchilari** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Bu xususiyat hech qanday terminal mijozida mavjud emas — hech joyda.
+Avval fayllarni serverdan ko'chirib olish shart emas — hammasi terminal sessiyasi ichida bajariladi.
 
 ### 2. AI Arena — Ko'p Agentlar Jangi
 
@@ -72,9 +72,9 @@ WIA SOOMning AI agenti muammoni aniqlaydi, sababini tashxislaydi, tuzatish rejas
 | Postman / Bruno | O'rnatilgan API mijoz (REST/GraphQL/WS) | **Bepul** |
 | crontab.guru / Doppler | Vizual cron muharriri + .env menejeri | **Bepul** |
 
-### 5. Ushbu README 255 versiyada mavjud
+### 5. Ushbu README 87 versiyada mavjud
 
-254 til + Braille. Mahalliy va ozchilik tillarini o'z ichiga oladi. Chunki Yer yuzidagi har bir dasturchi o'z asboblari haqida o'z tilida o'qish huquqiga ega.
+86 til + Braille. Mahalliy va ozchilik tillarini o'z ichiga oladi. Chunki Yer yuzidagi har bir dasturchi o'z asboblari haqida o'z tilida o'qish huquqiga ega.
 
 ---
 
@@ -127,7 +127,7 @@ Boshqa vositalar bitta narsani qiladi. WIA SOOM beshta — bitta oynada.
 
 **Ovozli Interfeys** — Buyruqlarni ayting, javoblarni eshiting. Qo'lni bo'sh qo'yish serverni boshqarish.
 
-### Ko'p Modali Yuklash (Dunyoning Birinchi CLI)
+### Terminalda Ko'p Modali Yuklash
 
 Rasmlarni joylashtiring, fayllarni torting, videolarni tashlang — to'g'ridan-to'g'ri SSH terminal sessiyangizga. AI hamma narsani tahlil qiladi: xato skrinshotlari, konfiguratsiya fayllari, joylashtirish videolari, arxitektura diagrammalari.
 
@@ -163,7 +163,7 @@ Rasmlarni joylashtiring, fayllarni torting, videolarni tashlang — to'g'ridan-t
 
 ### Har Kim Uchun
 
-**254 Til** — Har bir til, har bir yozuv, RTL qo'llab-quvvatlash. Hech qanday chegaralar yo'q.
+**88 Til** — Har bir til, har bir yozuv, RTL qo'llab-quvvatlash. Hech qanday chegaralar yo'q.
 
 **To'liq Kirish imkoniyati** — Ekran o'qish (ARIA), braille terminal chiqishi, yuqori kontrast rejimi, ovozli buyruqlar, klaviatura navigatsiyasi, shrift o'lchamini sozlash.
 
@@ -189,11 +189,11 @@ Keyin men so'radim: **"Siz rasmlarni o'qiy olasizmi?"**
 
 AI javob berdi: *"Ha, men rasmlarni o'qiy olaman! Sizga nima kerak?"*
 
-Ushbu ikki savol, o'z dasturim ichida "CLI terminalida" nima "imkonsiz" ekanligini bilmaydigan kimsa tomonidan berilgan, dunyodagi birinchi SSH terminalini rasm yuklash bilan yaratdi.
+Ushbu ikki savol, o'z dasturim ichida "CLI terminalida" nima "imkonsiz" ekanligini bilmaydigan kimsa tomonidan berilgan, rasmlar, fayllar va videolarni tortib tashlash mumkin bo'lgan SSH terminaliga aylandi.
 
-7 kun o'tgach: 67,000 dan ortiq kod qatorlari. 59 plagin. 254 til. AI Arena. O'z-o'zini davolovchi agentlar.
+7 kun o'tgach: 67,000 dan ortiq kod qatorlari. 59 plagin. 88 til. AI Arena. O'z-o'zini davolovchi agentlar.
 
-Tajribali dasturchilar buni hech qachon qurmagan — chunki ular "rasmlar CLI terminalida ishlamaydi" deb "bilishgan". Men buni bilmasdim. Shuning uchun men shunchaki so'radim.
+Rasmlar CLI terminalida ishlamasligi kerakligini bilmasdim. Shuning uchun men shunchaki so'radim.
 
 > *Tayyorlash 2 yil oldi. Qurish 1 hafta oldi.*
 > *Quruq yog'och 2 yil davomida to'plandi. 1 soniyada olov oldi.*
@@ -220,7 +220,7 @@ Tajribali dasturchilar buni hech qachon qurmagan — chunki ular "rasmlar CLI te
 | SSH + SFTP + Muharrir | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ko'p Modali Yuklash | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (cheksiz) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Til | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Til | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Kirish imkoniyati | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Avto-to'ldirish | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 sinov | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Hissa qo'shish
 
-Biz hissa qo'shishni kutamiz! Yo'riqnomalar uchun [CONTRIBUTING.md](CONTRIBUTING.md) ga qarang.
+WIA SOOM — yopiq kodli (proprietary) dastur. Xatolar haqida xabarlar va yangi xususiyat so'rovlari qabul qilinadi — [CONTRIBUTING.md](CONTRIBUTING.md) ga qarang.
 
 ---
 

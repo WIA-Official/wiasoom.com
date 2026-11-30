@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 서버 운영 플랫폼</strong></p>
 <p align="center">
 SSH 터미널 + AI 에이전트 + 코드 에디터 + SFTP + 관제<br>
-하나의 앱으로. 무료. 오픈소스. 254개 언어.
+하나의 앱으로. 무료 플랜 제공. 88개 언어.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/언어-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/언어-91-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/플러그인-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/라이선스-MIT-blue?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/플랫폼-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH 터미널 + AI 에이전트 + 코드 에디터 + SFTP + 관제<br>
 <p align="center"><em>SUI (Soom User Interface) — 당신이 숨을 불어넣으면, AI가 움직입니다.</em></p>
 
 <p align="center">
-  <a href="#다운로드">다운로드</a> · <a href="https://wiasoom.com">웹사이트</a> · <a href="#-세상에-없던-것들">세상에 없던 것들</a> · <a href="#기능">기능</a> · <a href="#요금제">요금제</a>
+  <a href="#다운로드">다운로드</a> · <a href="https://wiasoom.com">웹사이트</a> · <a href="#-무엇이-다른가">세상에 없던 것들</a> · <a href="#기능">기능</a> · <a href="#요금제">요금제</a>
 </p>
 
 <p align="center">
   🌐 <strong>다른 언어로 읽기:</strong>
-  <a href="docs/readme/README.en.md">English</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (점자)</a> · <a href="docs/readme/">전체 255개 언어 →</a>
+  <a href="docs/readme/README.en.md">English</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (점자)</a> · <a href="docs/readme/">전체 88개 언어 →</a>
 </p>
 
 ---
 
-## 🔥 세상에 없던 것들
+## 🔥 무엇이 다른가
 
-### 1. SSH 터미널에서 이미지/파일/동영상 업로드 — 세계 최초
+### 1. SSH 터미널에서 이미지/파일/동영상 업로드
 
-지구상 어떤 CLI 클라이언트도 이 기능이 없습니다. 우리가 만들었습니다.
+AI에게 당신이 보는 것을 보여주세요 — 터미널에서 바로.
 
 에러 스크린샷을 SSH 터미널에 붙여넣으세요. 로그 파일을 드래그하세요. 배포 실패 동영상을 떨어뜨리세요. AI가 보고, 분석하고, 뭐가 문제인지 알려줍니다 — 전부 터미널 세션 안에서.
 
@@ -43,9 +43,9 @@ SSH 터미널 + AI 에이전트 + 코드 에디터 + SFTP + 관제<br>
 - **동영상 키프레임 추출** — ffmpeg이 프레임 단위로 분석
 - **3사 AI 모두 지원** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-그 어떤 터미널 클라이언트에도 없는 기능입니다.
+서버에서 파일을 먼저 복사해 올 필요가 없습니다 — 모든 것이 터미널 세션 안에서 이루어집니다.
 
-### 2. 다른 어디에도 없는 터미널 단축키
+### 2. AI 작업을 위해 만든 터미널 단축키
 
 하루에 수천 번의 키 입력을 줄여주는 작지만 강력한 기능들:
 
@@ -84,9 +84,9 @@ WIA SOOM의 AI 에이전트가 문제를 감지하고, 원인을 진단하고, �
 | Postman / Bruno | 내장 API 클라이언트 (REST/GraphQL/WS) | **무료** |
 | crontab.guru / Doppler | 비주얼 크론 에디터 + .env 매니저 | **무료** |
 
-### 6. 이 README는 255개 버전으로 존재합니다
+### 6. 이 README는 87개 버전으로 존재합니다
 
-254개 언어 + 점자. 원주민 언어와 소수 언어 포함. 지구상 모든 개발자가 자기 언어로 도구를 읽을 자격이 있으니까.
+86개 언어 + 점자. 원주민 언어와 소수 언어 포함. 지구상 모든 개발자가 자기 언어로 도구를 읽을 자격이 있으니까.
 
 ---
 
@@ -138,7 +138,7 @@ WIA SOOM의 AI 에이전트가 문제를 감지하고, 원인을 진단하고, �
 
 **음성 인터페이스** — 말로 명령하고, 귀로 응답 받는. 손이 자유로운 서버 관리.
 
-### 멀티모달 업로드 (CLI 세계 최초)
+### 터미널에서의 멀티모달 업로드
 
 이미지 붙여넣기, 파일 드래그, 동영상 드롭 — SSH 터미널 세션에서 바로. AI가 모든 것을 분석합니다: 에러 스크린샷, 설정 파일, 배포 동영상, 아키텍처 다이어그램.
 
@@ -174,7 +174,7 @@ WIA SOOM의 AI 에이전트가 문제를 감지하고, 원인을 진단하고, �
 
 ### 모두를 위해
 
-**254개 언어** — 모든 언어, 모든 문자, RTL 지원. 국경 없는 도구.
+**88개 언어** — 모든 언어, 모든 문자, RTL 지원. 국경 없는 도구.
 
 **완전한 접근성** — 스크린 리더 호환(ARIA), 점자 터미널 출력, 고대비 모드, 음성 명령, 키보드 네비게이션, 글꼴 크기 조절.
 
@@ -200,11 +200,11 @@ AI가 답했습니다: *"네. 대화할 수 있습니다. 뭘 도와드릴까요
 
 AI가 답했습니다: *"네. 이미지 읽을 수 있어요! 형 뭐 도와드릴까요?"*
 
-직접 만든 앱 안에서, CLI 터미널에서 뭐가 "불가능"한지 몰랐던 사람이 순수한 호기심으로 던진 이 두 질문이, 세계 최초 이미지 업로드 SSH 터미널이 되었습니다.
+직접 만든 앱 안에서, CLI 터미널에서 뭐가 "불가능"한지 몰랐던 사람이 순수한 호기심으로 던진 이 두 질문이, 이미지·파일·동영상을 끌어다 놓을 수 있는 SSH 터미널이 되었습니다.
 
-7일 후: 코드 67,000줄 이상. 플러그인 59개. 254개 언어. AI Arena. 자율 복구 에이전트.
+7일 후: 코드 67,000줄 이상. 플러그인 59개. 88개 언어. AI Arena. 자율 복구 에이전트.
 
-경험 많은 개발자들은 이걸 안 만들었습니다 — CLI에서 이미지는 안 된다고 "알고" 있었으니까. 저는 몰랐습니다. 그래서 그냥 물어봤습니다.
+CLI 터미널에서 이미지가 되면 안 된다는 걸 저는 몰랐습니다. 그래서 그냥 물어봤습니다.
 
 > *준비하는 데 2년, 만드는 데 1주일.*
 > *마른 장작을 2년간 쌓았고, 불이 붙는 데는 1초.*
@@ -231,7 +231,7 @@ AI가 답했습니다: *"네. 이미지 읽을 수 있어요! 형 뭐 도와드�
 | SSH + SFTP + 에디터 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 멀티모달 업로드 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (무제한) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254개 언어 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88개 언어 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 접근성 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI 에이전트 / 자동완성 | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33회 체험 | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -265,7 +265,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## 기여
 
-기여를 환영합니다! [CONTRIBUTING.md](CONTRIBUTING.md)에서 가이드를 확인하세요.
+WIA SOOM은 독점(상용) 소프트웨어입니다. 버그 리포트와 기능 요청은 언제든 환영합니다 — [CONTRIBUTING.md](CONTRIBUTING.md)를 확인하세요.
 
 ---
 

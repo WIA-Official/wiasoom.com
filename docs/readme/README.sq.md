@@ -6,12 +6,12 @@
 <p align="center"><strong>Platforma e Operacioneve në Server 5 në 1 e Parë me AI</strong></p>
 <p align="center">
 Terminali SSH + Agjenti AI + Redaktori i Kodit + SFTP + Vëzhgueshmëri<br>
-Të gjitha në një aplikacion. Falas. Open Source. 254 Gjuhë.
+Të gjitha në një aplikacion. Plan falas i disponueshëm. 88 Gjuhë.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Të gjitha në një aplikacion. Falas. Open Source. 254 Gjuhë.
 <p align="center"><em>SUI (Soom User Interface) — Jeto brenda, AI merr jetë.</em></p>
 
 <p align="center">
-  <a href="#download">Shkarko</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-whats-never-been-done-before">Çfarë është e Re</a> · <a href="#features">Karakteristikat</a> · <a href="#pricing">Çmimi</a>
+  <a href="#download">Shkarko</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-çfarë-e-bën-ndryshe">Çfarë është e Re</a> · <a href="#features">Karakteristikat</a> · <a href="#pricing">Çmimi</a>
 </p>
 
 <p align="center">
   🌐 <strong>Lexo në gjuhën tënde:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Të gjitha 255 Gjuhët →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Të gjitha 87 Gjuhët →</a>
 </p>
 
 ---
 
-## 🔥 Çfarë Nuk Ka Ndodhur Kurrë Më Parë
+## 🔥 Çfarë e Bën Ndryshe
 
-### 1. Ngarkimi i Imazheve, Skedarëve & Videove në Terminalin SSH — E Para në Botë
+### 1. Ngarkimi i Imazheve, Skedarëve & Videove në Terminalin SSH
 
-Asnjë klient CLI në Tokë nuk të lejon ta bësh këtë. Ne e ndërtuam.
+Trego AI-së atë që sheh ti — direkt nga terminali.
 
 Ngjitur një screenshot të një gabimi në terminalin tuaj SSH. Tërhiq një skedar log. Lësho një video të një implementimi që dështoi. AI e sheh, e analizon dhe të thotë se çfarë është gabim — gjithçka brenda sesionit të terminalit.
 
@@ -43,7 +43,7 @@ Ngjitur një screenshot të një gabimi në terminalin tuaj SSH. Tërhiq një sk
 - **Ekstraktimi i çelësit të videos** — ffmpeg analizon videon kadër për kadër
 - **Të gjithë 3 ofruesit e AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Kjo veçori nuk ka ekzistuar kurrë në asnjë klient terminal — askund.
+Pa kopjuar më parë skedarët nga serveri — gjithçka ndodh brenda sesionit të terminalit.
 
 ### 2. Arena AI — Betejë Multi-Agentësh
 
@@ -72,9 +72,9 @@ Agjenti AI i WIA SOOM detecton problemin, diagnostikon shkakun rrënjësor, gjen
 | Postman / Bruno | Klienti API i ndërtuar (REST/GraphQL/WS) | **Falas** |
 | crontab.guru / Doppler | Redaktori vizual i cron-it + menaxheri .env | **Falas** |
 
-### 5. Ky README Ekziston në 255 Versione
+### 5. Ky README Ekziston në 87 Versione
 
-254 gjuhë + Braille. Duke përfshirë gjuhë indigjene dhe minoriteti. Sepse çdo zhvillues në Tokë meriton të lexojë për mjetet e tij në gjuhën e vet.
+86 gjuhë + Braille. Duke përfshirë gjuhë indigjene dhe minoriteti. Sepse çdo zhvillues në Tokë meriton të lexojë për mjetet e tij në gjuhën e vet.
 
 ---
 
@@ -127,7 +127,7 @@ Mjete të tjera bëjnë një gjë. WIA SOOM bën pesë — në një dritare.
 
 **Ndërfaqja e Zërit** — Flisni komanda, dëgjoni përgjigje. Menaxhim serveri pa duar.
 
-### Ngarkimi Multimodal (E Para në Botë në CLI)
+### Ngarkimi Multimodal në Terminal
 
 Ngjitur imazhe, tërhiq skedarë, lësho video — direkt në sesionin tuaj të terminalit SSH. AI analizon gjithçka: screenshot-e gabimesh, skedarë konfigurimi, video implementimi, diagrame arkitekture.
 
@@ -163,7 +163,7 @@ Ngjitur imazhe, tërhiq skedarë, lësho video — direkt në sesionin tuaj të 
 
 ### Për Të Gjithë
 
-**254 Gjuhë** — Çdo gjuhë, çdo skript, mbështetje RTL. Pa kufij.
+**88 Gjuhë** — Çdo gjuhë, çdo skript, mbështetje RTL. Pa kufij.
 
 **Përfshirje e Plotë** — Lexuesi i ekranit (ARIA), dalja e terminalit në Braille, moda me kontrast të lartë, komandat me zë, navigimi me tastierë, rregullimi i madhësisë së shkronjave.
 
@@ -189,11 +189,11 @@ Pastaj pyeta: **"A mund të lexosh imazhe?"**
 
 AI u përgjigj: *"Po, mund të lexoj imazhe! Çfarë të nevojitet?"*
 
-Ato dy pyetje, të bëra brenda aplikacionit tim nga dikush që nuk e dinte se çfarë ishte "e pamundur" në një terminal CLI, u bënë terminali i parë SSH në botë me ngarkim imazhi.
+Ato dy pyetje, të bëra brenda aplikacionit tim nga dikush që nuk e dinte se çfarë ishte "e pamundur" në një terminal CLI, u bënë një terminal SSH ku mund të tërhiqni e të lëshoni imazhe, skedarë dhe video.
 
-7 ditë më vonë: mbi 67,000 rreshta kodi. 59 plugin-e. 254 gjuhë. Arena AI. Agjentë vetë-shërues.
+7 ditë më vonë: mbi 67,000 rreshta kodi. 59 plugin-e. 88 gjuhë. Arena AI. Agjentë vetë-shërues.
 
-Zhvilluesit e përvojshëm kurrë nuk e ndërtuan këtë — sepse ata "dinin" që imazhet nuk funksionojnë në terminalet CLI. Unë nuk e dija atë. Prandaj thjesht pyeta.
+Nuk e dija që imazhet nuk duhej të funksiononin në një terminal CLI. Prandaj thjesht pyeta.
 
 > *Përgatitja zgjati 2 vjet. Ndërtimi zgjati 1 javë.*
 > *Dru i thatë u grumbullua për 2 vjet. Ai u ndizte në 1 sekondë.*
@@ -220,7 +220,7 @@ Zhvilluesit e përvojshëm kurrë nuk e ndërtuan këtë — sepse ata "dinin" q
 | SSH + SFTP + Redaktor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ngarkimi Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (pa kufizim) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Gjuhë | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Gjuhë | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Përfshirje | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Agjenti AI / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Këshilli | 33 prova | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Kontributi
 
-Mirëpresim kontributet! Shihni [CONTRIBUTING.md](CONTRIBUTING.md) për udhëzime.
+WIA SOOM është softuer pronësor. Raportimet e gabimeve dhe kërkesat për veçori janë të mirëpritura — shihni [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

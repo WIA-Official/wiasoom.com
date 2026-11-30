@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-ପ୍ରଥମ 5-ଇନ-1 ସର୍ଭର କାର୍ଯ୍ୟ ପ୍ଲାଟଫର୍ମ</strong></p>
 <p align="center">
 SSH ଟର୍ମିନାଲ + AI ଏଜେଣ୍ଟ + କୋଡ୍ ଏଡିଟର + SFTP + ଅବଜର୍ଭେବିଲିଟି<br>
-ସବୁକିଛି ଏକ ଆପ୍ଲିକେସନ୍‌ରେ। ମାଗଣା। ଖୋଲା ସ୍ରୋତ। 254 ଭାଷା।
+ସବୁକିଛି ଏକ ଆପ୍ଲିକେସନ୍‌ରେ। ମାଗଣା ପ୍ଲାନ୍ ଉପଲବ୍ଧ। 88 ଭାଷା।
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH ଟର୍ମିନାଲ + AI ଏଜେଣ୍ଟ + କୋଡ୍ ଏଡିଟ
 <p align="center"><em>SUI (Soom User Interface) — ଜୀବନରେ ଆସନ୍ତୁ, AI ଜୀବନ୍ତ ହୁଏ।</em></p>
 
 <p align="center">
-  <a href="#download">ଡାଉନଲୋଡ୍</a> · <a href="https://wiasoom.com">ୱେବସାଇଟ୍</a> · <a href="#-whats-never-been-done-before">ନୂତନ କଣ</a> · <a href="#features">ବିଶେଷତା</a> · <a href="#pricing">ମୂଲ୍ୟ</a>
+  <a href="#download">ଡାଉନଲୋଡ୍</a> · <a href="https://wiasoom.com">ୱେବସାଇଟ୍</a> · <a href="#-ଏହାକୁ-କଣ-ଭିନ୍ନ-କରେ">ନୂତନ କଣ</a> · <a href="#features">ବିଶେଷତା</a> · <a href="#pricing">ମୂଲ୍ୟ</a>
 </p>
 
 <p align="center">
   🌐 <strong>ଆପଣଙ୍କର ଭାଷାରେ ପଢ଼ନ୍ତୁ:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ସମସ୍ତ 255 ଭାଷା →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ସମସ୍ତ 90 ଭାଷା →</a>
 </p>
 
 ---
 
-## 🔥 କେବେ ହୋଇନଥିବା କଥା
+## 🔥 ଏହାକୁ କଣ ଭିନ୍ନ କରେ
 
-### 1. SSH ଟର୍ମିନାଲରେ ଛବି, ଫାଇଲ୍ & ଭିଡିଓ ଅପଲୋଡ୍ — ବିଶ୍ୱର ପ୍ରଥମ
+### 1. SSH ଟର୍ମିନାଲରେ ଛବି, ଫାଇଲ୍ & ଭିଡିଓ ଅପଲୋଡ୍
 
-ପୃଥିବୀରେ କୌଣସି CLI କ୍ଲାଇଏଣ୍ଟ ଆପଣଙ୍କୁ ଏହା କରିବାକୁ ଦେଇନାହିଁ। ଆମେ ଏହା ନିର୍ମାଣ କରିଛୁ।
+ଆପଣ ଯାହା ଦେଖୁଛନ୍ତି, AI କୁ ତାହା ଦେଖାନ୍ତୁ — ସିଧାସଳଖ ଟର୍ମିନାଲରୁ।
 
 ଏକ ତ୍ରୁଟିର ଛବିକୁ ଆପଣଙ୍କର SSH ଟର୍ମିନାଲରେ ପେଷ୍ଟ କରନ୍ତୁ। ଏକ ଲଗ୍ ଫାଇଲ୍ ଡ୍ରାଗ୍ କରନ୍ତୁ। ଏକ ବିଫଳ ଡିପ୍ଲୟମେଣ୍ଟର ଭିଡିଓ ଡ୍ରପ୍ କରନ୍ତୁ। AI ଏହାକୁ ଦେଖେ, ବିଶ୍ଳେଷଣ କରେ, ଏବଂ କଣ ତ୍ରୁଟି ହେଉଛି ତାହା କୁହେ — ସବୁ କିଛି ଟର୍ମିନାଲ ସେସନ୍‌ରେ।
 
@@ -43,7 +43,7 @@ SSH ଟର୍ମିନାଲ + AI ଏଜେଣ୍ଟ + କୋଡ୍ ଏଡିଟ
 - **ଭିଡିଓ କୀଫ୍ରେମ୍ ନିକାସ** — ffmpeg ଭିଡିଓକୁ ଫ୍ରେମ୍ ଦ୍ୱାରା ଫଳାଫଳ କରେ
 - **ସମସ୍ତ 3 AI ପ୍ରଦାତା** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ଏହି ବିଶେଷତା କୌଣସି ଟର୍ମିନାଲ କ୍ଲାଇଏଣ୍ଟରେ କେବେ ଥିଲା ନାହିଁ — କେଉଁଠାରେ ମଧ୍ୟ।
+ପ୍ରଥମେ ଫାଇଲ୍‌ଗୁଡିକୁ ସର୍ଭରରୁ କପି କରିବା ଆବଶ୍ୟକ ନାହିଁ — ସବୁକିଛି ଟର୍ମିନାଲ ସେସନ୍‌ ଭିତରେ ହୁଏ।
 
 ### 2. AI ଏରେନା — ମଲ୍ଟି-ଏଜେଣ୍ଟ ଯୁଦ୍ଧ
 
@@ -72,9 +72,9 @@ WIA SOOM ର AI ଏଜେଣ୍ଟ ସମସ୍ୟାକୁ ଚିହ୍ନଟ �
 | Postman / Bruno | ନିର୍ମିତ API କ୍ଲାଇଏଣ୍ଟ (REST/GraphQL/WS) | **ମାଗଣା** |
 | crontab.guru / Doppler | ଭିଜୁଆଲ୍ କ୍ରନ୍ ଏଡିଟର + .env ପ୍ରବନ୍ଧକ | **ମାଗଣା** |
 
-### 5. ଏହି README 255 ଭର୍ସନ୍‌ରେ ଅଛି
+### 5. ଏହି README 87 ଭର୍ସନ୍‌ରେ ଅଛି
 
-254 ଭାଷା + ବ୍ରେଇଲ୍। ଅନ୍ୟାନ୍ୟ ଜାତୀୟ ଏବଂ ଅଳ୍ପସଂଖ୍ୟକ ଭାଷାଗୁଡିକୁ ସମ୍ମିଳିତ କରିଛି। କାରଣ ପୃଥିବୀର ପ୍ରତ୍ୟେକ ବିକାଶକ ତାଙ୍କର ଟୁଲ୍‌ଗୁଡିକୁ ତାଙ୍କର ଭାଷାରେ ପଢ଼ିବାର ଅଧିକାର ରଖିଛନ୍ତି।
+86 ଭାଷା + ବ୍ରେଇଲ୍। ଅନ୍ୟାନ୍ୟ ଜାତୀୟ ଏବଂ ଅଳ୍ପସଂଖ୍ୟକ ଭାଷାଗୁଡିକୁ ସମ୍ମିଳିତ କରିଛି। କାରଣ ପୃଥିବୀର ପ୍ରତ୍ୟେକ ବିକାଶକ ତାଙ୍କର ଟୁଲ୍‌ଗୁଡିକୁ ତାଙ୍କର ଭାଷାରେ ପଢ଼ିବାର ଅଧିକାର ରଖିଛନ୍ତି।
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM ର AI ଏଜେଣ୍ଟ ସମସ୍ୟାକୁ ଚିହ୍ନଟ �
 
 **ଭୌସ୍ତ୍ର ଇଣ୍ଟରଫେସ୍** — କମାଣ୍ଡ୍ କହନ୍ତୁ, ଉତ୍ତର ଶୁଣନ୍ତୁ। ହାତ-ମୁକ୍ତ ସର୍ଭର ପ୍ରବନ୍ଧନ।
 
-### ମଲ୍ଟିମୋଡାଲ୍ ଅପଲୋଡ୍ (CLI ରେ ବିଶ୍ୱର ପ୍ରଥମ)
+### ଟର୍ମିନାଲରେ ମଲ୍ଟିମୋଡାଲ୍ ଅପଲୋଡ୍
 
 ଛବିଗୁଡିକୁ ପେଷ୍ଟ କରନ୍ତୁ, ଫାଇଲ୍ ଡ୍ରାଗ୍ କରନ୍ତୁ, ଭିଡିଓଗୁଡିକୁ ଡ୍ରପ୍ କରନ୍ତୁ — ସିଧାସଳଖ ଆପଣଙ୍କର SSH ଟର୍ମିନାଲ ସେସନ୍‌ରେ। AI ସବୁକିଛି ବିଶ୍ଳେଷଣ କରେ: ତ୍ରୁଟି ଛବି, କନଫିଗ୍ ଫାଇଲ୍, ଡିପ୍ଲୟମେଣ୍ଟ ଭିଡିଓ, ଆର୍କିଟେକ୍ଚର ଡାୟାଗ୍ରାମ୍।
 
@@ -163,7 +163,7 @@ WIA SOOM ର AI ଏଜେଣ୍ଟ ସମସ୍ୟାକୁ ଚିହ୍ନଟ �
 
 ### ସମସ୍ତଙ୍କ ପାଇଁ
 
-**254 ଭାଷା** — ପ୍ରତ୍ୟେକ ଭାଷା, ପ୍ରତ୍ୟେକ ଲିପି, RTL ସମର୍ଥନ। କୌଣସି ସୀମା ନାହିଁ।
+**88 ଭାଷା** — ପ୍ରତ୍ୟେକ ଭାଷା, ପ୍ରତ୍ୟେକ ଲିପି, RTL ସମର୍ଥନ। କୌଣସି ସୀମା ନାହିଁ।
 
 **ସମ୍ପୂର୍ଣ୍ଣ ସୁବିଧା** — ସ୍କ୍ରିନ୍ ରିଡର୍ (ARIA), ବ୍ରେଇଲ୍ ଟର୍ମିନାଲ୍ ଆଉଟପୁଟ୍, ଉଚ୍ଚ କନ୍ଟ୍ରାସ୍ଟ୍ ମୋଡ୍, ଭୌସ୍ତ୍ର କମାଣ୍ଡ୍, କୀବୋର୍ଡ୍ ନେଭିଗେସନ୍, ଫଣ୍ଟ୍ ଆକାର ସମଯୋଜନ।
 
@@ -189,6 +189,6 @@ AI ଉତ୍ତର ଦେଲା: *"ହଁ, ମୁଁ କଥା ହେବି। �
 
 AI ଉତ୍ତର ଦେଲା: *"ହଁ, ମୁଁ ଛବି ପଢ଼ିପାରିବି! ଆପଣଙ୍କୁ କଣ ଆବଶ୍ୟକ?"*
 
-ଏହି ଦୁଇଟି ପ୍ରଶ୍ନ, ମୋର ନିଜ ଆପ୍‌ରେ ତାଙ୍କୁ ଜଣା ନଥିବା ଲୋକଙ୍କ ଦ୍ୱାରା "ଅସମ୍ଭବ" କଣ ହେବା ନେଇ, ପୃଥିବୀର ପ୍ରଥମ SSH ଟର୍ମିନାଲ୍ ହେବାକୁ ହେଲା ଯେଉଁଥିରେ ଛବି ଅପଲୋଡ୍ ହୁଏ।
+ମୁଁ ଜାଣି ନଥିଲି ଯେ ଏକ CLI ଟର୍ମିନାଲରେ ଛବି କାମ କରିବା କଥା ନୁହେଁ। ତେଣୁ ମୁଁ କେବଳ ପଚାରିଲି। ଏହି ଦୁଇଟି ପ୍ରଶ୍ନରୁ ଏକ SSH ଟର୍ମିନାଲ୍ ଜନ୍ମ ନେଲା ଯେଉଁଥିରେ ଆପଣ ଛବି, ଫାଇଲ୍ ଏବଂ ଭିଡିଓ ଡ୍ରାଗ୍ & ଡ୍ରପ୍ କରିପାରିବେ।
 
 7 ଦିନ ପରେ: 67,000+ କୋଡ୍ ଲାଇନ୍। 59 ପ

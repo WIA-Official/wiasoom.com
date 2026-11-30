@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Pirmais 5-in-1 Serveru Operāciju Platforma</strong></p>
 <p align="center">
 SSH termināls + AI aģents + Koda redaktors + SFTP + Novērojamība<br>
-Viss vienā lietotnē. Bezmaksas. Atvērtā koda. 254 valodas.
+Viss vienā lietotnē. Pieejams bezmaksas plāns. 88 valodas.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Izlaidums"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Valodas">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Valodas">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Paplašinājumi">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Licences">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platforma">
@@ -20,21 +20,21 @@ Viss vienā lietotnē. Bezmaksas. Atvērtā koda. 254 valodas.
 <p align="center"><em>SUI (Soom Lietotāja Interfeiss) — Iedvesmo dzīvību, AI kļūst dzīvotspējīgs.</em></p>
 
 <p align="center">
-  <a href="#download">Lejupielādēt</a> · <a href="https://wiasoom.com">Mājas lapa</a> · <a href="#-whats-never-been-done-before">Kas jauns</a> · <a href="#features">Iespējas</a> · <a href="#pricing">Cenas</a>
+  <a href="#download">Lejupielādēt</a> · <a href="https://wiasoom.com">Mājas lapa</a> · <a href="#-kas-to-padara-citādu">Kas jauns</a> · <a href="#features">Iespējas</a> · <a href="#pricing">Cenas</a>
 </p>
 
 <p align="center">
   🌐 <strong>Lasīt savā valodā:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Visas 255 valodas →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Visas 90 valodas →</a>
 </p>
 
 ---
 
-## 🔥 Kas nekad nav bijis izdarīts
+## 🔥 Kas to padara citādu
 
-### 1. Attēlu, failu un video augšupielāde SSH terminālī — Pasaulē pirmā
+### 1. Attēlu, failu un video augšupielāde SSH terminālī
 
-Neviens CLI klients uz Zemes to neļauj izdarīt. Mēs to izveidojām.
+Parādiet AI to, ko redzat paši — tieši no termināļa.
 
 Ielīmējiet ekrānuzņēmumu ar kļūdu savā SSH terminālī. Velciet žurnāla failu. Nometiet video par neveiksmīgu izvietošanu. AI to redz, analizē un pasaka, kas ir nepareizi — viss termināla sesijā.
 
@@ -43,7 +43,7 @@ Ielīmējiet ekrānuzņēmumu ar kļūdu savā SSH terminālī. Velciet žurnāl
 - **Video atslēgu kadru izvilkšana** — ffmpeg analizē video kadru pa kadram
 - **Visi 3 AI pakalpojumu sniedzēji** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Šī funkcija nekad nav pastāvējusi nevienā termināla klientā — nekur.
+Nav jākopē faili no servera — viss notiek termināla sesijā.
 
 ### 2. AI Arena — Multi-Aģentu Cīņa
 
@@ -72,9 +72,9 @@ WIA SOOM AI aģents atklāj problēmu, diagnosticē cēloni, izstrādā labojumu
 | Postman / Bruno | Iebūvēts API klients (REST/GraphQL/WS) | **Bezmaksas** |
 | crontab.guru / Doppler | Vizualizēts cron redaktors + .env pārvaldnieks | **Bezmaksas** |
 
-### 5. Šis README pastāv 255 versijās
+### 5. Šis README pastāv 87 versijās
 
-254 valodas + Braille. Ieskaitot vietējās un minoritāšu valodas. Jo katram izstrādātājam uz Zemes ir tiesības lasīt par saviem rīkiem savā valodā.
+86 valodas + Braille. Ieskaitot vietējās un minoritāšu valodas. Jo katram izstrādātājam uz Zemes ir tiesības lasīt par saviem rīkiem savā valodā.
 
 ---
 
@@ -126,7 +126,7 @@ Citi rīki dara vienu lietu. WIA SOOM dara piecas — vienā logā.
 
 **Balss interfeiss** — Runājiet komandas, dzirdiet atbildes. Bez roku servera pārvaldība.
 
-### Multimodāla augšupielāde (Pasaulē pirmā CLI)
+### Multimodāla augšupielāde terminālī
 
 Ielīmējiet attēlus, velciet failus, nometiet video — tieši savā SSH termināla sesijā. AI analizē visu: kļūdu ekrānuzņēmumus, konfigurācijas failus, izvietošanas video, arhitektūras diagrammas.
 
@@ -162,7 +162,7 @@ Ielīmējiet attēlus, velciet failus, nometiet video — tieši savā SSH termi
 
 ### Ikvienam
 
-**254 valodas** — Katru valodu, katru rakstību, RTL atbalsts. Nav robežu.
+**88 valodas** — Katru valodu, katru rakstību, RTL atbalsts. Nav robežu.
 
 **Pilna pieejamība** — Ekrāna lasītājs (ARIA), Braille termināla izeja, augsta kontrasta režīms, balss komandas, tastatūras navigācija, fonta izmēra pielāgošana.
 
@@ -188,11 +188,11 @@ Tad es jautāju: **"Vai tu vari lasīt attēlus?"**
 
 AI atbildēja: *"Jā, es varu lasīt attēlus! Ko tu vajag?"*
 
-Šie divi jautājumi, ko uzdeva kāds, kurš nezināja, kas ir "neiespējams" CLI terminālī, kļuva par pasaulē pirmo SSH termināli ar attēlu augšupielādi.
+Šie divi jautājumi, ko uzdeva kāds, kurš nezināja, kas ir "neiespējams" CLI terminālī, kļuva par SSH termināli, kurā var ievilkt attēlus, failus un video.
 
-Pēc 7 dienām: 67,000+ koda rindiņas. 59 paplašinājumi. 254 valodas. AI Arena. Pašizārstošie aģenti.
+Pēc 7 dienām: 67,000+ koda rindiņas. 59 paplašinājumi. 88 valodas. AI Arena. Pašizārstošie aģenti.
 
-Pieredzējuši izstrādātāji to nekad nebūtu izveidojuši — jo viņi "zināja", ka attēli nefunkcionē CLI terminālos. Es to nezināju. Tāpēc es vienkārši jautāju.
+Es nezināju, ka attēliem CLI terminālī nevajadzētu darboties. Tāpēc es vienkārši jautāju.
 
 > *Sagatavošana prasīja 2 gadus. Izveidošana prasīja 1 nedēļu.*
 > *Sausie koki tika sakrauti 2 gadus. Tie aizdegās 1 sekundē.*
@@ -219,7 +219,7 @@ Pieredzējuši izstrādātāji to nekad nebūtu izveidojuši — jo viņi "zinā
 | SSH + SFTP + Redaktors | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodāla augšupielāde | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (neierobežots) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Valodas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Valodas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Pieejamība | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Aģents / Automātiskā pabeigšana | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Padome | 33 izmēģinājumi | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Ieguldījumi
 
-Mēs laipni gaidām ieguldījumus! Skatiet [CONTRIBUTING.md](CONTRIBUTING.md) vadlīnijām.
+WIA SOOM ir patentēta programmatūra. Kļūdu ziņojumi un funkciju pieprasījumi ir laipni gaidīti — skatiet [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

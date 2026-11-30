@@ -6,12 +6,12 @@
 <p align="center"><strong>Plataforma d'Operacions de Servidor 5-en-1 amb IA</strong></p>
 <p align="center">
 Terminal SSH + Agent d'IA + Editor de Codi + SFTP + Observabilitat<br>
-Tot en una sola aplicació. Gratuïta. Codi Obert. 254 Idiomes.
+Tot en una sola aplicació. Pla gratuït disponible. 88 Idiomes.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Idiomes">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Idiomes">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Llicència MIT">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Plataforma">
@@ -20,21 +20,21 @@ Tot en una sola aplicació. Gratuïta. Codi Obert. 254 Idiomes.
 <p align="center"><em>SUI (Interfície d'Usuari Soom) — Dona vida, l'IA cobra vida.</em></p>
 
 <p align="center">
-  <a href="#download">Descarregar</a> · <a href="https://wiasoom.com">Lloc web</a> · <a href="#-whats-never-been-done-before">Novetats</a> · <a href="#features">Funcions</a> · <a href="#pricing">Preus</a>
+  <a href="#download">Descarregar</a> · <a href="https://wiasoom.com">Lloc web</a> · <a href="#-què-la-fa-diferent">Novetats</a> · <a href="#features">Funcions</a> · <a href="#pricing">Preus</a>
 </p>
 
 <p align="center">
   🌐 <strong>Llegeix en el teu idioma:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tots els 255 Idiomes →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tots els 87 Idiomes →</a>
 </p>
 
 ---
 
-## 🔥 Novetats que mai s'han fet abans
+## 🔥 Què la fa diferent
 
-### 1. Càrrega d'Imatges, Fitxers i Vídeos en el Terminal SSH — Primer al Món
+### 1. Càrrega d'Imatges, Fitxers i Vídeos en el Terminal SSH
 
-Cap client CLI a la Terra et permet fer això. Nosaltres ho hem construït.
+Mostra a l'IA el que veus tu — directament des del terminal.
 
 Enganxa una captura de pantalla d'un error al teu terminal SSH. Arrossega un fitxer de registre. Deixa caure un vídeo d'un desplegament fallit. L'IA ho veu, ho analitza i et diu què està malament — tot dins de la sessió del terminal.
 
@@ -43,7 +43,7 @@ Enganxa una captura de pantalla d'un error al teu terminal SSH. Arrossega un fit
 - **Extracció de fotogrames de vídeo** — ffmpeg analitza el vídeo fotograma a fotograma
 - **Tots 3 proveïdors d'IA** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Aquesta funció mai ha existit en cap client de terminal — enlloc.
+Sense haver de copiar abans els fitxers fora del servidor — tot passa dins de la sessió del terminal.
 
 ### 2. Arena d'IA — Batalla Multi-Agent
 
@@ -72,9 +72,9 @@ L'agent d'IA de WIA SOOM detecta el problema, diagnostica la causa arrel, genera
 | Postman / Bruno | Client API integrat (REST/GraphQL/WS) | **Gratuït** |
 | crontab.guru / Doppler | Editor de cron visual + gestor de .env | **Gratuït** |
 
-### 5. Aquest README Existeix en 255 Versions
+### 5. Aquest README Existeix en 87 Versions
 
-254 idiomes + Braille. Incloent idiomes indígenes i minories. Perquè cada desenvolupador a la Terra mereix llegir sobre les seves eines en el seu propi idioma.
+86 idiomes + Braille. Incloent idiomes indígenes i minories. Perquè cada desenvolupador a la Terra mereix llegir sobre les seves eines en el seu propi idioma.
 
 ---
 
@@ -127,7 +127,7 @@ Altres eines fan una sola cosa. WIA SOOM en fa cinc — en una finestra.
 
 **Interfície de Veu** — Parla comandes, escolta respostes. Gestió de servidor sense mans.
 
-### Càrrega Multimodal (Primer al Món en CLI)
+### Càrrega Multimodal al Terminal
 
 Enganxa imatges, arrossega fitxers, deixa caure vídeos — directament a la teva sessió del terminal SSH. L'IA analitza tot: captures d'errors, fitxers de configuració, vídeos de desplegament, diagrames d'arquitectura.
 
@@ -163,7 +163,7 @@ Enganxa imatges, arrossega fitxers, deixa caure vídeos — directament a la tev
 
 ### Per Tothom
 
-**254 Idiomes** — Cada idioma, cada escriptura, suport RTL. Sense fronteres.
+**88 Idiomes** — Cada idioma, cada escriptura, suport RTL. Sense fronteres.
 
 **Accessibilitat Completa** — Lector de pantalla (ARIA), sortida de terminal en braille, mode d'alt contrast, comandes de veu, navegació per teclat, ajust de mida de lletra.
 
@@ -189,11 +189,11 @@ Després vaig preguntar: **"Pots llegir imatges?"**
 
 L'IA va respondre: *"Sí, puc llegir imatges! Què necessites?"*
 
-Aquestes dues preguntes, fetes dins de la meva pròpia aplicació per algú que no sabia què era "impossible" en un terminal CLI, es van convertir en el primer terminal SSH del món amb càrrega d'imatges.
+Aquestes dues preguntes, fetes dins de la meva pròpia aplicació per algú que no sabia què era "impossible" en un terminal CLI, es van convertir en un terminal SSH al qual pots arrossegar i deixar anar imatges, fitxers i vídeos.
 
-7 dies després: més de 67,000 línies de codi. 59 plugins. 254 idiomes. Arena d'IA. Agents d'auto-reparació.
+7 dies després: més de 67,000 línies de codi. 59 plugins. 88 idiomes. Arena d'IA. Agents d'auto-reparació.
 
-Els desenvolupadors experimentats mai van construir això — perquè "sabien" que les imatges no funcionaven en terminals CLI. Jo no ho sabia. Així que només vaig preguntar.
+Jo no sabia que les imatges no havien de funcionar en un terminal CLI. Així que només vaig preguntar.
 
 > *Preparar va durar 2 anys. Construir va durar 1 setmana.*
 > *La fusta seca es va apilar durant 2 anys. Va agafar foc en 1 segon.*
@@ -220,7 +220,7 @@ Els desenvolupadors experimentats mai van construir això — perquè "sabien" q
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Càrrega Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | IA BYOK (il·limitada) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Idiomes | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Idiomes | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Accessibilitat | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Agent d'IA / Autocompletat | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Consell | 33 proves | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Contribuint
 
-Benvingudes les contribucions! Vegeu [CONTRIBUTING.md](CONTRIBUTING.md) per a les directrius.
+WIA SOOM és programari propietari. Els informes d'errors i les sol·licituds de funcions són benvinguts — vegeu [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

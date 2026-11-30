@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 سرور آپریشنز پلیٹ فارم</strong></p>
 <p align="center">
 SSH ٹرمینل + AI ایجنٹ + کوڈ ایڈیٹر + SFTP + مشاہدہ<br>
-ایک ہی ایپ میں۔ مفت۔ اوپن سورس۔ 254 زبانیں۔
+ایک ہی ایپ میں۔ مفت پلان دستیاب۔ 88 زبانیں۔
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="ریلیز"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 زبانیں">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 زبانیں">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 پلگ ان">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT لائسنس">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="پلیٹ فارم">
@@ -20,21 +20,21 @@ SSH ٹرمینل + AI ایجنٹ + کوڈ ایڈیٹر + SFTP + مشاہدہ<br>
 <p align="center"><em>SUI (Soom User Interface) — زندگی میں سانس لائیں، AI زندہ ہو جاتا ہے۔</em></p>
 
 <p align="center">
-  <a href="#download">ڈاؤن لوڈ کریں</a> · <a href="https://wiasoom.com">ویب سائٹ</a> · <a href="#-whats-never-been-done-before">نیا کیا ہے</a> · <a href="#features">خصوصیات</a> · <a href="#pricing">قیمتیں</a>
+  <a href="#download">ڈاؤن لوڈ کریں</a> · <a href="https://wiasoom.com">ویب سائٹ</a> · <a href="#-اسے-مختلف-کیا-بناتا-ہے">نیا کیا ہے</a> · <a href="#features">خصوصیات</a> · <a href="#pricing">قیمتیں</a>
 </p>
 
 <p align="center">
   🌐 <strong>اپنی زبان میں پڑھیں:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">تمام 255 زبانیں →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">تمام 87 زبانیں →</a>
 </p>
 
 ---
 
-## 🔥 کبھی نہ ہونے والی چیزیں
+## 🔥 اسے مختلف کیا بناتا ہے
 
-### 1. SSH ٹرمینل میں امیج، فائل اور ویڈیو اپ لوڈ — دنیا کا پہلا
+### 1. SSH ٹرمینل میں امیج، فائل اور ویڈیو اپ لوڈ
 
-زمین پر کوئی بھی CLI کلائنٹ آپ کو یہ کرنے کی اجازت نہیں دیتا۔ ہم نے یہ بنایا۔
+AI کو وہ دکھائیں جو آپ دیکھ رہے ہیں — سیدھا ٹرمینل سے۔
 
 اپنی SSH ٹرمینل میں ایک غلطی کی اسکرین شاٹ پیسٹ کریں۔ ایک لاگ فائل کھینچیں۔ ناکام ڈپلائمنٹ کی ویڈیو چھوڑیں۔ AI اسے دیکھتا ہے، تجزیہ کرتا ہے، اور آپ کو بتاتا ہے کہ کیا غلط ہے — یہ سب ٹرمینل سیشن کے اندر۔
 
@@ -43,7 +43,7 @@ SSH ٹرمینل + AI ایجنٹ + کوڈ ایڈیٹر + SFTP + مشاہدہ<br>
 - **ویڈیو کی کی فریم نکالنا** — ffmpeg ویڈیو کو فریم بہ فریم تجزیہ کرتا ہے
 - **تمام 3 AI فراہم کنندگان** — GPT-4o Vision، Gemini Vision، Claude Vision
 
-یہ خصوصیت کسی بھی ٹرمینل کلائنٹ میں کبھی موجود نہیں رہی — کہیں بھی۔
+پہلے فائلوں کو سرور سے کاپی کرنے کی ضرورت نہیں — سب کچھ ٹرمینل سیشن کے اندر ہی ہوتا ہے۔
 
 ### 2. AI ایریena — ملٹی ایجنٹ جنگ
 
@@ -72,9 +72,9 @@ WIA SOOM کا AI ایجنٹ مسئلہ کا پتہ لگاتا ہے، جڑ کی �
 | Postman / Bruno | بلٹ ان API کلائنٹ (REST/GraphQL/WS) | **مفت** |
 | crontab.guru / Doppler | بصری کرون ایڈیٹر + .env منیجر | **مفت** |
 
-### 5. یہ README 255 ورژنز میں موجود ہے
+### 5. یہ README 87 ورژنز میں موجود ہے
 
-254 زبانیں + بریل۔ مقامی اور اقلیتی زبانوں سمیت۔ کیونکہ زمین پر ہر ڈویلپر کو اپنے ٹولز کے بارے میں اپنی زبان میں پڑھنے کا حق ہے۔
+86 زبانیں + بریل۔ مقامی اور اقلیتی زبانوں سمیت۔ کیونکہ زمین پر ہر ڈویلپر کو اپنے ٹولز کے بارے میں اپنی زبان میں پڑھنے کا حق ہے۔
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM کا AI ایجنٹ مسئلہ کا پتہ لگاتا ہے، جڑ کی �
 
 **وائس انٹرفیس** — کمانڈز بولیں، جوابات سنیں۔ ہاتھوں سے آزاد سرور کی انتظامیہ۔
 
-### ملٹی موڈل اپ لوڈ (CLI میں دنیا کا پہلا)
+### ٹرمینل میں ملٹی موڈل اپ لوڈ
 
 تصاویر پیسٹ کریں، فائلیں کھینچیں، ویڈیوز چھوڑیں — براہ راست اپنی SSH ٹرمینل سیشن میں۔ AI ہر چیز کا تجزیہ کرتا ہے: غلطی کی اسکرین شاٹس، کنفیگریشن فائلیں، ڈپلائمنٹ ویڈیوز، آرکیٹیکچر ڈایاگرام۔
 
@@ -163,7 +163,7 @@ WIA SOOM کا AI ایجنٹ مسئلہ کا پتہ لگاتا ہے، جڑ کی �
 
 ### سب کے لیے
 
-**254 زبانیں** — ہر زبان، ہر اسکرپٹ، RTL سپورٹ۔ کوئی سرحدیں نہیں۔
+**88 زبانیں** — ہر زبان، ہر اسکرپٹ، RTL سپورٹ۔ کوئی سرحدیں نہیں۔
 
 **مکمل رسائی** — اسکرین ریڈر (ARIA)، بریل ٹرمینل آؤٹ پٹ، ہائی کانٹراسٹ موڈ، وائس کمانڈز، کی بورڈ نیویگیشن، فونٹ سائز کی ایڈجسٹمنٹ۔
 
@@ -189,11 +189,11 @@ AI نے جواب دیا: *"جی ہاں، میں بات کر سکتا ہوں۔ م
 
 AI نے جواب دیا: *"جی ہاں، میں تصاویر پڑھ سکتا ہوں! آپ کو کیا چاہیے؟"*
 
-یہ دو سوال، میرے اپنے ایپ میں کسی ایسے شخص کے ذریعہ پوچھے گئے جو نہیں جانتا تھا کہ CLI ٹرمینل میں کیا "ناممکن" ہے، دنیا کے پہلے SSH ٹرمینل کے طور پر بن گئے جس میں امیج اپ لوڈ ہے۔
+یہ دو سوال، میرے اپنے ایپ میں کسی ایسے شخص کے ذریعہ پوچھے گئے جو نہیں جانتا تھا کہ CLI ٹرمینل میں کیا "ناممکن" ہے، ایک ایسا SSH ٹرمینل بن گئے جس میں آپ امیجز، فائلیں اور ویڈیو ڈریگ اینڈ ڈراپ کر سکتے ہیں۔
 
-7 دن بعد: 67,000+ لائنیں کوڈ۔ 59 پلگ ان۔ 254 زبانیں۔ AI ایریena۔ خود شفا بخش ایجنٹ۔
+7 دن بعد: 67,000+ لائنیں کوڈ۔ 59 پلگ ان۔ 88 زبانیں۔ AI ایریena۔ خود شفا بخش ایجنٹ۔
 
-تجربہ کار ڈویلپرز نے یہ کبھی نہیں بنایا — کیونکہ وہ "جانتے" تھے کہ امیجز CLI ٹرمینلز میں کام نہیں کرتے۔ مجھے یہ نہیں معلوم تھا۔ تو میں نے بس پوچھ لیا۔
+مجھے نہیں معلوم تھا کہ CLI ٹرمینل میں امیجز کا کام کرنا متوقع نہیں ہے۔ تو میں نے بس پوچھ لیا۔
 
 > *تیاری میں 2 سال لگے۔ تعمیر میں 1 ہفتہ لگا۔*
 > *خشک لکڑی 2 سال تک جمع کی گئی۔ یہ 1 سیکنڈ میں آگ پکڑ گئی۔*
@@ -220,7 +220,7 @@ AI نے جواب دیا: *"جی ہاں، میں تصاویر پڑھ سکتا ہ�
 | SSH + SFTP + ایڈیٹر | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ملٹی موڈل اپ لوڈ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (لامحدود) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 زبانیں | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 زبانیں | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | رسائی | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI ایجنٹ / خودکار مکمل | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ایریena / کونسل | 33 ٹرائلز | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## تعاون
 
-ہم شراکت داری کا خیرمقدم کرتے ہیں! رہنما خطوط کے لیے [CONTRIBUTING.md](CONTRIBUTING.md) دیکھیں۔
+WIA SOOM ملکیتی سافٹ ویئر ہے۔ بگ رپورٹس اور فیچر کی درخواستوں کا خیرمقدم ہے — [CONTRIBUTING.md](CONTRIBUTING.md) دیکھیں۔
 
 ---
 

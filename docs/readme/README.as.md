@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-প্ৰথম ৫-ইন-১ ছাৰ্ভাৰ অপাৰেশ্যন প্লেটফৰ্ম</strong></p>
 <p align="center">
 SSH টাৰ্মিনেল + AI এজেন্ট + কোড সম্পাদক + SFTP + পৰ্যবেক্ষণ<br>
-এটা এপত সকলো। বিনামূলীয়া। খোলামেলা উৎস। ২৫৪ ভাষা।
+এটা এপত সকলো। বিনামূলীয়া প্ল্যান উপলব্ধ। ৮৮ ভাষা।
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH টাৰ্মিনেল + AI এজেন্ট + কোড সম্প
 <p align="center"><em>SUI (Soom User Interface) — জীৱন দিয়া, AI জীৱিত হয়।</em></p>
 
 <p align="center">
-  <a href="#download">ডাউনলোড</a> · <a href="https://wiasoom.com">ৱেবছাইট</a> · <a href="#-whats-never-been-done-before">নতুন কি</a> · <a href="#features">বৈশিষ্ট্যসমূহ</a> · <a href="#pricing">মূল্য নিৰ্ধাৰণ</a>
+  <a href="#download">ডাউনলোড</a> · <a href="https://wiasoom.com">ৱেবছাইট</a> · <a href="#-ই-কি-পৃথক-কৰে">নতুন কি</a> · <a href="#features">বৈশিষ্ট্যসমূহ</a> · <a href="#pricing">মূল্য নিৰ্ধাৰণ</a>
 </p>
 
 <p align="center">
   🌐 <strong>আপোনাৰ ভাষাত পঢ়ক:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">সকল ২৫৫ ভাষা →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">সকল ৮৮ ভাষা →</a>
 </p>
 
 ---
 
-## 🔥 নতুন কি কেতিয়াও নহয়
+## 🔥 ই কি পৃথক কৰে
 
-### ১. SSH টাৰ্মিনেলত চিত্ৰ, ফাইল আৰু ভিডিঅ' আপলোড — পৃথিৱীৰ প্ৰথম
+### ১. SSH টাৰ্মিনেলত চিত্ৰ, ফাইল আৰু ভিডিঅ' আপলোড
 
-পৃথিৱীৰ কোনো CLI ক্লায়েন্টে আপোনাক এইটো কৰিবলৈ নিদিয়ে। আমি ইয়াক নিৰ্মাণ কৰিছোঁ।
+AI ক আপুনি যি দেখে সেয়া দেখুওৱাওক — সোজাকৈ টাৰ্মিনেলৰ পৰাই।
 
 এটা ত্ৰুটিৰ স্ক্ৰীণশ্বট আপোনাৰ SSH টাৰ্মিনেলত পেষ্ট কৰক। এটা লগ ফাইল টানি আনক। এটা বিফল ডিপ্লয়মেন্টৰ ভিডিঅ' তলত পেলাওক। AI ইয়াক চায়, বিশ্লেষণ কৰে, আৰু আপোনাক কি ভুল হৈছে সেয়া জনায় — সকলো টাৰ্মিনেল অধিবেশন ভিতৰত।
 
@@ -43,7 +43,7 @@ SSH টাৰ্মিনেল + AI এজেন্ট + কোড সম্প
 - **ভিডিঅ' কীফ্ৰেম নিষ্কাশন** — ffmpeg ভিডিঅ'ক ফ্ৰেমৰ দ্বাৰা বিশ্লেষণ কৰে
 - **সকল ৩ AI প্ৰদানকাৰী** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-এই বৈশিষ্ট্যটো কোনো টাৰ্মিনেল ক্লায়েন্টত কেতিয়াও আছিল — য'তেও নহয়।
+প্ৰথমে ফাইলবোৰ ছাৰ্ভাৰৰ পৰা কপি কৰিব নালাগে — সকলো টাৰ্মিনেল অধিবেশনৰ ভিতৰতে হয়।
 
 ### ২. AI আৰেনা — বহু-এজেন্ট যুদ্ধ
 
@@ -72,9 +72,9 @@ WIA SOOM ৰ AI এজেন্ট সমস্যাটো চিনাক্�
 | Postman / Bruno | অন্তৰ্নিৰ্মিত API ক্লায়েন্ট (REST/GraphQL/WS) | **বিনামূলীয়া** |
 | crontab.guru / Doppler | ভিজুৱেল ক্রন সম্পাদক + .env ব্যৱস্থাপক | **বিনামূলীয়া** |
 
-### ৫. এই README ২৫৫ সংস্কৰণত আছে
+### ৫. এই README ৮৭ সংস্কৰণত আছে
 
-২৫৪ ভাষা + ব্রেইল। আদিবাসী আৰু সংখ্যালঘু ভাষাসমূহ অন্তৰ্ভুক্ত। কাৰণ পৃথিৱীৰ প্ৰতিটো বিকাশকাৰীই নিজৰ ভাষাত তেওঁলোকৰ সঁজুলি সম্পৰ্কে পঢ়িবলৈ যোগ্য।
+৮৬ ভাষা + ব্রেইল। আদিবাসী আৰু সংখ্যালঘু ভাষাসমূহ অন্তৰ্ভুক্ত। কাৰণ পৃথিৱীৰ প্ৰতিটো বিকাশকাৰীই নিজৰ ভাষাত তেওঁলোকৰ সঁজুলি সম্পৰ্কে পঢ়িবলৈ যোগ্য।
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM ৰ AI এজেন্ট সমস্যাটো চিনাক্�
 
 **ভয়েস ইণ্টাৰফেচ** — আদেশবোৰ কোৱা, প্ৰতিক্ৰিয়া শুনা। হাত-মুক্ত ছাৰ্ভাৰ ব্যৱস্থাপনা।
 
-### বহু-ম'ডাল আপলোড (পৃথিৱীৰ প্ৰথম)
+### টাৰ্মিনেলত বহু-ম'ডাল আপলোড
 
 চিত্ৰ পেষ্ট কৰক, ফাইল টানি আনক, ভিডিঅ' পেলাওক — সোজাকৈ আপোনাৰ SSH টাৰ্মিনেল অধিবেশনলৈ। AI সকলো কিছু বিশ্লেষণ কৰে: ত্ৰুটিৰ স্ক্ৰীণশ্বট, কনফিগ ফাইল, ডিপ্লয়মেন্ট ভিডিঅ', স্থাপত্য মানচিত্ৰ।
 
@@ -163,7 +163,7 @@ WIA SOOM ৰ AI এজেন্ট সমস্যাটো চিনাক্�
 
 ### সকলোৰে বাবে
 
-**২৫৪ ভাষা** — প্ৰতিটো ভাষা, প্ৰতিটো স্ক্ৰিপ্ট, RTL সমৰ্থন। কোনো সীমা নাই।
+**৮৮ ভাষা** — প্ৰতিটো ভাষা, প্ৰতিটো স্ক্ৰিপ্ট, RTL সমৰ্থন। কোনো সীমা নাই।
 
 **সম্পূৰ্ণ সুৰক্ষা** — স্ক্ৰীণ পঢ়া (ARIA), ব্রেইল টাৰ্মিনেল আউটপুট, উচ্চ বৈসাদৃশ্য মোড, ভয়েস আদেশ, কীবোৰ্ড নেভিগেশন, ফণ্ট আকাৰৰ সমন্বয়।
 
@@ -189,11 +189,11 @@ AI উত্তৰ দিলে: *"হয়, মই কথা পাতিব �
 
 AI উত্তৰ দিলে: *"হয়, মই চিত্ৰ পঢ়িব পাৰো! আপোনাৰ কি প্ৰয়োজন?"*
 
-এই দুটা প্ৰশ্ন, মোৰ নিজৰ এপত সুধা যিয়ে জানিছিল যে CLI টাৰ্মিনেলত কি "অসম্ভৱ" আছিল, পৃথিৱীৰ প্ৰথম SSH টাৰ্মিনেলৰ সৈতে চিত্ৰ আপলোডৰ বাবে পৰিণত হৈছিল।
+এই দুটা প্ৰশ্ন, মোৰ নিজৰ এপত সুধা যিয়ে জানিছিল যে CLI টাৰ্মিনেলত কি "অসম্ভৱ" আছিল, এনে এটা SSH টাৰ্মিনেলত পৰিণত হৈছিল য'ত চিত্ৰ, ফাইল আৰু ভিডিঅ' টানি আনি পেলাব পাৰি।
 
-৭ দিনৰ পিছত: ৫৮,০০০+ কোডৰ লাইন। ৫৯ টা প্লাগিন। ২৫৪ ভাষা। AI আৰেনা। স্ব-চিকিৎসা এজেন্ট।
+৭ দিনৰ পিছত: ৫৮,০০০+ কোডৰ লাইন। ৫৯ টা প্লাগিন। ৮৮ ভাষা। AI আৰেনা। স্ব-চিকিৎসা এজেন্ট।
 
-অভিজ্ঞ বিকাশকাৰীয়ে এইটো নিৰ্মাণ কৰা নাই — কাৰণ তেওঁলোকে "জানিছিল" যে চিত্ৰ CLI টাৰ্মিনেলত কাম নকৰে। মই সেইটো জানি নাছিলোঁ। সেয়া বাবে মই কেৱল সুধিছিলোঁ।
+CLI টাৰ্মিনেলত চিত্ৰ কাম কৰিব নালাগিছিল বুলি মই জানি নাছিলোঁ। সেয়ে মই কেৱল সুধিছিলোঁ।
 
 > *প্ৰস্তুতিৰ বাবে ২ বছৰ লাগিছিল। নিৰ্মাণৰ বাবে ১ সপ্তাহ লাগিছিল।*
 > *শুকান কাঠ ২ বছৰৰ বাবে সঞ্চিত আছিল। ই ১ ছেকেণ্ডত জ্বলি উঠিল।*
@@ -220,7 +220,7 @@ AI উত্তৰ দিলে: *"হয়, মই চিত্ৰ পঢ়�
 | SSH + SFTP + সম্পাদক | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | বহু-ম'ডাল আপলোড | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (অসীম) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| ২৫৪ ভাষা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ৮৮ ভাষা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | সুৰক্ষা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI এজেন্ট / স্বয়ংপূৰ্ণতা | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | আৰেনা / কাউন্সিল | ৩৩ পৰীক্ষা | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## অৱদান
 
-আমাৰ অৱদান স্বাগতম! দয়া কৰি [CONTRIBUTING.md](CONTRIBUTING.md) চাওক নিৰ্দেশনাৰ বাবে।
+WIA SOOM মালিকানাধীন চফ্টৱেৰ। বাগ ৰিপৰ্ট আৰু বৈশিষ্ট্যৰ অনুৰোধ স্বাগতম — [CONTRIBUTING.md](CONTRIBUTING.md) চাওক।
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Lehen 5-in-1 Zerbitzari Operazio Plataforma</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Kode Editorea + SFTP + Ikusgarritasuna<br>
-Denak aplikazio batean. Doan. Iturburu irekia. 254 Hizkuntza.
+Denak aplikazio batean. Doako plana eskuragarri. 88 Hizkuntza.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Hizkuntza">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Hizkuntza">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Lizentzia">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Plataforma">
@@ -20,21 +20,21 @@ Denak aplikazio batean. Doan. Iturburu irekia. 254 Hizkuntza.
 <p align="center"><em>SUI (Soom User Interface) — Bizitza sartu, AI bizirik dago.</em></p>
 
 <p align="center">
-  <a href="#download">Deskargatu</a> · <a href="https://wiasoom.com">Webgunea</a> · <a href="#-whats-never-been-done-before">Zer da berria</a> · <a href="#features">Ezaugarriak</a> · <a href="#pricing">Prezioak</a>
+  <a href="#download">Deskargatu</a> · <a href="https://wiasoom.com">Webgunea</a> · <a href="#-zerk-egiten-duen-desberdina">Zer da berria</a> · <a href="#features">Ezaugarriak</a> · <a href="#pricing">Prezioak</a>
 </p>
 
 <p align="center">
   🌐 <strong>Irakurri zure hizkuntzan:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">255 Hizkuntza guztiak →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">90 Hizkuntza guztiak →</a>
 </p>
 
 ---
 
-## 🔥 Zer inoiz egin den
+## 🔥 Zerk egiten duen desberdina
 
-### 1. Irudi, Fitxategi & Bideo Kargatzea SSH Terminalean — Munduko Lehenengoa
+### 1. Irudi, Fitxategi & Bideo Kargatzea SSH Terminalean
 
-Lurreko inongo CLI bezeroek ez dute hori ahalbidetzen. Gu egin dugu.
+Erakutsi AI-ri zuk ikusten duzuna — zuzenean terminaletik.
 
 Errore baten pantaila-argazkia zure SSH terminalean itsatsi. Log fitxategi bat arrastatu. Huts egin duen despliegamendu baten bideoa jaurti. AI-k ikusten du, aztertzen du, eta zer gaizki dagoen esaten dizu — dena terminal saioaren barruan.
 
@@ -43,7 +43,7 @@ Errore baten pantaila-argazkia zure SSH terminalean itsatsi. Log fitxategi bat a
 - **Bideo giltza-markatze ateratzea** — ffmpeg bideoa framez frame aztertzen du
 - **3 AI hornitzaile guztiak** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ez da inoiz existitu terminal bezero batean — inon.
+Ez duzu fitxategiak aurrena zerbitzaritik kopiatu beharrik — dena terminal saioaren barruan gertatzen da.
 
 ### 2. AI Arena — Agentearen Borroka
 
@@ -72,9 +72,9 @@ WIA SOOM-en AI agentearen arazoa detektatzen du, arrazoia diagnostikatzen du, ko
 | Postman / Bruno | Integratutako API bezeroa (REST/GraphQL/WS) | **Doan** |
 | crontab.guru / Doppler | Cron editore bisuala + .env kudeatzailea | **Doan** |
 
-### 5. README Honek 255 Bertsio Existitzen ditu
+### 5. README Honek 87 Bertsio Existitzen ditu
 
-254 hizkuntza + Braille. Indigenen eta gutxiengoen hizkuntzak barne. Lurreko garatzaile guztiek merezi dute euren tresnei buruz euren hizkuntzan irakurtzea.
+86 hizkuntza + Braille. Indigenen eta gutxiengoen hizkuntzak barne. Lurreko garatzaile guztiek merezi dute euren tresnei buruz euren hizkuntzan irakurtzea.
 
 ---
 
@@ -127,7 +127,7 @@ Beste tresnek gauza bat egiten dute. WIA SOOM-ek bost egiten ditu — leiho bate
 
 **Ahots Interfaze** — Komandoak hitz egin, erantzunak entzun. Eskuin esku libreko zerbitzari kudeaketa.
 
-### Multimodal Kargatzea (Munduko Lehenengoa CLI-n)
+### Multimodal Kargatzea Terminalean
 
 Irudiak itsatsi, fitxategiak arrastatu, bideoak jaurti — zuzenean zure SSH terminal saioan. AI-k dena aztertzen du: errore pantaila-argazkiak, konfigurazio fitxategiak, despliegamendu bideoak, arkitektura diagrama.
 
@@ -163,7 +163,7 @@ Irudiak itsatsi, fitxategiak arrastatu, bideoak jaurti — zuzenean zure SSH ter
 
 ### Guztientzat
 
-**254 Hizkuntza** — Hizkuntza guztiak, idazkera guztiak, RTL laguntza. Ez da mugarik.
+**88 Hizkuntza** — Hizkuntza guztiak, idazkera guztiak, RTL laguntza. Ez da mugarik.
 
 **Osotasun Osatua** — Pantaila irakurlea (ARIA), braille terminal irteera, kontraste handiko modua, ahots komandoak, teklatu nabigazioa, letra tamainaren doikuntza.
 
@@ -189,11 +189,11 @@ Gero galdetu nuen: **"Irudiak irakur ditzakezu?"**
 
 AI-k erantzun zuen: *"Bai, irudiak irakur ditzaket! Zer behar duzu?"*
 
-Bi galdera horiek, nire aplikazioan inork "ezinezkoa" zela ez zekien norbaiten bidez, munduko lehen SSH terminala irudi kargatzearekin bihurtu ziren.
+Bi galdera horiek, nire aplikazioan inork "ezinezkoa" zela ez zekien norbaiten bidez, irudiak, fitxategiak eta bideoak arrastatu eta jaurti daitezkeen SSH terminal bihurtu ziren.
 
-7 egun geroago: 63.000+ kode lerro. 59 plugins. 254 hizkuntza. AI Arena. Auto-sendatzeko agentearen.
+7 egun geroago: 63.000+ kode lerro. 59 plugins. 88 hizkuntza. AI Arena. Auto-sendatzeko agentearen.
 
-Esperientziadun garatzaileek inoiz ez zuten hau eraiki — "jakin" zuten irudiak ez zirela CLI terminaletan funtzionatzen. Hori ez nuen jakin. Beraz, galdegin nuen.
+Ez nekien irudiek CLI terminal batean ez zutela funtzionatu behar. Beraz, galdegin nuen.
 
 > *Prestaketa 2 urte iraun zuen. Eraikuntza 1 astekoa izan zen.*
 > *Egurra 2 urtean pilatu zen. 1 segundoan su hartu zuen.*
@@ -220,7 +220,7 @@ Esperientziadun garatzaileek inoiz ez zuten hau eraiki — "jakin" zuten irudiak
 | SSH + SFTP + Editorea | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Kargatzea | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (mugagabea) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Hizkuntza | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Hizkuntza | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Osotasuna | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Auto-osagarritasuna | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 probak | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Ekartzea
 
-Ekartzeak ongi etorriak dira! Ikusi [CONTRIBUTING.md](CONTRIBUTING.md) gidalerroak.
+WIA SOOM software jabeduna da. Akats-txostenak eta funtzionalitate-eskaerak ongi etorriak dira — ikusi [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

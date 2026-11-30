@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-প্রথম 5-এ-1 সার্ভার অপারেশন প্ল্যাটফর্ম</strong></p>
 <p align="center">
 SSH টার্মিনাল + AI এজেন্ট + কোড এডিটর + SFTP + পর্যবেক্ষণ<br>
-একটি অ্যাপে সবকিছু। ফ্রি। ওপেন সোর্স। ২৫৪ ভাষা।
+একটি অ্যাপে সবকিছু। ফ্রি প্ল্যান উপলব্ধ। ৮৮ ভাষা।
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH টার্মিনাল + AI এজেন্ট + কোড এডিট
 <p align="center"><em>SUI (Soom User Interface) — প্রাণের সঞ্চার, AI জীবন্ত হয়ে ওঠে।</em></p>
 
 <p align="center">
-  <a href="#download">ডাউনলোড</a> · <a href="https://wiasoom.com">ওয়েবসাইট</a> · <a href="#-whats-never-been-done-before">নতুন কি</a> · <a href="#features">ফিচার</a> · <a href="#pricing">মূল্য নির্ধারণ</a>
+  <a href="#download">ডাউনলোড</a> · <a href="https://wiasoom.com">ওয়েবসাইট</a> · <a href="#-যা-একে-আলাদা-করে">নতুন কি</a> · <a href="#features">ফিচার</a> · <a href="#pricing">মূল্য নির্ধারণ</a>
 </p>
 
 <p align="center">
   🌐 <strong>আপনার ভাষায় পড়ুন:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">সব ২৫৫ ভাষা →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">সব ৮৮ ভাষা →</a>
 </p>
 
 ---
 
-## 🔥 নতুন কি যা আগে কখনো হয়নি
+## 🔥 যা একে আলাদা করে
 
-### 1. SSH টার্মিনালে ছবি, ফাইল ও ভিডিও আপলোড — বিশ্বের প্রথম
+### 1. SSH টার্মিনালে ছবি, ফাইল ও ভিডিও আপলোড
 
-পৃথিবীতে কোন CLI ক্লায়েন্ট আপনাকে এটি করতে দেয় না। আমরা এটি তৈরি করেছি।
+AI-কে দেখান আপনি যা দেখছেন — সরাসরি টার্মিনাল থেকে।
 
 একটি ত্রুটির স্ক্রিনশট আপনার SSH টার্মিনালে পেস্ট করুন। একটি লগ ফাইল টেনে আনুন। একটি ব্যর্থ ডিপ্লয়মেন্টের ভিডিও ড্রপ করুন। AI এটি দেখে, বিশ্লেষণ করে এবং আপনাকে বলে কি ভুল হয়েছে — সব কিছু টার্মিনাল সেশনের মধ্যে।
 
@@ -43,7 +43,7 @@ SSH টার্মিনাল + AI এজেন্ট + কোড এডিট
 - **ভিডিও কীফ্রেম নিষ্কাশন** — ffmpeg ভিডিওকে ফ্রেম বাই ফ্রেম বিশ্লেষণ করে
 - **সব ৩ AI প্রদানকারী** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-এই ফিচারটি কোন টার্মিনাল ক্লায়েন্টে কখনো ছিল না — কোথাও।
+আগে সার্ভার থেকে ফাইল কপি করে আনার দরকার নেই — সবকিছু টার্মিনাল সেশনের মধ্যেই ঘটে।
 
 ### 2. AI অ্যারেনা — মাল্টি-এজেন্ট যুদ্ধ
 
@@ -72,9 +72,9 @@ WIA SOOM এর AI এজেন্ট সমস্যা সনাক্ত ক�
 | Postman / Bruno | বিল্ট-ইন API ক্লায়েন্ট (REST/GraphQL/WS) | **ফ্রি** |
 | crontab.guru / Doppler | ভিজ্যুয়াল ক্রন এডিটর + .env ম্যানেজার | **ফ্রি** |
 
-### 5. এই README ২৫৫ সংস্করণে বিদ্যমান
+### 5. এই README ৮৭ সংস্করণে বিদ্যমান
 
-২৫৪ ভাষা + ব্রেইল। স্থানীয় এবং সংখ্যালঘু ভাষাসহ। কারণ পৃথিবীর প্রতিটি ডেভেলপার তাদের সরঞ্জাম সম্পর্কে তাদের নিজস্ব ভাষায় পড়ার অধিকার রাখে।
+৮৬ ভাষা + ব্রেইল। স্থানীয় এবং সংখ্যালঘু ভাষাসহ। কারণ পৃথিবীর প্রতিটি ডেভেলপার তাদের সরঞ্জাম সম্পর্কে তাদের নিজস্ব ভাষায় পড়ার অধিকার রাখে।
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM এর AI এজেন্ট সমস্যা সনাক্ত ক�
 
 **ভয়েস ইন্টারফেস** — কমান্ড বলুন, প্রতিক্রিয়া শুনুন। হাত-মুক্ত সার্ভার পরিচালনা।
 
-### মাল্টিমোডাল আপলোড (CLI তে বিশ্বের প্রথম)
+### টার্মিনালে মাল্টিমোডাল আপলোড
 
 ছবি পেস্ট করুন, ফাইল টেনে আনুন, ভিডিও ড্রপ করুন — সরাসরি আপনার SSH টার্মিনাল সেশনে। AI সবকিছু বিশ্লেষণ করে: ত্রুটি স্ক্রিনশট, কনফিগারেশন ফাইল, ডিপ্লয়মেন্ট ভিডিও, আর্কিটেকচার ডায়াগ্রাম।
 
@@ -163,7 +163,7 @@ WIA SOOM এর AI এজেন্ট সমস্যা সনাক্ত ক�
 
 ### সবার জন্য
 
-**২৫৪ ভাষা** — প্রতিটি ভাষা, প্রতিটি স্ক্রিপ্ট, RTL সমর্থন। কোন সীমানা নেই।
+**৮৮ ভাষা** — প্রতিটি ভাষা, প্রতিটি স্ক্রিপ্ট, RTL সমর্থন। কোন সীমানা নেই।
 
 **পূর্ণ প্রবেশযোগ্যতা** — স্ক্রীন রিডার (ARIA), ব্রেইল টার্মিনাল আউটপুট, উচ্চ বিপরীত মোড, ভয়েস কমান্ড, কীবোর্ড নেভিগেশন, ফন্ট সাইজ সমন্বয়।
 
@@ -189,11 +189,11 @@ AI উত্তর দিল: *"হ্যাঁ, আমি কথা বলত�
 
 AI উত্তর দিল: *"হ্যাঁ, আমি ছবি পড়তে পারি! আপনাকে কি দরকার?"*
 
-এই দুটি প্রশ্ন, আমার নিজের অ্যাপে এমন একজনের দ্বারা জিজ্ঞাসা করা হয়েছে যে জানত না CLI টার্মিনালে কি "অসাধ্য" ছিল, বিশ্বের প্রথম SSH টার্মিনাল তৈরি করেছিল যেখানে ছবি আপলোড করা যায়।
+এই দুটি প্রশ্ন, আমার নিজের অ্যাপে এমন একজনের দ্বারা জিজ্ঞাসা করা হয়েছে যে জানত না CLI টার্মিনালে কি "অসাধ্য" ছিল, এমন একটি SSH টার্মিনালে পরিণত হল যেখানে ছবি, ফাইল ও ভিডিও টেনে এনে ছেড়ে দেওয়া যায়।
 
-৭ দিন পরে: ৫৮,০০০+ কোডের লাইন। ৫৯ প্লাগইন। ২৫৪ ভাষা। AI অ্যারেনা। স্ব-সংশোধন এজেন্ট।
+৭ দিন পরে: ৫৮,০০০+ কোডের লাইন। ৫৯ প্লাগইন। ৮৮ ভাষা। AI অ্যারেনা। স্ব-সংশোধন এজেন্ট।
 
-অভিজ্ঞ ডেভেলপাররা এটি কখনো তৈরি করেননি — কারণ তারা "জানতেন" ছবিগুলি CLI টার্মিনালে কাজ করে না। আমি জানতাম না। তাই আমি শুধু জিজ্ঞাসা করলাম।
+আমি জানতাম না যে CLI টার্মিনালে ছবি কাজ করার কথা নয়। তাই আমি শুধু জিজ্ঞাসা করলাম।
 
 > *প্রস্তুতিতে ২ বছর লেগেছে। নির্মাণে ১ সপ্তাহ লেগেছে।*
 > *শুকনো কাঠ ২ বছর ধরে সাজানো ছিল। এটি ১ সেকেন্ডে আগুন ধরল।*
@@ -220,7 +220,7 @@ AI উত্তর দিল: *"হ্যাঁ, আমি ছবি পড়�
 | SSH + SFTP + এডিটর | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | মাল্টিমোডাল আপলোড | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (সীমাহীন) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| ২৫৪ ভাষা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ৮৮ ভাষা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | প্রবেশযোগ্যতা | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI এজেন্ট / স্বয়ংক্রিয় সম্পূর্ণতা | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | অ্যারেনা / কাউন্সিল | ৩৩ ট্রায়াল | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## অবদান
 
-আমরা অবদানের স্বাগত জানাই! নির্দেশিকার জন্য [CONTRIBUTING.md](CONTRIBUTING.md) দেখুন।
+WIA SOOM একটি মালিকানাধীন (প্রোপ্রাইটারি) সফটওয়্যার। বাগ রিপোর্ট ও ফিচার অনুরোধ স্বাগত — [CONTRIBUTING.md](CONTRIBUTING.md) দেখুন।
 
 ---
 

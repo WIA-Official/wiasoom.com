@@ -6,12 +6,12 @@
 <p align="center"><strong>AIファーストの5-in-1サーバー運用プラットフォーム</strong></p>
 <p align="center">
 SSHターミナル + AIエージェント + コードエディタ + SFTP + 可観測性<br>
-すべてが1つのアプリに。無料。オープンソース。254言語対応。
+すべてが1つのアプリに。無料プランあり。88言語対応。
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSHターミナル + AIエージェント + コードエディタ + SFTP + 可�
 <p align="center"><em>SUI (Soom User Interface) — 命を吹き込むと、AIが生き生きとする。</em></p>
 
 <p align="center">
-  <a href="#download">ダウンロード</a> · <a href="https://wiasoom.com">ウェブサイト</a> · <a href="#-whats-never-been-done-before">新機能</a> · <a href="#features">機能</a> · <a href="#pricing">価格</a>
+  <a href="#download">ダウンロード</a> · <a href="https://wiasoom.com">ウェブサイト</a> · <a href="#-他との違い">新機能</a> · <a href="#features">機能</a> · <a href="#pricing">価格</a>
 </p>
 
 <p align="center">
   🌐 <strong>あなたの言語で読む:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">すべての255言語 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">すべての90言語 →</a>
 </p>
 
 ---
 
-## 🔥 新機能
+## 🔥 他との違い
 
-### 1. SSHターミナルでの画像、ファイル、動画のアップロード — 世界初
+### 1. SSHターミナルでの画像、ファイル、動画のアップロード
 
-地球上のどのCLIクライアントもこれを許可しません。私たちが作りました。
+あなたが見ているものを、AIにも見せましょう — ターミナルから直接。
 
 エラーメッセージのスクリーンショットをSSHターミナルに貼り付けます。ログファイルをドラッグします。失敗したデプロイメントの動画をドロップします。AIはそれを見て、分析し、何が問題かを教えてくれます — すべてターミナルセッション内で。
 
@@ -43,7 +43,7 @@ SSHターミナル + AIエージェント + コードエディタ + SFTP + 可�
 - **動画キーフレーム抽出** — ffmpegが動画をフレームごとに分析
 - **すべての3つのAIプロバイダー** — GPT-4o Vision、Gemini Vision、Claude Vision
 
-この機能は、どのターミナルクライアントにも存在しませんでした — どこにも。
+まずサーバーからファイルを取り出す必要はありません — すべてターミナルセッション内で完結します。
 
 ### 2. AIアリーナ — マルチエージェントバトル
 
@@ -72,9 +72,9 @@ WIA SOOMのAIエージェントが問題を検出し、根本原因を診断し�
 | Postman / Bruno | 組み込みAPIクライアント (REST/GraphQL/WS) | **無料** |
 | crontab.guru / Doppler | ビジュアルcronエディタ + .envマネージャー | **無料** |
 
-### 5. このREADMEは255のバージョンで存在します
+### 5. このREADMEは87のバージョンで存在します
 
-254言語 + ブレイル。先住民やマイノリティ言語も含まれています。地球上のすべての開発者が、自分の言語でツールについて読む権利があるからです。
+86言語 + ブレイル。先住民やマイノリティ言語も含まれています。地球上のすべての開発者が、自分の言語でツールについて読む権利があるからです。
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOMのAIエージェントが問題を検出し、根本原因を診断し�
 
 **音声インターフェース** — コマンドを話し、応答を聞きます。ハンズフリーのサーバー管理。
 
-### マルチモーダルアップロード (CLIでの世界初)
+### ターミナルでのマルチモーダルアップロード
 
 画像を貼り付け、ファイルをドラッグし、動画をドロップ — 直接SSHターミナルセッションに。AIはすべてを分析します: エラーのスクリーンショット、設定ファイル、デプロイメント動画、アーキテクチャ図。
 
@@ -163,7 +163,7 @@ WIA SOOMのAIエージェントが問題を検出し、根本原因を診断し�
 
 ### すべての人のために
 
-**254言語** — すべての言語、すべてのスクリプト、RTLサポート。国境なし。
+**88言語** — すべての言語、すべてのスクリプト、RTLサポート。国境なし。
 
 **完全なアクセシビリティ** — スクリーンリーダー (ARIA)、ブレイルターミナル出力、高コントラストモード、音声コマンド、キーボードナビゲーション、フォントサイズ調整。
 
@@ -189,11 +189,11 @@ AIは答えました: *"はい、話せます。何をお手伝いしましょ�
 
 AIは答えました: *"はい、画像を読むことができます！何が必要ですか？"*
 
-これらの2つの質問は、CLIターミナルで「不可能」とされることを知らない誰かが自分のアプリ内で尋ねたもので、世界初の画像アップロードが可能なSSHターミナルとなりました。
+これらの2つの質問は、CLIターミナルで「不可能」とされることを知らない誰かが自分のアプリ内で尋ねたもので、画像、ファイル、動画をドラッグ＆ドロップできるSSHターミナルとなりました。
 
-7日後: 67,000行以上のコード。59のプラグイン。254の言語。AIアリーナ。自己修復エージェント。
+7日後: 67,000行以上のコード。59のプラグイン。88の言語。AIアリーナ。自己修復エージェント。
 
-経験豊富な開発者はこれを構築しませんでした — なぜなら彼らは「画像はCLIターミナルでは機能しない」と「知っていた」からです。私はそれを知らなかったので、ただ尋ねただけです。
+CLIターミナルでは画像は動かないはずだということを、私は知りませんでした。だから、ただ尋ねたのです。
 
 > *準備には2年かかりました。構築には1週間かかりました。*
 > *乾燥した木は2年間積まれていました。1秒で火がつきました。*
@@ -220,7 +220,7 @@ AIは答えました: *"はい、画像を読むことができます！何が�
 | SSH + SFTP + エディタ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | マルチモーダルアップロード | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (無制限) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254言語 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88言語 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | アクセシビリティ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AIエージェント / 自動補完 | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | アリーナ / カウンシル | 33回のトライアル | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## 貢献
 
-貢献を歓迎します！ガイドラインについては[CONTRIBUTING.md](CONTRIBUTING.md)を参照してください。
+WIA SOOMはプロプライエタリソフトウェアです。バグ報告や機能リクエストを歓迎します — [CONTRIBUTING.md](CONTRIBUTING.md)をご覧ください。
 
 ---
 

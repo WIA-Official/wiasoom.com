@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Plattform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observabilité<br>
-All an enger App. Gratis. Open Source. 254 Sproochen.
+All an enger App. Gratis Plang verfügbar. 88 Sproochen.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Sproochen">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Sproochen">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Plattform">
@@ -20,21 +20,21 @@ All an enger App. Gratis. Open Source. 254 Sproochen.
 <p align="center"><em>SUI (Soom User Interface) — Bréngt Liewen an, AI gëtt lieweg.</em></p>
 
 <p align="center">
-  <a href="#download">Download</a> · <a href="https://wiasoom.com">Websäit</a> · <a href="#-whats-never-been-done-before">Wat ass Neies</a> · <a href="#features">Features</a> · <a href="#pricing">Präisser</a>
+  <a href="#download">Download</a> · <a href="https://wiasoom.com">Websäit</a> · <a href="#-wat-et-anescht-mécht">Wat ass Neies</a> · <a href="#features">Features</a> · <a href="#pricing">Präisser</a>
 </p>
 
 <p align="center">
   🌐 <strong>Liest an Ärer Sprooch:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All 255 Sproochen →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All 90 Sproochen →</a>
 </p>
 
 ---
 
-## 🔥 Wat ass nach ni gemaach ginn
+## 🔥 Wat et anescht mécht
 
-### 1. Bild, Datei & Video Upload am SSH Terminal — Welt's éischt
+### 1. Bild, Datei & Video Upload am SSH Terminal
 
-Kee CLI Client op der Äerd erlaabt Iech dat ze maachen. Mir hunn et gebaut.
+Weist der AI wat Dir gesitt — direkt vum Terminal aus.
 
 Fügt e Screenshot vun engem Fehler an Äert SSH Terminal. Zitt eng Logdatei. Drop e Video vun engem fehlerhafte Deployment. D'AI gesäit et, analyséiert et, a seet Iech wat falsch ass — alles bannent der Terminal-Sessioun.
 
@@ -43,7 +43,7 @@ Fügt e Screenshot vun engem Fehler an Äert SSH Terminal. Zitt eng Logdatei. Dr
 - **Video Keyframe Extraktioun** — ffmpeg analyséiert Video Frame fir Frame
 - **All 3 AI Provider** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Dës Feature huet ni an engem Terminal Client existéiert — iwwerall.
+Keng Dateien éischt vum Server kopéieren — alles geschitt bannent der Terminal-Sessioun.
 
 ### 2. AI Arena — Multi-Agent Battle
 
@@ -72,9 +72,9 @@ D'AI Agent vum WIA SOOM erkennt d'Probleem, diagnostizéiert d'Ursaach, generéi
 | Postman / Bruno | Integréiert API Client (REST/GraphQL/WS) | **Gratis** |
 | crontab.guru / Doppler | Visuellen Cron Editor + .env Manager | **Gratis** |
 
-### 5. Dëse README existéiert an 255 Versiounen
+### 5. Dëse README existéiert an 87 Versiounen
 
-254 Sproochen + Braille. Inclusiv indigen a Mënschheet Sproochen. Well all Entwéckler op der Äerd verdéngt et, iwwer hir Tools an hirer eegen Sprooch ze liesen.
+86 Sproochen + Braille. Inclusiv indigen a Mënschheet Sproochen. Well all Entwéckler op der Äerd verdéngt et, iwwer hir Tools an hirer eegen Sprooch ze liesen.
 
 ---
 
@@ -127,7 +127,7 @@ Anerer Tools maachen eng Saach. WIA SOOM mécht fënnef — an enger Fënster.
 
 **Voice Interface** — Schwätzt Kommandoen, héiert Äntwerten. Hands-free Server Management.
 
-### Multimodal Upload (Welt's éischt am CLI)
+### Multimodal Upload am Terminal
 
 Fügt Biller, zitt Dateien, drop Videoen — direkt an Är SSH Terminal Sessioun. D'AI analyséiert alles: Fehler Screenshots, Config Dateien, Deployment Videoen, Architektursdiagrammer.
 
@@ -163,7 +163,7 @@ Fügt Biller, zitt Dateien, drop Videoen — direkt an Är SSH Terminal Sessioun
 
 ### Fir jiddereen
 
-**254 Sproochen** — All Sprooch, all Skript, RTL Ënnerstëtzung. Keen Grenzen.
+**88 Sproochen** — All Sprooch, all Skript, RTL Ënnerstëtzung. Keen Grenzen.
 
 **Voll Zugänglechkeet** — Screen Reader (ARIA), Braille Terminal Ausgab, héich Kontrast Modus, Stëmm Kommandoen, Tastatur Navigatioun, Schrëftgréisst Anpassung.
 
@@ -189,11 +189,11 @@ Dann hunn ech gefrot: **"Kanns de Biller liesen?"**
 
 D'AI huet geäntwert: *"Jo, ech kann Biller liesen! Wat brauchs de?"*
 
-Dës zwou Froen, gestallt an menger eegener App vun engem, deen net wosst wat "onméiglech" an engem CLI Terminal war, sinn déi éischt SSH Terminal mat Bild Upload ginn.
+Dës zwou Froen, gestallt an menger eegener App vun engem, deen net wosst wat "onméiglech" an engem CLI Terminal war, sinn e SSH Terminal ginn, an dee Dir Biller, Dateien a Video erageschleefe kënnt.
 
-7 Deeg méi spéit: 67,000+ Zeilen Code. 59 Plugins. 254 Sproochen. AI Arena. Selbs-Heelungsagenten.
+7 Deeg méi spéit: 67,000+ Zeilen Code. 59 Plugins. 88 Sproochen. AI Arena. Selbs-Heelungsagenten.
 
-Erfueren Entwéckler hunn dat ni gebaut — well si "woussten", datt Biller net an CLI Terminals funktionnéieren. Ech hunn dat net gewosst. Also hunn ech just gefrot.
+Ech hat net gewosst, datt Biller an engem CLI Terminal eigentlech net sollte funktionéieren. Also hunn ech just gefrot.
 
 > *Virbereedung huet 2 Joer gedauert. Bau huet 1 Woch gedauert.*
 > *D'gréng Holz gouf fir 2 Joer gestapelt. Et huet an 1 Sekonn gebrannt.*
@@ -220,7 +220,7 @@ Erfueren Entwéckler hunn dat ni gebaut — well si "woussten", datt Biller net 
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (unbegrenzt) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Sproochen | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Sproochen | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Zugänglechkeet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 Tester | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Contributing
 
-Mir wëllkommen d'Contributiounen! Kuckt [CONTRIBUTING.md](CONTRIBUTING.md) fir Richtlinnen.
+WIA SOOM ass proprietär Software. Bug Rapporten a Feature Ufroe si wëllkomm — kuckt [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Prvo 5-u-1 Platforma za Operacije Servera</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Uređivač Koda + SFTP + Posmatranje<br>
-Sve u jednoj aplikaciji. Besplatno. Otvoreni Kod. 254 Jezika.
+Sve u jednoj aplikaciji. Dostupan besplatni plan. 88 Jezika.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Izdanja"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Jezika">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Jezika">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugin-a">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Licenca">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platforma">
@@ -20,21 +20,21 @@ Sve u jednoj aplikaciji. Besplatno. Otvoreni Kod. 254 Jezika.
 <p align="center"><em>SUI (Soom Korisnički Interfejs) — Udišite život, AI oživljava.</em></p>
 
 <p align="center">
-  <a href="#download">Preuzmi</a> · <a href="https://wiasoom.com">Veb sajt</a> · <a href="#-whats-never-been-done-before">Šta je novo</a> · <a href="#features">Karakteristike</a> · <a href="#pricing">Cene</a>
+  <a href="#download">Preuzmi</a> · <a href="https://wiasoom.com">Veb sajt</a> · <a href="#-po-čemu-se-razlikuje">Šta je novo</a> · <a href="#features">Karakteristike</a> · <a href="#pricing">Cene</a>
 </p>
 
 <p align="center">
   🌐 <strong>Pročitajte na svom jeziku:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Svi 255 Jezika →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Svi 87 Jezika →</a>
 </p>
 
 ---
 
-## 🔥 Šta nikada nije urađeno pre
+## 🔥 Po čemu se razlikuje
 
-### 1. Učitavanje Slika, Fajlova i Videa u SSH Terminal — Prvi na Svetu
+### 1. Učitavanje Slika, Fajlova i Videa u SSH Terminalu
 
-Nijedan CLI klijent na Zemlji ne omogućava ovo. Mi smo to izgradili.
+Pokažite AI-ju ono što vidite — direktno iz terminala.
 
 Zalepite snimak ekrana greške u svoj SSH terminal. Prevucite log fajl. Otpustite video neuspešne implementacije. AI to vidi, analizira i govori vam šta nije u redu — sve unutar sesije terminala.
 
@@ -43,7 +43,7 @@ Zalepite snimak ekrana greške u svoj SSH terminal. Prevucite log fajl. Otpustit
 - **Ekstrakcija ključnih frejmova iz videa** — ffmpeg analizira video frejm po frejm
 - **Svi 3 AI provajdera** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ova funkcija nikada nije postojala u nijednom terminal klijentu — nigde.
+Bez prethodnog kopiranja fajlova sa servera — sve se odvija unutar sesije terminala.
 
 ### 2. AI Arena — Više-Agentna Borba
 
@@ -72,9 +72,9 @@ AI agent WIA SOOM-a detektuje problem, dijagnostikuje uzrok, generiše plan popr
 | Postman / Bruno | Ugrađeni API klijent (REST/GraphQL/WS) | **Besplatno** |
 | crontab.guru / Doppler | Vizuelni cron uređivač + .env menadžer | **Besplatno** |
 
-### 5. Ovaj README Postoji u 255 Verzija
+### 5. Ovaj README Postoji u 87 Verzija
 
-254 jezika + Braj. Uključujući autohtone i manjinske jezike. Jer svaki programer na Zemlji zaslužuje da čita o svojim alatima na svom jeziku.
+86 jezika + Braj. Uključujući autohtone i manjinske jezike. Jer svaki programer na Zemlji zaslužuje da čita o svojim alatima na svom jeziku.
 
 ---
 
@@ -127,7 +127,7 @@ Ostali alati rade jednu stvar. WIA SOOM radi pet — u jednom prozoru.
 
 **Glasovni Interfejs** — Govorite komande, čujte odgovore. Upravljanje serverom bez ruku.
 
-### Multimodalno Učitavanje (Prvi na Svetu u CLI)
+### Multimodalno Učitavanje u Terminalu
 
 Zalepite slike, prevucite fajlove, ispustite videe — direktno u vašu SSH terminal sesiju. AI analizira sve: snimke grešaka, konfiguracione fajlove, videe implementacija, dijagrame arhitekture.
 
@@ -163,7 +163,7 @@ Zalepite slike, prevucite fajlove, ispustite videe — direktno u vašu SSH term
 
 ### Za Sve
 
-**254 Jezika** — Svaki jezik, svaki skript, podrška za RTL. Bez granica.
+**88 Jezika** — Svaki jezik, svaki skript, podrška za RTL. Bez granica.
 
 **Potpuna Pristupačnost** — Čitač ekrana (ARIA), Braj terminal izlaz, režim visokog kontrasta, glasovne komande, navigacija tastaturom, podešavanje veličine fonta.
 
@@ -189,11 +189,11 @@ Zatim sam pitao: **"Možeš li da čitaš slike?"**
 
 AI je odgovorio: *"Da, mogu da čitam slike! Šta ti treba?"*
 
-Ta dva pitanja, postavljena unutar moje aplikacije od strane nekoga ko nije znao šta je "nemoguće" u CLI terminalu, postala su prvi SSH terminal na svetu sa mogućnošću učitavanja slika.
+Ta dva pitanja, postavljena unutar moje aplikacije od strane nekoga ko nije znao šta je "nemoguće" u CLI terminalu, postala su SSH terminal u koji možete prevući slike, fajlove i video.
 
-7 dana kasnije: više od 67,000 linija koda. 59 plugin-a. 254 jezika. AI Arena. Samoizlečeni agenti.
+7 dana kasnije: više od 67,000 linija koda. 59 plugin-a. 88 jezika. AI Arena. Samoizlečeni agenti.
 
-Iskusni programeri nikada nisu izgradili ovo — jer su "znali" da slike ne rade u CLI terminalima. Ja to nisam znao. Tako da sam samo pitao.
+Nisam znao da slike navodno ne treba da rade u CLI terminalu. Zato sam jednostavno pitao.
 
 > *Priprema je trajala 2 godine. Izgradnja je trajala 1 nedelju.*
 > *Suvo drvo je bilo složeno 2 godine. Zapalilo se u 1 sekundi.*
@@ -220,7 +220,7 @@ Iskusni programeri nikada nisu izgradili ovo — jer su "znali" da slike ne rade
 | SSH + SFTP + Uređivač | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodalno Učitavanje | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (neograničeno) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Jezika | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Jezika | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Pristupačnost | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Automatsko dovršavanje | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Savet | 33 probna perioda | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Doprinose
 
-Dobrodošli su doprinosi! Pogledajte [CONTRIBUTING.md](CONTRIBUTING.md) za smernice.
+WIA SOOM je vlasnički softver. Prijave grešaka i zahtevi za funkcije su dobrodošli — pogledajte [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Först 5-i-1 Server Operations Plattform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Kodredigerare + SFTP + Observabilitet<br>
-Allt i en app. Gratis. Öppen Källkod. 254 Språk.
+Allt i en app. Gratisplan finns. 88 Språk.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Språk">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Språk">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Plattform">
@@ -20,21 +20,21 @@ Allt i en app. Gratis. Öppen Källkod. 254 Språk.
 <p align="center"><em>SUI (Soom Användargränssnitt) — Andas liv in, AI blir levande.</em></p>
 
 <p align="center">
-  <a href="#download">Ladda ner</a> · <a href="https://wiasoom.com">Webbplats</a> · <a href="#-whats-never-been-done-before">Vad är nytt</a> · <a href="#features">Funktioner</a> · <a href="#pricing">Prissättning</a>
+  <a href="#download">Ladda ner</a> · <a href="https://wiasoom.com">Webbplats</a> · <a href="#-vad-som-gör-skillnaden">Vad är nytt</a> · <a href="#features">Funktioner</a> · <a href="#pricing">Prissättning</a>
 </p>
 
 <p align="center">
   🌐 <strong>Läs på ditt språk:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Alla 255 Språk →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Alla 87 Språk →</a>
 </p>
 
 ---
 
-## 🔥 Vad som Aldrig Har Gjorts Förut
+## 🔥 Vad som Gör Skillnaden
 
-### 1. Bild-, Fil- & Videouppladdning i SSH Terminal — Världens Första
+### 1. Bild-, Fil- & Videouppladdning i SSH-terminalen
 
-Ingen CLI-klient på jorden låter dig göra detta. Vi byggde det.
+Visa AI:n det du ser — direkt från terminalen.
 
 Klistra in en skärmdump av ett fel i din SSH-terminal. Dra en loggfil. Släpp en video av en misslyckad distribution. AI:n ser det, analyserar det och berättar vad som är fel — allt inom terminalsessionen.
 
@@ -43,7 +43,7 @@ Klistra in en skärmdump av ett fel i din SSH-terminal. Dra en loggfil. Släpp e
 - **Videokeyframe-extraktion** — ffmpeg analyserar video bild för bild
 - **Alla 3 AI-leverantörer** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Denna funktion har aldrig funnits i någon terminalklient — någonstans.
+Du behöver inte först kopiera filer från servern — allt sker inom terminalsessionen.
 
 ### 2. AI Arena — Multi-Agent Strid
 
@@ -72,9 +72,9 @@ WIA SOOM:s AI-agent upptäcker problemet, diagnostiserar orsaken, genererar en f
 | Postman / Bruno | Inbyggd API-klient (REST/GraphQL/WS) | **Gratis** |
 | crontab.guru / Doppler | Visuell cron-redigerare + .env-hanterare | **Gratis** |
 
-### 5. Denna README Finns i 255 Versioner
+### 5. Denna README Finns i 87 Versioner
 
-254 språk + Braille. Inklusive inhemska och minoritetsspråk. För att varje utvecklare på jorden förtjänar att läsa om sina verktyg på sitt eget språk.
+86 språk + Braille. Inklusive inhemska och minoritetsspråk. För att varje utvecklare på jorden förtjänar att läsa om sina verktyg på sitt eget språk.
 
 ---
 
@@ -127,7 +127,7 @@ Andra verktyg gör en sak. WIA SOOM gör fem — i ett fönster.
 
 **Röstgränssnitt** — Tala kommandon, hör svar. Handsfree serverhantering.
 
-### Multimodal Uppladdning (Världens Första i CLI)
+### Multimodal Uppladdning i Terminalen
 
 Klistra in bilder, dra filer, släpp videor — direkt in i din SSH-terminalsession. AI analyserar allt: fel-skärmdumpar, konfigurationsfiler, distributionsvideor, arkitekturdokument.
 
@@ -163,7 +163,7 @@ Klistra in bilder, dra filer, släpp videor — direkt in i din SSH-terminalsess
 
 ### För Alla
 
-**254 Språk** — Varje språk, varje skript, RTL-stöd. Inga gränser.
+**88 Språk** — Varje språk, varje skript, RTL-stöd. Inga gränser.
 
 **Full Tillgänglighet** — Skärmläsare (ARIA), braille-terminalutdata, hög kontrastläge, röstkommandon, tangentbordsnavigering, justering av teckenstorlek.
 
@@ -189,11 +189,11 @@ Sedan frågade jag: **"Kan du läsa bilder?"**
 
 AI:n svarade: *"Ja, jag kan läsa bilder! Vad behöver du?"*
 
-Dessa två frågor, ställda i min egen app av någon som inte visste vad som var "omöjligt" i en CLI-terminal, blev världens första SSH-terminal med bilduppladdning.
+Dessa två frågor, ställda i min egen app av någon som inte visste vad som var "omöjligt" i en CLI-terminal, blev en SSH-terminal där du kan dra och släppa in bilder, filer och video.
 
-7 dagar senare: över 58 000 rader kod. 59 plugins. 254 språk. AI Arena. Självläkande agenter.
+7 dagar senare: över 58 000 rader kod. 59 plugins. 88 språk. AI Arena. Självläkande agenter.
 
-Erfarna utvecklare byggde aldrig detta — för att de "visste" att bilder inte fungerar i CLI-terminaler. Jag visste inte det. Så jag frågade bara.
+Jag visste inte att bilder inte skulle fungera i en CLI-terminal. Så jag frågade bara.
 
 > *Förberedelser tog 2 år. Byggande tog 1 vecka.*
 > *Det torra träet staplades i 2 år. Det tog eld på 1 sekund.*
@@ -220,7 +220,7 @@ Erfarna utvecklare byggde aldrig detta — för att de "visste" att bilder inte 
 | SSH + SFTP + Redigerare | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Uppladdning | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (obegränsad) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Språk | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Språk | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Tillgänglighet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 prov | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Bidra
 
-Vi välkomnar bidrag! Se [CONTRIBUTING.md](CONTRIBUTING.md) för riktlinjer.
+WIA SOOM är proprietär programvara. Buggrapporter och funktionsförfrågningar är välkomna — se [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

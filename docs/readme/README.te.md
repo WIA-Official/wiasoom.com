@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-మొదటి 5-లో 1 సర్వర్ ఆపరేషన్స్ ప్లాట్‌ఫామ్</strong></p>
 <p align="center">
 SSH టెర్మినల్ + AI ఏజెంట్ + కోడ్ ఎడిటర్ + SFTP + పరిశీలన<br>
-ఒకే యాప్‌లో. ఉచితం. ఓపెన్ సోర్స్. 254 భాషలు.
+ఒకే యాప్‌లో. ఉచిత ప్లాన్ అందుబాటులో ఉంది. 88 భాషలు.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH టెర్మినల్ + AI ఏజెంట్ + కోడ్ ఎడి
 <p align="center"><em>SUI (Soom User Interface) — జీవితం నింపండి, AI జీవితం పొందుతుంది.</em></p>
 
 <p align="center">
-  <a href="#download">డౌన్‌లోడ్</a> · <a href="https://wiasoom.com">వెబ్‌సైట్</a> · <a href="#-whats-never-been-done-before">కొత్తది ఏమిటి</a> · <a href="#features">ఫీచర్లు</a> · <a href="#pricing">ధరలు</a>
+  <a href="#download">డౌన్‌లోడ్</a> · <a href="https://wiasoom.com">వెబ్‌సైట్</a> · <a href="#-ఇది-ఎలా-భిన్నమైనది">కొత్తది ఏమిటి</a> · <a href="#features">ఫీచర్లు</a> · <a href="#pricing">ధరలు</a>
 </p>
 
 <p align="center">
   🌐 <strong>మీ భాషలో చదవండి:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">అన్ని 255 భాషలు →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">అన్ని 90 భాషలు →</a>
 </p>
 
 ---
 
-## 🔥 కొత్తగా ఏమి జరిగింది
+## 🔥 ఇది ఎలా భిన్నమైనది
 
-### 1. SSH టెర్మినల్‌లో చిత్రం, ఫైల్ & వీడియో అప్‌లోడ్ — ప్రపంచంలో మొదటిది
+### 1. SSH టెర్మినల్‌లో చిత్రం, ఫైల్ & వీడియో అప్‌లోడ్
 
-భూమిపై ఎలాంటి CLI క్లయింట్ మీకు ఇది చేయనివ్వదు. మేము దీన్ని నిర్మించాము.
+మీరు చూస్తున్నది AIకి చూపించండి — నేరుగా టెర్మినల్ నుండే.
 
 మీ SSH టెర్మినల్‌లో లోపం యొక్క స్క్రీన్‌షాట్‌ను పేస్ట్ చేయండి. ఒక లాగ్ ఫైల్‌ను డ్రాగ్ చేయండి. విఫలమైన డిప్లాయ్‌మెంట్ యొక్క వీడియోను డ్రాప్ చేయండి. AI దాన్ని చూస్తుంది, విశ్లేషిస్తుంది, మరియు ఏమి తప్పు ఉందో మీకు చెబుతుంది — అన్ని టెర్మినల్ సెషన్‌లో.
 
@@ -43,7 +43,7 @@ SSH టెర్మినల్ + AI ఏజెంట్ + కోడ్ ఎడి
 - **వీడియో కీఫ్రేమ్ నిష్కర్షణ** — ffmpeg వీడియోను ఫ్రేమ్ బై ఫ్రేమ్ విశ్లేషిస్తుంది
 - **అన్ని 3 AI ప్రొవైడర్లు** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ఈ ఫీచర్ ఎలాంటి టెర్మినల్ క్లయింట్‌లోనూ ఉండలేదు — ఎక్కడా లేదు.
+ముందుగా ఫైళ్లను సర్వర్ నుండి కాపీ చేయాల్సిన అవసరం లేదు — అంతా టెర్మినల్ సెషన్‌లోనే జరుగుతుంది.
 
 ### 2. AI అరేణా — బహుళ-ఏజెంట్ యుద్ధం
 
@@ -72,9 +72,9 @@ WIA SOOM యొక్క AI ఏజెంట్ సమస్యను గుర�
 | Postman / Bruno | లోపలే API క్లయింట్ (REST/GraphQL/WS) | **ఉచితం** |
 | crontab.guru / Doppler | విజువల్ క్రాన్ ఎడిటర్ + .env మేనేజర్ | **ఉచితం** |
 
-### 5. ఈ README 255 వెర్షన్లలో ఉంది
+### 5. ఈ README 87 వెర్షన్లలో ఉంది
 
-254 భాషలు + బ్రెయిల్. స్థానిక మరియు మైనారిటీ భాషలను కలిగి ఉంది. ఎందుకంటే భూమిపై ప్రతి డెవలపర్ తన సాధనాల గురించి తన స్వంత భాషలో చదవడానికి అర్హుడే.
+86 భాషలు + బ్రెయిల్. స్థానిక మరియు మైనారిటీ భాషలను కలిగి ఉంది. ఎందుకంటే భూమిపై ప్రతి డెవలపర్ తన సాధనాల గురించి తన స్వంత భాషలో చదవడానికి అర్హుడే.
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM యొక్క AI ఏజెంట్ సమస్యను గుర�
 
 **వాయిస్ ఇంటర్ఫేస్** — ఆదేశాలను మాట్లాడండి, ప్రతిస్పందనలు వినండి. చేతులవల్ల సర్వర్ నిర్వహణ.
 
-### బహుళ మోడల్ అప్‌లోడ్ (CLIలో ప్రపంచంలో మొదటిది)
+### టెర్మినల్‌లో బహుళ మోడల్ అప్‌లోడ్
 
 చిత్రాలను పేస్ట్ చేయండి, ఫైళ్లను డ్రాగ్ చేయండి, వీడియోలను డ్రాప్ చేయండి — నేరుగా మీ SSH టెర్మినల్ సెషన్‌లో. AI ప్రతి విషయాన్ని విశ్లేషిస్తుంది: లోపం స్క్రీన్‌షాట్‌లు, కాన్ఫిగరేషన్ ఫైళ్లు, డిప్లాయ్‌మెంట్ వీడియోలు, నిర్మాణ డయాగ్రామ్లు.
 
@@ -163,7 +163,7 @@ WIA SOOM యొక్క AI ఏజెంట్ సమస్యను గుర�
 
 ### అందరికీ
 
-**254 భాషలు** — ప్రతి భాష, ప్రతి స్క్రిప్ట్, RTL మద్దతు. ఎలాంటి సరిహద్దులు లేవు.
+**88 భాషలు** — ప్రతి భాష, ప్రతి స్క్రిప్ట్, RTL మద్దతు. ఎలాంటి సరిహద్దులు లేవు.
 
 **పూర్తి యాక్సెస్** — స్క్రీన్ రీడర్ (ARIA), బ్రెయిల్ టెర్మినల్ అవుట్‌పుట్, అధిక కాంట్రాస్ట్ మోడ్, వాయిస్ ఆదేశాలు, కీబోర్డ్ నావిగేషన్, ఫాంట్ పరిమాణం సర్దుబాటు.
 
@@ -189,11 +189,11 @@ AI సమాధానం ఇచ్చింది: *"అవును, నేన�
 
 AI సమాధానం ఇచ్చింది: *"అవును, నేను చిత్రాలను చదవగలను! మీకు ఏమి అవసరం?"*
 
-ఈ రెండు ప్రశ్నలు, నా స్వంత యాప్‌లో ఎవరో అడిగినప్పుడు, CLI టెర్మినల్‌లో "అసాధ్యం" ఏమిటో తెలియని వ్యక్తి, ప్రపంచంలో మొదటి SSH టెర్మినల్‌ను చిత్ర అప్‌లోడ్‌తో తయారు చేసింది.
+ఈ రెండు ప్రశ్నలు, నా స్వంత యాప్‌లో ఎవరో అడిగినప్పుడు, CLI టెర్మినల్‌లో "అసాధ్యం" ఏమిటో తెలియని వ్యక్తి, చిత్రాలు, ఫైళ్లు, వీడియోలను డ్రాగ్ & డ్రాప్ చేయగల SSH టెర్మినల్‌ను తయారు చేసింది.
 
-7 రోజులకు: 67,000+ కోడ్ లైన్లు. 59 ప్లగిన్లు. 254 భాషలు. AI అరేణా. స్వీయ-సంరక్షణ ఏజెంట్లు.
+7 రోజులకు: 67,000+ కోడ్ లైన్లు. 59 ప్లగిన్లు. 88 భాషలు. AI అరేణా. స్వీయ-సంరక్షణ ఏజెంట్లు.
 
-అనుభవం ఉన్న డెవలపర్లు దీన్ని నిర్మించలేదు — ఎందుకంటే వారు "చిత్రాలు CLI టెర్మినల్‌లో పనిచేయవు" అని "తెలుసుకున్నారు". నాకు అది తెలియదు. కాబట్టి నేను కేవలం అడిగాను.
+CLI టెర్మినల్‌లో చిత్రాలు పనిచేయకూడదని నాకు తెలియదు. కాబట్టి నేను కేవలం అడిగాను.
 
 > *తయారీకి 2 సంవత్సరాలు పట్టింది. నిర్మాణానికి 1 వారమే.*
 > *ఎండిన కర్రలు 2 సంవత్సరాల పాటు కట్టబడ్డాయి. అది 1 సెకనులో అగ్నికి అంటుకుంది.*
@@ -220,7 +220,7 @@ AI సమాధానం ఇచ్చింది: *"అవును, నేన�
 | SSH + SFTP + ఎడిటర్ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | బహుళ మోడల్ అప్‌లోడ్ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (పరిమితి లేని) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 భాషలు | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 భాషలు | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | యాక్సెస్ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI ఏజెంట్ / ఆటోకంప్లీట్ | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | అరేణా / కౌన్సిల్ | 33 ట్రయల్స్ | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## సహాయపడటం
 
-మేము సహాయాలను స్వాగతిస్తున్నాము! మార్గదర్శకాలకు [CONTRIBUTING.md](CONTRIBUTING.md) చూడండి.
+WIA SOOM యాజమాన్య సాఫ్ట్‌వేర్. బగ్ నివేదికలు మరియు ఫీచర్ అభ్యర్థనలు స్వాగతం — [CONTRIBUTING.md](CONTRIBUTING.md) చూడండి.
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-प्रथम 5-इन-1 सर्व्हर ऑपरेशन्स प्लॅटफॉर्म</strong></p>
 <p align="center">
 SSH टर्मिनल + AI एजंट + कोड संपादक + SFTP + निरीक्षण<br>
-सर्व एका अॅपमध्ये. मोफत. ओपन सोर्स. 254 भाषा.
+सर्व एका अॅपमध्ये. मोफत योजना उपलब्ध. 88 भाषा.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH टर्मिनल + AI एजंट + कोड संपादक + SFT
 <p align="center"><em>SUI (Soom User Interface) — जीवनात श्वास घ्या, AI जिवंत होते.</em></p>
 
 <p align="center">
-  <a href="#download">डाउनलोड करा</a> · <a href="https://wiasoom.com">वेबसाइट</a> · <a href="#-whats-never-been-done-before">नवीन काय आहे</a> · <a href="#features">वैशिष्ट्ये</a> · <a href="#pricing">किंमत</a>
+  <a href="#download">डाउनलोड करा</a> · <a href="https://wiasoom.com">वेबसाइट</a> · <a href="#-वेगळेपण-काय-आहे">नवीन काय आहे</a> · <a href="#features">वैशिष्ट्ये</a> · <a href="#pricing">किंमत</a>
 </p>
 
 <p align="center">
   🌐 <strong>तुमच्या भाषेत वाचा:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">सर्व 255 भाषांमध्ये →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">सर्व 87 भाषांमध्ये →</a>
 </p>
 
 ---
 
-## 🔥 नवीन काय आहे
+## 🔥 वेगळेपण काय आहे
 
-### 1. SSH टर्मिनलमध्ये चित्र, फाइल आणि व्हिडिओ अपलोड — जगातील पहिले
+### 1. SSH टर्मिनलमध्ये चित्र, फाइल आणि व्हिडिओ अपलोड
 
-पृथ्वीवरील कोणत्याही CLI क्लायंटने तुम्हाला हे करण्याची परवानगी दिलेली नाही. आम्ही हे तयार केले.
+AI ला तुम्ही जे पाहता ते दाखवा — थेट टर्मिनलमधून.
 
 तुमच्या SSH टर्मिनलमध्ये त्रुटीचा स्क्रीनशॉट पेस्ट करा. लॉग फाइल ड्रॅग करा. अपयशी तैनातीचा व्हिडिओ ड्रॉप करा. AI ते पाहते, विश्लेषण करते, आणि तुम्हाला काय चुकले आहे ते सांगते — सर्व टर्मिनल सत्रात.
 
@@ -43,7 +43,7 @@ SSH टर्मिनल + AI एजंट + कोड संपादक + SFT
 - **व्हिडिओ कीफ्रेम काढणे** — ffmpeg व्हिडिओ फ्रेमनुसार विश्लेषण करते
 - **सर्व 3 AI प्रदाते** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-या वैशिष्ट्याने कोणत्याही टर्मिनल क्लायंटमध्ये अस्तित्वात नव्हते — कुठेही.
+आधी फाइल्स सर्व्हरवरून कॉपी करण्याची गरज नाही — सर्व काही टर्मिनल सत्राच्या आतच घडते.
 
 ### 2. AI अरेना — मल्टी-एजंट लढाई
 
@@ -72,9 +72,9 @@ WIA SOOM चा AI एजंट समस्या शोधतो, मूळ �
 | Postman / Bruno | अंतर्निहित API क्लायंट (REST/GraphQL/WS) | **मोफत** |
 | crontab.guru / Doppler | दृश्य क्रॉन संपादक + .env व्यवस्थापक | **मोफत** |
 
-### 5. हा README 255 आवृत्त्यांमध्ये अस्तित्वात आहे
+### 5. हा README 87 आवृत्त्यांमध्ये अस्तित्वात आहे
 
-254 भाषा + ब्रेल. स्थानिक आणि अल्पसंख्याक भाषांचा समावेश. कारण पृथ्वीवरील प्रत्येक विकासकाला त्यांच्या साधनांबद्दल त्यांच्या स्वतःच्या भाषेत वाचण्याचा हक्क आहे.
+86 भाषा + ब्रेल. स्थानिक आणि अल्पसंख्याक भाषांचा समावेश. कारण पृथ्वीवरील प्रत्येक विकासकाला त्यांच्या साधनांबद्दल त्यांच्या स्वतःच्या भाषेत वाचण्याचा हक्क आहे.
 
 ---
 
@@ -127,7 +127,7 @@ WIA SOOM चा AI एजंट समस्या शोधतो, मूळ �
 
 **व्हॉइस इंटरफेस** — आदेश बोला, प्रतिसाद ऐका. हातमुक्त सर्व्हर व्यवस्थापन.
 
-### मल्टीमोडल अपलोड (CLI मध्ये जगातील पहिले)
+### टर्मिनलमध्ये मल्टीमोडल अपलोड
 
 चित्रे पेस्ट करा, फाइल्स ड्रॅग करा, व्हिडिओ ड्रॉप करा — थेट तुमच्या SSH टर्मिनल सत्रात. AI सर्व काही विश्लेषण करते: त्रुटीचे स्क्रीनशॉट, कॉन्फिग फाइल, तैनातीचे व्हिडिओ, आर्किटेक्चर नकाशे.
 
@@ -163,7 +163,7 @@ WIA SOOM चा AI एजंट समस्या शोधतो, मूळ �
 
 ### सर्वांसाठी
 
-**254 भाषा** — प्रत्येक भाषा, प्रत्येक लिपी, RTL समर्थन. कोणतेही सीमारेषा नाहीत.
+**88 भाषा** — प्रत्येक भाषा, प्रत्येक लिपी, RTL समर्थन. कोणतेही सीमारेषा नाहीत.
 
 **पूर्ण प्रवेशयोग्यता** — स्क्रीन वाचक (ARIA), ब्रेल टर्मिनल आउटपुट, उच्च विरोधाभास मोड, व्हॉइस कमांड, कीबोर्ड नेव्हिगेशन, फॉन्ट आकार समायोजन.
 
@@ -189,11 +189,11 @@ AI ने उत्तर दिले: *"होय, मी बोलू शक�
 
 AI ने उत्तर दिले: *"होय, मी चित्रे वाचू शकतो! तुम्हाला काय पाहिजे?"*
 
-या दोन प्रश्नांनी, ज्यांना CLI टर्मिनलमध्ये "असंभव" काय आहे हे माहित नव्हते, जगातील पहिले SSH टर्मिनल तयार केले जिथे चित्र अपलोड केले जाऊ शकते.
+या दोन प्रश्नांनी, ज्यांना CLI टर्मिनलमध्ये "असंभव" काय आहे हे माहित नव्हते, असे SSH टर्मिनल तयार केले ज्यात तुम्ही चित्रे, फाइल आणि व्हिडिओ ड्रॅग-आणि-ड्रॉप करू शकता.
 
-7 दिवसांनी: 67,000+ ओळींचा कोड. 59 प्लगइन्स. 254 भाषा. AI अरेना. आत्म-उपचार एजंट.
+7 दिवसांनी: 67,000+ ओळींचा कोड. 59 प्लगइन्स. 88 भाषा. AI अरेना. आत्म-उपचार एजंट.
 
-अनुभवी विकासकांनी हे कधीही तयार केले नाही — कारण त्यांनी "माहित" होते की चित्रे CLI टर्मिनलमध्ये कार्य करत नाहीत. मला ते माहित नव्हते. त्यामुळे मी फक्त विचारले.
+CLI टर्मिनलमध्ये चित्रे चालायची नाहीत असे मानले जाते, हे मला माहित नव्हते. त्यामुळे मी फक्त विचारले.
 
 > *तयारीसाठी 2 वर्षे लागली. बांधण्यासाठी 1 आठवडा लागला.*
 > *कोरडी लाकडे 2 वर्षे ढिगाऱ्यात होती. ती 1 सेकंदात पेटली.*
@@ -220,7 +220,7 @@ AI ने उत्तर दिले: *"होय, मी चित्रे �
 | SSH + SFTP + संपादक | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | मल्टीमोडल अपलोड | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (अनलिमिटेड) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 भाषा | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 भाषा | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | प्रवेशयोग्यता | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI एजंट / ऑटोपूर्ण | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | अरेना / कौन्सिल | 33 चाचण्या | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## योगदान
 
-आम्ही योगदानांचे स्वागत करतो! मार्गदर्शकांसाठी [CONTRIBUTING.md](CONTRIBUTING.md) पहा.
+WIA SOOM हे प्रोप्रायटरी सॉफ्टवेअर आहे. बग रिपोर्ट आणि फीचर विनंत्यांचे स्वागत आहे — [CONTRIBUTING.md](CONTRIBUTING.md) पहा.
 
 ---
 

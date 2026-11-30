@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Fyrst 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-Allt í einni app. Ókeypis. Opinn Kóði. 254 Tungumál.
+Allt í einni app. Ókeypis áskrift í boði. 88 Tungumál.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Tungumál">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Tungumál">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Viðbætur">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Leyfi">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Vettvangur">
@@ -20,21 +20,21 @@ Allt í einni app. Ókeypis. Opinn Kóði. 254 Tungumál.
 <p align="center"><em>SUI (Soom User Interface) — Andaðu lífi inn, AI lifnar við.</em></p>
 
 <p align="center">
-  <a href="#download">Sækja</a> · <a href="https://wiasoom.com">Vefsíða</a> · <a href="#-whats-never-been-done-before">Hvað er nýtt</a> · <a href="#features">Eiginleikar</a> · <a href="#pricing">Verðlagning</a>
+  <a href="#download">Sækja</a> · <a href="https://wiasoom.com">Vefsíða</a> · <a href="#-hvað-gerir-það-öðruvísi">Hvað er nýtt</a> · <a href="#features">Eiginleikar</a> · <a href="#pricing">Verðlagning</a>
 </p>
 
 <p align="center">
   🌐 <strong>Lesa á þínu tungumáli:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All 255 Languages →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All Languages →</a>
 </p>
 
 ---
 
-## 🔥 Hvað hefur aldrei verið gert áður
+## 🔥 Hvað gerir það öðruvísi
 
-### 1. Mynd, Skrá & Myndband Upphleðslu í SSH Terminal — Fyrsta í heimi
+### 1. Mynd, Skrá & Myndband Upphleðslu í SSH Terminal
 
-Enginn CLI viðskiptavinur á jörðinni leyfir þér að gera þetta. Við byggðum það.
+Sýndu AI það sem þú sérð — beint úr terminalinum.
 
 Límið skjáskot af villu inn í SSH terminalinn þinn. Dragðu skrá. Slepptu myndbandi af mistökum við útfærslu. AI sér það, greinir það, og segir þér hvað er að — allt inn í terminal sessjóninni.
 
@@ -43,7 +43,7 @@ Límið skjáskot af villu inn í SSH terminalinn þinn. Dragðu skrá. Slepptu 
 - **Myndband lykilramma útdráttur** — ffmpeg greinir myndband ramma fyrir ramma
 - **Allir 3 AI veitendur** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Þessi eiginleiki hefur aldrei verið til í neinum terminal viðskiptavini — hvar sem er.
+Engin þörf á að afrita skrár af þjóninum fyrst — allt gerist inni í terminal sessjóninni.
 
 ### 2. AI Arena — Fjöl-AI Bardagi
 
@@ -72,9 +72,9 @@ AI agentinn í WIA SOOM greinir vandamálið, greinir rótina, býr til lagfæri
 | Postman / Bruno | Innbyggður API viðskiptavinur (REST/GraphQL/WS) | **Ókeypis** |
 | crontab.guru / Doppler | Sjónrænn cron ritstjóri + .env stjórnandi | **Ókeypis** |
 
-### 5. Þessi README Er Til Í 255 Útgáfum
+### 5. Þessi README Er Til Í 87 Útgáfum
 
-254 tungumál + Braille. Þar á meðal frumbyggja- og minnihlutatungumál. Því að hver forritari á jörðinni á skilið að lesa um verkfæri sín á sínu eigin tungumáli.
+86 tungumál + Braille. Þar á meðal frumbyggja- og minnihlutatungumál. Því að hver forritari á jörðinni á skilið að lesa um verkfæri sín á sínu eigin tungumáli.
 
 ---
 
@@ -127,7 +127,7 @@ Af hverju 33? Árið 1919 var sjálfstæðisbarátta Kóreu leidd af 33 fulltrú
 
 **Raddviðmót** — Tala skipanir, heyra svör. Hendur-frjáls þjónustustjórnun.
 
-### Fjölbreytt Upphleðsla (Fyrsta í Heimi í CLI)
+### Fjölbreytt Upphleðsla í Terminal
 
 Límið myndir, dragðu skrár, slepptu myndböndum — beint inn í SSH terminal sessjónina þína. AI greinir allt: villuskjáskot, stillingarskrár, útfærslumyndbönd, arkitektúr teikningar.
 
@@ -163,7 +163,7 @@ Límið myndir, dragðu skrár, slepptu myndböndum — beint inn í SSH termina
 
 ### Fyrir Alla
 
-**254 Tungumál** — Hvert tungumál, hver skrif, RTL stuðningur. Engin landamæri.
+**88 Tungumál** — Hvert tungumál, hver skrif, RTL stuðningur. Engin landamæri.
 
 **Full Aðgengi** — Skjár lesari (ARIA), braille terminal úttak, hákontrast hamur, raddskipanir, lyklaborð sigling, aðlögun leturstærðar.
 
@@ -189,11 +189,11 @@ Síðan spurði ég: **"Geturðu lesið myndir?"**
 
 AI svaraði: *"Já, ég get lesið myndir! Hvað þarftu?"*
 
-Þessar tvær spurningar, spurðar inn í eigin appi mínu af einhverjum sem vissi ekki hvað var "ómögulegt" í CLI terminal, urðu að fyrsta SSH terminalinu í heimi með mynd upphleðslu.
+Þessar tvær spurningar, spurðar inn í eigin appi mínu af einhverjum sem vissi ekki hvað var "ómögulegt" í CLI terminal, urðu að SSH terminali sem þú getur dregið og sleppt myndum, skrám og myndböndum inn í.
 
-7 dögum síðar: 67,000+ línur af kóða. 59 viðbætur. 254 tungumál. AI Arena. Sjálf-heilandi agentar.
+7 dögum síðar: 67,000+ línur af kóða. 59 viðbætur. 88 tungumál. AI Arena. Sjálf-heilandi agentar.
 
-Reyndir forritarar byggðu aldrei þetta — því þeir "vissu" að myndir virka ekki í CLI terminalum. Ég vissi það ekki. Svo ég spurði bara.
+Ég vissi ekki að myndir ættu ekki að virka í CLI terminal. Svo ég spurði bara.
 
 > *Undirbúningur tók 2 ár. Bygging tók 1 viku.*
 > *Þurrt timbur var staflað í 2 ár. Það kviknaði í 1 sekúndu.*
@@ -220,7 +220,7 @@ Reyndir forritarar byggðu aldrei þetta — því þeir "vissu" að myndir virk
 | SSH + SFTP + Ritstjóri | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Fjölbreytt Upphleðsla | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (ótakmarkað) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Tungumál | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Tungumál | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Aðgengi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Sjálfvirk Fullkomnun | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 prófanir | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Framlag
 
-Við fögnum framlagi! Sjá [CONTRIBUTING.md](CONTRIBUTING.md) fyrir leiðbeiningar.
+WIA SOOM er séreignarhugbúnaður. Villutilkynningar og beiðnir um nýja eiginleika eru velkomnar — sjá [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

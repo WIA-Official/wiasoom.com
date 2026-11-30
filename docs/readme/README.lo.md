@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-ທັງໝົດໃນແອບໃດແອບໜຶ່ງ. ຟຣີ. ເປິດແຫຼວ. 254 ພາສາ.
+ທັງໝົດໃນແອບໃດແອບໜຶ່ງ. ມີແຜນຟຣີ. 88 ພາສາ.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 <p align="center"><em>SUI (Soom User Interface) — ປ່ອນອາກາດໃສ່, AI ຈະມີຊີວິດ.</em></p>
 
 <p align="center">
-  <a href="#download">ດາວໂລດ</a> · <a href="https://wiasoom.com">ເວັບໄຊທ໌</a> · <a href="#-whats-never-been-done-before">ມີໃຫມ່</a> · <a href="#features">ຄຸນສົມບັດ</a> · <a href="#pricing">ລາຄາ</a>
+  <a href="#download">ດາວໂລດ</a> · <a href="https://wiasoom.com">ເວັບໄຊທ໌</a> · <a href="#-ອັນໃດທີ່ເຮັດໃຫ້ແຕກຕ່າງ">ມີໃຫມ່</a> · <a href="#features">ຄຸນສົມບັດ</a> · <a href="#pricing">ລາຄາ</a>
 </p>
 
 <p align="center">
   🌐 <strong>ອ່ານໃນພາສາຂອງເຈົ້າ:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ທັງໝົດ 255 ພາສາ →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">ທັງໝົດ 87 ພາສາ →</a>
 </p>
 
 ---
 
-## 🔥 ມີອະໄພທີ່ບໍ່ເຄີຍເປິດມາກ່ອນ
+## 🔥 ອັນໃດທີ່ເຮັດໃຫ້ແຕກຕ່າງ
 
-### 1. ອັບໂຫລດຮູບ, ແຟລ໌ & ວິດີໂອໃນ SSH Terminal — ສິ່ງທີ່ສູງສຸດໃນໂລກ
+### 1. ອັບໂຫລດຮູບ, ແຟລ໌ & ວິດີໂອໃນ SSH Terminal
 
-ບໍ່ມີລະບົບ CLI ສິ່ງໃດໃນແຜ່ນດິນທີ່ອະນຸຍາດໃຫ້ເຮັດແນວນີ້. ເຮົາໄດ້ສ້າງມັນ.
+ສະແດງໃຫ້ AI ເຫັນສິ່ງທີ່ເຈົ້າເຫັນ — ຈາກ terminal ໄດ້ເລີຍ.
 
 ປ່າຍສະຖານທີ່ສະຖານຂອງບັດບັດໃນ SSH terminal ຂອງເຈົ້າ. ດິນໄດ້ບັດແຟລ໌ລອງ. ປ່າຍວິດີໂອຂອງການປ່ອນບັດບັດ. AI ເຫັນມັນ, ວິເຄາະມັນ, ແລະບອກເຈົ້າວ່າມັນບໍ່ຖືກ — ທັງໃນຊຸດສະຖານທີ່.
 
@@ -43,7 +43,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 - **Video keyframe extraction** — ffmpeg ວິເຄາະວິດີໂອຕາມກະບວນຕໍ່ຕາມ
 - **All 3 AI providers** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ຄຸນສົມບັດນີ້ບໍ່ເຄີຍມີໃນລະບົບ terminal ອື່ນໃດ — ທີ່ໃດກໍ່ຕາມ.
+ບໍ່ຕ້ອງສຳເນົາໄຟລ໌ອອກຈາກເຊີບເວີກ່ອນ — ທຸກຢ່າງເກີດຂຶ້ນພາຍໃນຊຸດ terminal.
 
 ### 2. AI Arena — ສູ້ກັນຂອງປະເພດອັດຕະເລີຍ
 
@@ -72,9 +72,9 @@ AI ຂອງ WIA SOOM ຈິງເຫັນບັດບັດ, ວິເຄາ�
 | Postman / Bruno | ລູກຄ້າ API ທີ່ສ້າງໃນ (REST/GraphQL/WS) | **ຟຣີ** |
 | crontab.guru / Doppler | ບົດບັດຄອນສຽງ + ຜູ້ຈັດການ .env | **ຟຣີ** |
 
-### 5. README ນີ້ມີໃນ 255 ສະບັບ
+### 5. README ນີ້ມີໃນ 87 ສະບັບ
 
-254 ພາສາ + Braille. ລວມທັງພາສາດັ່ງແລະພາສາສິນສິດ. ເພາະທຸກຜູ້ພັດທະນາໃນໂລກຄວນຈະເອົາອ່ານກ່ຽວກັບເຄື່ອງຂອງເຂົ້າໃນພາສາຂອງເຂົ້າ.
+86 ພາສາ + Braille. ລວມທັງພາສາດັ່ງແລະພາສາສິນສິດ. ເພາະທຸກຜູ້ພັດທະນາໃນໂລກຄວນຈະເອົາອ່ານກ່ຽວກັບເຄື່ອງຂອງເຂົ້າໃນພາສາຂອງເຂົ້າ.
 
 ---
 
@@ -127,7 +127,7 @@ AI ຂອງ WIA SOOM ຈິງເຫັນບັດບັດ, ວິເຄາ�
 
 **Voice Interface** — ສຽງຄຳສັ່ງ, ຟັງຄຳຕອບ. ບໍ່ມືອິດສະດິກສຽງຂອງເລະບົບ.
 
-### Multimodal Upload (ສິ່ງທີ່ສູງສຸດໃນ CLI)
+### Multimodal Upload ໃນ Terminal
 
 ປ່າຍຮູບ, ດິນໄດ້ບັດແຟລ໌, ປ່າຍວິດີໂອ — ສົດໃສ່ໃນຊຸດ SSH terminal ຂອງເຈົ້າ. AI ວິເຄາະທຸກສິ່ງ: ຮູບສະຖານບັດບັດ, ແຟລ໌ຄອບຄອງ, ວິດີໂອສົງສຽງ, ຮູບສະຖານສະຖານສະຖານສະຖານສະຖານສະຖານ.
 
@@ -163,4 +163,4 @@ AI ຂອງ WIA SOOM ຈິງເຫັນບັດບັດ, ວິເຄາ�
 
 ### ສໍາລັບທຸກຄົນ
 
-**254 ພາ
+**88 ພາ

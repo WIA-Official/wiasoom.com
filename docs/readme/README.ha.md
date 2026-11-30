@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Na Farko 5-a-1 Dandalin Ayyukan Uwar</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Editan Lambar + SFTP + Dubawa<br>
-Duk a cikin aikace-aikace guda. Kyauta. Budewa. Harsuna 254.
+Duk a cikin aikace-aikace guda. Akwai shirin kyauta. Harsuna 88.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Duk a cikin aikace-aikace guda. Kyauta. Budewa. Harsuna 254.
 <p align="center"><em>SUI (Soom User Interface) — Shiga rayuwa, AI yana rayuwa.</em></p>
 
 <p align="center">
-  <a href="#download">Zazzage</a> · <a href="https://wiasoom.com">Yanar Gizo</a> · <a href="#-whats-never-been-done-before">Menene Sabon</a> · <a href="#features">Fasali</a> · <a href="#pricing">Farashi</a>
+  <a href="#download">Zazzage</a> · <a href="https://wiasoom.com">Yanar Gizo</a> · <a href="#-abin-da-ya-bambanta-shi">Menene Sabon</a> · <a href="#features">Fasali</a> · <a href="#pricing">Farashi</a>
 </p>
 
 <p align="center">
   🌐 <strong>Karanta a cikin harshenka:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Duk Harsuna 255 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Duk Harsuna 90 →</a>
 </p>
 
 ---
 
-## 🔥 Menene Abin da Ba a Taɓa Yi Ba
+## 🔥 Abin da Ya Bambanta Shi
 
-### 1. Hoto, Fayil & Bidiyo Upload a cikin SSH Terminal — Na Farko a Duniya
+### 1. Hoto, Fayil & Bidiyo Upload a cikin SSH Terminal
 
-Babu wani abokin ciniki na CLI a Duniya da ya ba ku damar yin wannan. Mun gina shi.
+Nuna wa AI abin da kake gani — kai tsaye daga terminal.
 
 Manna hoton kuskure a cikin terminal ɗin ku na SSH. Ja fayil ɗin log. Saka bidiyon wani aikin da ya gaza. AI yana ganinsa, yana nazarin sa, kuma yana gaya muku abin da ke faruwa — duk a cikin zaman terminal.
 
@@ -43,7 +43,7 @@ Manna hoton kuskure a cikin terminal ɗin ku na SSH. Ja fayil ɗin log. Saka bid
 - **Fitar da maɓallin bidiyo** — ffmpeg yana nazarin bidiyo daga hoto zuwa hoto
 - **Duk masu bayar da AI 3** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Wannan fasalin ba a taɓa samun sa a cikin kowanne abokin ciniki na terminal ba — ko'ina.
+Babu buƙatar kwafi fayiloli daga uwar garke tukuna — duk yana faruwa a cikin zaman terminal.
 
 ### 2. AI Arena — Yakin Multi-Agent
 
@@ -72,9 +72,9 @@ AI agent na WIA SOOM yana gano matsalar, yana gano asalin dalilin, yana ƙirƙir
 | Postman / Bruno | Abokin ciniki na API da aka gina ciki (REST/GraphQL/WS) | **Kyauta** |
 | crontab.guru / Doppler | Editan cron na gani + manajan .env | **Kyauta** |
 
-### 5. Wannan README yana Wanzuwa a cikin Nau'in 255
+### 5. Wannan README yana Wanzuwa a cikin Nau'in 87
 
-Harsuna 254 + Braille. Hakanan yana haɗa harsunan asali da na ƙananan ƙabilu. Domin kowanne mai haɓaka a Duniya yana da hakkin karanta game da kayan aikin su a cikin harshen su.
+Harsuna 86 + Braille. Hakanan yana haɗa harsunan asali da na ƙananan ƙabilu. Domin kowanne mai haɓaka a Duniya yana da hakkin karanta game da kayan aikin su a cikin harshen su.
 
 ---
 
@@ -127,7 +127,7 @@ Sauran kayan aikin suna yin abu guda. WIA SOOM yana yin guda biyar — a cikin t
 
 **Voice Interface** — Faɗi umarni, ji amsoshi. Gudanar da uwar a hannu-free.
 
-### Multimodal Upload (Na Farko a Duniya a CLI)
+### Multimodal Upload a cikin Terminal
 
 Manna hotuna, ja fayiloli, saka bidiyo — kai tsaye a cikin zaman terminal ɗin ku na SSH. AI yana nazarin komai: hoton kuskure, fayilolin tsari, bidiyon aikawa, taswirorin gini.
 
@@ -163,7 +163,7 @@ Manna hotuna, ja fayiloli, saka bidiyo — kai tsaye a cikin zaman terminal ɗin
 
 ### Ga Kowa
 
-**Harsuna 254** — Kowanne harshe, kowanne rubutu, goyon bayan RTL. Babu iyakoki.
+**Harsuna 88** — Kowanne harshe, kowanne rubutu, goyon bayan RTL. Babu iyakoki.
 
 **Cikakken Samun Dama** — Mai karanta allo (ARIA), fitarwa na terminal na braille, yanayin babban bambanci, umarnin murya, kewayon maɓalli, daidaitawar girman font.
 
@@ -189,11 +189,11 @@ Sannan na tambaya: **"Za ka iya karanta hotuna?"**
 
 AI ta amsa: *"Eh, zan iya karanta hotuna! Me kake bukata?"*
 
-Wannan tambayoyi biyu, da aka yi a cikin aikace-aikacen na wanda ba ya san abin da aka "yiwuwa" a cikin terminal na CLI, sun zama terminal na SSH na farko a duniya tare da hoto upload.
+Wannan tambayoyi biyu, da aka yi a cikin aikace-aikacen na wanda ba ya san abin da aka "yiwuwa" a cikin terminal na CLI, sun zama terminal na SSH da za ku iya ja-da-saka hotuna, fayiloli da bidiyo a ciki.
 
-Kwana 7 daga baya: layukan lamba sama da 67,000. Plugins 59. Harsuna 254. AI Arena. Agents masu gyara kansu.
+Kwana 7 daga baya: layukan lamba sama da 67,000. Plugins 59. Harsuna 88. AI Arena. Agents masu gyara kansu.
 
-Masu haɓaka masu ƙwarewa ba su taɓa gina wannan ba — saboda sun "san" hotuna ba su aiki a cikin terminal na CLI. Ni ban san hakan ba. Don haka na tambaya kawai.
+Ban san cewa hotuna ba su dace su yi aiki a cikin terminal na CLI ba. Don haka na tambaya kawai.
 
 > *Shirya ya ɗauki shekaru 2. Gina ya ɗauki mako 1.*
 > *Katakon bushe an tara shi na shekaru 2. Ya kama wuta a cikin dakika 1.*
@@ -220,7 +220,7 @@ Masu haɓaka masu ƙwarewa ba su taɓa gina wannan ba — saboda sun "san" hotun
 | SSH + SFTP + Editan | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (ba tare da iyaka ba) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Harsuna 254 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Harsuna 88 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Samun Dama | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Kammala | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | Gwaje-gwaje 33 | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Gudunmawa
 
-Muna maraba da gudummawa! Duba [CONTRIBUTING.md](CONTRIBUTING.md) don jagororin.
+WIA SOOM software ne na mallaka. Ana maraba da rahoton kurakurai da buƙatun fasali — duba [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

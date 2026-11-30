@@ -6,12 +6,12 @@
 <p align="center"><strong>Pjattaforma ta' Operazzjonijiet tas-Server 5-in-1 b'AI</strong></p>
 <p align="center">
 Terminal SSH + Aġent AI + Editur tal-Kodiċi + SFTP + Osservabilità<br>
-Kollox f'app waħda. B'xejn. Open Source. 254 Lingwi.
+Kollox f'app waħda. Pjan b'xejn disponibbli. 88 Lingwi.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Lingwi">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Lingwi">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Kollox f'app waħda. B'xejn. Open Source. 254 Lingwi.
 <p align="center"><em>SUI (Soom User Interface) — Iġġedded il-ħajja, l-AI tiġi ħajja.</em></p>
 
 <p align="center">
-  <a href="#download">Niżżel</a> · <a href="https://wiasoom.com">Websajt</a> · <a href="#-whats-never-been-done-before">X'ħareġ Ġdid</a> · <a href="#features">Karatteristiċi</a> · <a href="#pricing">Prezzijiet</a>
+  <a href="#download">Niżżel</a> · <a href="https://wiasoom.com">Websajt</a> · <a href="#-xjagħmilha-differenti">X'ħareġ Ġdid</a> · <a href="#features">Karatteristiċi</a> · <a href="#pricing">Prezzijiet</a>
 </p>
 
 <p align="center">
   🌐 <strong>Aqra bil-lingwa tiegħek:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">L-Iżjed 255 Lingwi →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">L-Iżjed 90 Lingwi →</a>
 </p>
 
 ---
 
-## 🔥 X'Ħareġ Qatt Qabel
+## 🔥 X'Jagħmilha Differenti
 
-### 1. Upload ta' Immaġini, Fajls & Vidjows fil-Terminal SSH — L-ewwel fid-Dinja
+### 1. Upload ta' Immaġini, Fajls & Vidjows fit-Terminal SSH
 
-Ebda klijent CLI fid-Dinja ma jippermettilek tagħmel dan. Aħna bnejna dan.
+Uri lill-AI dak li tara int — direttament mit-terminal.
 
 Ibbażża screenshot ta' żball fil-terminal SSH tiegħek. Idrag f'faċilità ta' log. Iddropja vidjo ta' implimentazzjoni li falla. L-AI tara, tanalizza, u tgħidlek x'hemm ħażin — kollox ġewwa l-session tal-terminal.
 
@@ -43,7 +43,7 @@ Ibbażża screenshot ta' żball fil-terminal SSH tiegħek. Idrag f'faċilità ta
 - **Estrazzjoni ta' keyframe tal-vidjo** — ffmpeg janalizza l-vidjo frame b'frame
 - **L-3 fornituri ta' AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Din il-karatteristika qatt ma eżistiet f'ħin ta' klijent tal-terminal — fejn ikun.
+M'hemmx bżonn tikkopja l-fajls mis-server qabel — kollox iseħħ ġewwa s-session tat-terminal.
 
 ### 2. AI Arena — Battalja Multi-Aġent
 
@@ -72,9 +72,9 @@ L-aġent AI ta' WIA SOOM jinduna bil-problema, jiddijanjostika l-kawża prinċip
 | Postman / Bruno | Klijent API mibni (REST/GraphQL/WS) | **B'xejn** |
 | crontab.guru / Doppler | Editur visiv tal-cron + maniġer .env | **B'xejn** |
 
-### 5. Din il-README Eżistiet f'255 Verżjonijiet
+### 5. Din il-README Eżistiet f'87 Verżjonijiet
 
-254 lingwi + Braille. Inkluż lingwi indiġeni u minoritarji. Għax kull sviluppatur fid-Dinja għandu dritt li jaqra dwar l-għodod tagħhom bil-lingwa tagħhom stess.
+86 lingwi + Braille. Inkluż lingwi indiġeni u minoritarji. Għax kull sviluppatur fid-Dinja għandu dritt li jaqra dwar l-għodod tagħhom bil-lingwa tagħhom stess.
 
 ---
 
@@ -127,7 +127,7 @@ Għodod oħra jagħmlu ħaġa waħda. WIA SOOM tagħmel ħames — f'wieħed.
 
 **Interfaċċa tal-Vuċi** — Tkellem il-komandi, sema r-risposti. Ġestjoni tas-server mingħajr idejn.
 
-### Upload Multimodali (L-ewwel fid-Dinja fil-CLI)
+### Upload Multimodali fit-Terminal
 
 Ibbażża immaġini, iddrag fajls, iddropja vidjows — direttament fil-session tal-terminal SSH tiegħek. L-AI tanalizza kollox: screenshots ta' żbalji, fajls ta' konfigurazzjoni, vidjows ta' implimentazzjoni, dijagrammi ta' architettura.
 
@@ -163,7 +163,7 @@ Ibbażża immaġini, iddrag fajls, iddropja vidjows — direttament fil-session 
 
 ### Għal Kulħadd
 
-**254 Lingwi** — Kull lingwa, kull skript, appoġġ RTL. L-ebda fruntieri.
+**88 Lingwi** — Kull lingwa, kull skript, appoġġ RTL. L-ebda fruntieri.
 
 **Aċċessibilità Sħiħa** — Screen reader (ARIA), output tal-terminal braille, modalità ta' kuntrast għoli, komandi bil-vuċi, navigazzjoni bil-keyboard, aġġustament tal-għoli tal-font.
 
@@ -189,11 +189,11 @@ Imbagħad staqsejt: **"Tista' taqra immaġini?"**
 
 L-AI wieġeb: *"Iva, nista' naqra immaġini! X'għandek bżonn?"*
 
-Dawn iż-żewġ mistoqsijiet, staqsiet ġewwa l-app tiegħi minn xi ħadd li ma kienx jaf x'kien "impossibbli" f'terminal CLI, saru l-ewwel terminal SSH fid-dinja bil-upload ta' immaġini.
+Dawn iż-żewġ mistoqsijiet, staqsiet ġewwa l-app tiegħi minn xi ħadd li ma kienx jaf x'kien "impossibbli" f'terminal CLI, saru terminal SSH li fih tista' tiddrag u tiddropja immaġini, fajls u vidjows.
 
-7 ijiem wara: 67,000+ linji ta' kodiċi. 59 plugins. 254 lingwi. AI Arena. Aġenti li jiswija lilhom infushom.
+7 ijiem wara: 67,000+ linji ta' kodiċi. 59 plugins. 88 lingwi. AI Arena. Aġenti li jiswija lilhom infushom.
 
-Sviluppaturi esperti qatt ma bnew dan — għax "jafu" li l-immaġini ma jaħdmux fit-terminals CLI. Jien ma kontx naf dan. Għalhekk staqsejt.
+Jien ma kontx naf li l-immaġini suppost ma jaħdmux f'terminal CLI. Għalhekk staqsejt.
 
 > *Il-preparazzjoni ħadet 2 snin. Il-bini ħa 1 ġimgħa.*
 > *Il-wood niexef ġie mqiegħed għal 2 snin. Iżda ħa nar f'1 sekonda.*
@@ -220,7 +220,7 @@ Sviluppaturi esperti qatt ma bnew dan — għax "jafu" li l-immaġini ma jaħdmu
 | SSH + SFTP + Editur | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Upload Multimodali | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (bla limitu) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Lingwi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Lingwi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Aċċessibilità | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Aġent AI / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 provi | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Kontribuzzjonijiet
 
-Napprezzaw il-kontribuzzjonijiet! Ara [CONTRIBUTING.md](CONTRIBUTING.md) għall-linji gwida.
+WIA SOOM huwa softwer proprjetarju. Rapporti ta' bugs u talbiet għal karatteristiċi huma milqugħa — ara [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

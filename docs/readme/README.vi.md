@@ -6,12 +6,12 @@
 <p align="center"><strong>Nền tảng Vận hành Máy chủ 5-trong-1 Đầu tiên về AI</strong></p>
 <p align="center">
 Terminal SSH + Đại lý AI + Trình biên tập mã + SFTP + Khả năng quan sát<br>
-Tất cả trong một ứng dụng. Miễn phí. Mã nguồn mở. 254 ngôn ngữ.
+Tất cả trong một ứng dụng. Có gói miễn phí. 88 ngôn ngữ.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Tất cả trong một ứng dụng. Miễn phí. Mã nguồn mở. 254 ngôn ng
 <p align="center"><em>SUI (Giao diện Người dùng Soom) — Thổi hồn vào, AI sống dậy.</em></p>
 
 <p align="center">
-  <a href="#download">Tải xuống</a> · <a href="https://wiasoom.com">Trang web</a> · <a href="#-whats-never-been-done-before">Có gì mới</a> · <a href="#features">Tính năng</a> · <a href="#pricing">Giá cả</a>
+  <a href="#download">Tải xuống</a> · <a href="https://wiasoom.com">Trang web</a> · <a href="#-điều-làm-nên-sự-khác-biệt">Có gì mới</a> · <a href="#features">Tính năng</a> · <a href="#pricing">Giá cả</a>
 </p>
 
 <p align="center">
   🌐 <strong>Đọc bằng ngôn ngữ của bạn:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tất cả 255 ngôn ngữ →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tất cả 87 ngôn ngữ →</a>
 </p>
 
 ---
 
-## 🔥 Có gì mới
+## 🔥 Điều Làm Nên Sự Khác Biệt
 
-### 1. Tải lên Hình ảnh, Tệp & Video trong Terminal SSH — Lần đầu tiên trên thế giới
+### 1. Tải lên Hình ảnh, Tệp & Video trong Terminal SSH
 
-Không có khách hàng CLI nào trên Trái đất cho phép bạn làm điều này. Chúng tôi đã xây dựng nó.
+Cho AI thấy những gì bạn thấy — ngay từ terminal.
 
 Dán một ảnh chụp màn hình của lỗi vào terminal SSH của bạn. Kéo một tệp nhật ký. Thả một video của một lần triển khai thất bại. AI nhìn thấy nó, phân tích nó và cho bạn biết điều gì sai — tất cả trong phiên terminal.
 
@@ -43,7 +43,7 @@ Dán một ảnh chụp màn hình của lỗi vào terminal SSH của bạn. K�
 - **Trích xuất khung hình video** — ffmpeg phân tích video từng khung hình
 - **Tất cả 3 nhà cung cấp AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Tính năng này chưa từng tồn tại trong bất kỳ khách hàng terminal nào — ở bất kỳ đâu.
+Không cần sao chép tệp ra khỏi máy chủ trước — mọi thứ diễn ra ngay trong phiên terminal.
 
 ### 2. AI Arena — Trận chiến Đa tác nhân
 
@@ -72,9 +72,9 @@ CPU của máy chủ bạn đang tăng vọt. Ổ đĩa đầy. Một dịch v�
 | Postman / Bruno | Khách hàng API tích hợp sẵn (REST/GraphQL/WS) | **Miễn phí** |
 | crontab.guru / Doppler | Trình biên tập cron trực quan + quản lý .env | **Miễn phí** |
 
-### 5. README này có 255 Phiên bản
+### 5. README này có 87 Phiên bản
 
-254 ngôn ngữ + Braille. Bao gồm các ngôn ngữ bản địa và thiểu số. Bởi vì mọi nhà phát triển trên Trái đất đều xứng đáng được đọc về công cụ của họ bằng ngôn ngữ của chính họ.
+86 ngôn ngữ + Braille. Bao gồm các ngôn ngữ bản địa và thiểu số. Bởi vì mọi nhà phát triển trên Trái đất đều xứng đáng được đọc về công cụ của họ bằng ngôn ngữ của chính họ.
 
 ---
 
@@ -127,7 +127,7 @@ Các công cụ khác chỉ làm một việc. WIA SOOM làm năm — trong mộ
 
 **Giao diện Giọng nói** — Nói lệnh, nghe phản hồi. Quản lý máy chủ không cần tay.
 
-### Tải lên Đa phương thức (Lần đầu tiên trên thế giới trong CLI)
+### Tải lên Đa phương thức trong Terminal
 
 Dán hình ảnh, kéo tệp, thả video — trực tiếp vào phiên terminal SSH của bạn. AI phân tích mọi thứ: ảnh chụp màn hình lỗi, tệp cấu hình, video triển khai, sơ đồ kiến trúc.
 
@@ -163,7 +163,7 @@ Dán hình ảnh, kéo tệp, thả video — trực tiếp vào phiên terminal
 
 ### Dành cho Mọi Người
 
-**254 Ngôn ngữ** — Mọi ngôn ngữ, mọi kiểu chữ, hỗ trợ RTL. Không có biên giới.
+**88 Ngôn ngữ** — Mọi ngôn ngữ, mọi kiểu chữ, hỗ trợ RTL. Không có biên giới.
 
 **Khả năng Truy cập Đầy đủ** — Đọc màn hình (ARIA), đầu ra terminal Braille, chế độ tương phản cao, lệnh bằng giọng nói, điều hướng bằng bàn phím, điều chỉnh kích thước phông chữ.
 
@@ -189,11 +189,11 @@ Sau đó tôi đã hỏi: **"Bạn có thể đọc hình ảnh không?"**
 
 AI đã trả lời: *"Có, tôi có thể đọc hình ảnh! Bạn cần gì?"*
 
-Hai câu hỏi đó, được hỏi trong ứng dụng của chính tôi bởi một người không biết điều gì là "không thể" trong một terminal CLI, đã trở thành terminal SSH đầu tiên trên thế giới có tải lên hình ảnh.
+Hai câu hỏi đó, được hỏi trong ứng dụng của chính tôi bởi một người không biết điều gì là "không thể" trong một terminal CLI, đã trở thành một terminal SSH mà bạn có thể kéo và thả hình ảnh, tệp và video vào.
 
-7 ngày sau: hơn 67,000 dòng mã. 59 plugin. 254 ngôn ngữ. AI Arena. Các đại lý tự phục hồi.
+7 ngày sau: hơn 67,000 dòng mã. 59 plugin. 88 ngôn ngữ. AI Arena. Các đại lý tự phục hồi.
 
-Các nhà phát triển có kinh nghiệm chưa bao giờ xây dựng điều này — vì họ "biết" rằng hình ảnh không hoạt động trong các terminal CLI. Tôi không biết điều đó. Vì vậy, tôi chỉ hỏi.
+Tôi không biết rằng hình ảnh vốn không được cho là hoạt động trong một terminal CLI. Vì vậy, tôi chỉ hỏi.
 
 > *Chuẩn bị mất 2 năm. Xây dựng mất 1 tuần.*
 > *Gỗ khô đã được chất đống trong 2 năm. Nó bùng cháy trong 1 giây.*
@@ -220,7 +220,7 @@ Các nhà phát triển có kinh nghiệm chưa bao giờ xây dựng điều n�
 | SSH + SFTP + Trình biên tập | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Tải lên Đa phương thức | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI BYOK (không giới hạn) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Ngôn ngữ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Ngôn ngữ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Khả năng Truy cập | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Đại lý AI / Tự động hoàn thành | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Hội đồng | 33 lần thử | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Đóng góp
 
-Chúng tôi hoan nghênh các đóng góp! Xem [CONTRIBUTING.md](CONTRIBUTING.md) để biết hướng dẫn.
+WIA SOOM là phần mềm độc quyền. Chúng tôi hoan nghênh báo cáo lỗi và yêu cầu tính năng — xem [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-တစ်ခုတည်းသော အက်ပလီကေးရှင်း။ အခမဲ့။ ဖွင့်လှစ်သော အရင်းအမြစ်။ 254 ဘာသာစကား။
+တစ်ခုတည်းသော အက်ပလီကေးရှင်း။ အခမဲ့အစီအစဉ် ရရှိနိုင်သည်။ 88 ဘာသာစကား။
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 <p align="center"><em>SUI (Soom User Interface) — အသက်သွင်းပါ၊ AI သက်ရှိလာသည်။</em></p>
 
 <p align="center">
-  <a href="#download">ဒေါင်းလုပ်လုပ်ရန်</a> · <a href="https://wiasoom.com">ဝဘ်ဆိုဒ်</a> · <a href="#-whats-never-been-done-before">အသစ်ဘာလဲ</a> · <a href="#features">အင်္ဂါရပ်များ</a> · <a href="#pricing">စျေးနှုန်း</a>
+  <a href="#download">ဒေါင်းလုပ်လုပ်ရန်</a> · <a href="https://wiasoom.com">ဝဘ်ဆိုဒ်</a> · <a href="#-ဘာတွေ-ကွဲပြားသလဲ">အသစ်ဘာလဲ</a> · <a href="#features">အင်္ဂါရပ်များ</a> · <a href="#pricing">စျေးနှုန်း</a>
 </p>
 
 <p align="center">
   🌐 <strong>သင်၏ဘာသာစကားတွင် ဖတ်ပါ:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">255 ဘာသာစကားအားလုံး →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">90 ဘာသာစကားအားလုံး →</a>
 </p>
 
 ---
 
-## 🔥 အသစ်ဘာလဲ
+## 🔥 ဘာတွေ ကွဲပြားသလဲ
 
-### 1. SSH Terminal တွင် ရုပ်ပုံ၊ ဖိုင်နှင့် ဗီဒီယို တင်ရန် — ကမ္ဘာ့ပထမဆုံး
+### 1. SSH Terminal တွင် ရုပ်ပုံ၊ ဖိုင်နှင့် ဗီဒီယို တင်ရန်
 
-ကမ္ဘာပေါ်ရှိ CLI client များက ဒီအရာကို လုပ်ခွင့်မပြုပါ။ ကျွန်ုပ်တို့သည် အထူးပြုလုပ်ခဲ့သည်။
+သင်မြင်နေသည့်အရာကို AI ကိုပါ ပြပါ — terminal ထဲကနေ တိုက်ရိုက်။
 
 အမှားတစ်ခု၏ screenshot ကို သင်၏ SSH terminal တွင် ကူးပါ။ log ဖိုင်တစ်ခုကို ဆွဲထုတ်ပါ။ အဆင်မပြေသော deployment ၏ ဗီဒီယိုကို လွှဲချပါ။ AI သည် ၎င်းကို မြင်ပြီး၊ ခွဲခြမ်းစိတ်ဖြာပြီး၊ ဘာမှားနေသည်ကို ပြောပြသည် — terminal session အတွင်းတွင်သာ။
 
@@ -43,7 +43,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
 - **ဗီဒီယို keyframe ထုတ်ယူခြင်း** — ffmpeg သည် ဗီဒီယိုကို frame by frame ခွဲခြမ်းစိတ်ဖြာသည်
 - **AI ပံ့ပိုးသူ ၃ ယောက်** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-ဒီအင်္ဂါရပ်သည် ဘယ် terminal client တွင်မဆို မရှိခဲ့ပါ — ဘယ်နေရာမှာမှ မရှိပါ။
+ဖိုင်များကို server မှ အရင်ကူးယူစရာ မလိုပါ — အားလုံးကို terminal session အတွင်းတွင်ပင် လုပ်ဆောင်နိုင်သည်။
 
 ### 2. AI Arena — Multi-Agent Battle
 
@@ -72,9 +72,9 @@ WIA SOOM ၏ AI agent သည် ပြproblem ကို သိရှိပြီ
 | Postman / Bruno | Built-in API client (REST/GraphQL/WS) | **အခမဲ့** |
 | crontab.guru / Doppler | Visual cron editor + .env စီမံခန့်ခွဲမှု | **အခမဲ့** |
 
-### 5. ဒီ README သည် 255 ဗားရှင်းရှိသည်
+### 5. ဒီ README သည် 87 ဗားရှင်းရှိသည်
 
-254 ဘာသာစကား + Braille။ ဒေသခံနှင့် အနည်းငယ်သော ဘာသာစကားများပါဝင်သည်။ ကမ္ဘာပေါ်ရှိ developer များသည် ၎င်းတို့၏ ကိရိယာများကို ၎င်းတို့၏ဘာသာစကားဖြင့် ဖတ်ရှုရမည်။
+86 ဘာသာစကား + Braille။ ဒေသခံနှင့် အနည်းငယ်သော ဘာသာစကားများပါဝင်သည်။ ကမ္ဘာပေါ်ရှိ developer များသည် ၎င်းတို့၏ ကိရိယာများကို ၎င်းတို့၏ဘာသာစကားဖြင့် ဖတ်ရှုရမည်။
 
 ---
 
@@ -127,7 +127,7 @@ Premium အင်္ဂါရပ်များအားလုံး — ရု�
 
 **Voice Interface** — အမိန့်များကို ပြောပါ၊ အဖြေများကို ကြားပါ။ လက်မသုံးဘဲ server စီမံခန့်ခွဲမှု။
 
-### Multimodal Upload (ကမ္ဘာ့ပထမဆုံး CLI တွင်)
+### Multimodal Upload (Terminal တွင်)
 
 ရုပ်ပုံများကို ကူးပါ၊ ဖိုင်များကို ဆွဲထုတ်ပါ၊ ဗီဒီယိုများကို လွှဲချပါ — သင်၏ SSH terminal session သို့ တိုက်ရိုက်။ AI သည် အရာအားလုံးကို ခွဲခြမ်းစိတ်ဖြာသည်: အမှား screenshot များ၊ config ဖိုင်များ၊ deployment ဗီဒီယိုများ၊ architecture diagrams။
 
@@ -163,7 +163,7 @@ Premium အင်္ဂါရပ်များအားလုံး — ရု�
 
 ### လူတိုင်းအတွက်
 
-**254 ဘာသာစကား** — ဘာသာစကားတိုင်း၊ စာလုံးပုံစံတိုင်း၊ RTL ပံ့ပိုးမှု။ နယ်စည်းမရှိ။
+**88 ဘာသာစကား** — ဘာသာစကားတိုင်း၊ စာလုံးပုံစံတိုင်း၊ RTL ပံ့ပိုးမှု။ နယ်စည်းမရှိ။
 
 **အပြည့်အဝ လက်လှမ်းရောက်မှု** — Screen reader (ARIA), braille terminal output, high contrast mode, voice commands, keyboard navigation, font size adjustment။
 
@@ -189,11 +189,11 @@ AI သည် ပြန်လည်ဖြေဆိုသည်: *"ဟုတ်က
 
 AI သည် ပြန်လည်ဖြေဆိုသည်: *"ဟုတ်ကဲ့၊ ကျွန်ုပ်သည် ရုပ်ပုံများကို ဖတ်နိုင်သည်! သင်ကို ဘာလိုအပ်ပါသလဲ?"*
 
-ဒီနှစ်မေးခွန်းများသည် ကျွန်ုပ်၏ ကိုယ်ပိုင် အက်ပလီကေးတွင် "CLI terminal တွင် မဖြစ်နိုင်" ဆိုသည်ကို မသိသောသူတစ်ဦးမှ မေးခဲ့သည်။ ကမ္ဘာ့ပထမဆုံး SSH terminal သည် ရုပ်ပုံတင်ရန်ရှိလာသည်။
+ဒီနှစ်မေးခွန်းများသည် ကျွန်ုပ်၏ ကိုယ်ပိုင် အက်ပလီကေးတွင် "CLI terminal တွင် မဖြစ်နိုင်" ဆိုသည်ကို မသိသောသူတစ်ဦးမှ မေးခဲ့သည်။ ရုပ်ပုံ၊ ဖိုင်နှင့် ဗီဒီယိုများကို ဆွဲထည့်နိုင်သော SSH terminal ဖြစ်လာသည်။
 
-7 ရက်အကြာ: 67,000+ lines of code။ 59 plugins။ 254 ဘာသာစကား။ AI Arena။ Self-healing agents။
+7 ရက်အကြာ: 67,000+ lines of code။ 59 plugins။ 88 ဘာသာစကား။ AI Arena။ Self-healing agents။
 
-အတွေ့အကြုံရှိသော developer များသည် ဒီအရာကို မတည်ဆောက်ခဲ့ပါ — အကြောင်းမှာ သူတို့သည် "ရုပ်ပုံများသည် CLI terminal တွင် မလုပ်နိုင်" ဟု "သိ" ကြသည်။ ကျွန်ုပ်သည် ၎င်းကို မသိပါ။ ဒါကြောင့် ကျွန်ုပ်သည် မေးခဲ့သည်။
+CLI terminal တွင် ရုပ်ပုံများ အလုပ်မလုပ်သင့်ဘူးဆိုတာကို ကျွန်ုပ်မသိခဲ့ပါ။ ဒါကြောင့် ကျွန်ုပ်သည် မေးခဲ့သည်။
 
 > *ပြင်ဆင်ရန် 2 နှစ်ကြာသည်။ တည်ဆောက်ရန် 1 ပတ်ကြာသည်။*
 > *ခြောက်သွေ့သော သစ်သားသည် 2 နှစ်ကြာ စုစည်းခဲ့သည်။ ၎င်းသည် 1 စက္ကန့်အတွင်း မီးလောင်ခဲ့သည်။*
@@ -220,7 +220,7 @@ AI သည် ပြန်လည်ဖြေဆိုသည်: *"ဟုတ်က
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (အကန့်အသတ်မရှိ) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 ဘာသာစကား | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 ဘာသာစကား | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | လက်လှမ်းရောက်မှု | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 trials | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## ပါဝင်ဆောင်ရွက်မှု
 
-ကျွန်ုပ်တို့သည် ပါဝင်ဆောင်ရွက်မှုများကို ကြိုဆိုပါသည်! [CONTRIBUTING.md](CONTRIBUTING.md) တွင် လမ်းညွှန်ချက်များကို ကြည့်ပါ။
+WIA SOOM သည် proprietary software ဖြစ်သည်။ Bug report နှင့် feature request များကို ကြိုဆိုပါသည် — [CONTRIBUTING.md](CONTRIBUTING.md) ကို ကြည့်ပါ။
 
 ---
 

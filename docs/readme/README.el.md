@@ -6,12 +6,12 @@
 <p align="center"><strong>Πλατφόρμα Λειτουργιών Διακομιστή AI-First 5-in-1</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
-Όλα σε μία εφαρμογή. Δωρεάν. Ανοιχτού Κώδικα. 254 Γλώσσες.
+Όλα σε μία εφαρμογή. Διαθέσιμο δωρεάν πακέτο. 88 Γλώσσες.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Γλώσσες">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Γλώσσες">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Πρόσθετα">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Άδεια MIT">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Πλατφόρμα">
@@ -20,21 +20,21 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 <p align="center"><em>SUI (Soom User Interface) — Δώστε ζωή, η AI ζωντανεύει.</em></p>
 
 <p align="center">
-  <a href="#download">Λήψη</a> · <a href="https://wiasoom.com">Ιστοσελίδα</a> · <a href="#-whats-never-been-done-before">Τι είναι νέο</a> · <a href="#features">Χαρακτηριστικά</a> · <a href="#pricing">Τιμολόγηση</a>
+  <a href="#download">Λήψη</a> · <a href="https://wiasoom.com">Ιστοσελίδα</a> · <a href="#-τι-το-κάνει-διαφορετικό">Τι είναι νέο</a> · <a href="#features">Χαρακτηριστικά</a> · <a href="#pricing">Τιμολόγηση</a>
 </p>
 
 <p align="center">
   🌐 <strong>Διαβάστε στη γλώσσα σας:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Όλες οι 255 Γλώσσες →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Όλες οι 87 Γλώσσες →</a>
 </p>
 
 ---
 
-## 🔥 Τι δεν έχει ξαναγίνει ποτέ
+## 🔥 Τι το κάνει διαφορετικό
 
-### 1. Φόρτωση Εικόνας, Αρχείου & Βίντεο στο SSH Terminal — Πρώτη στον Κόσμο
+### 1. Φόρτωση Εικόνας, Αρχείου & Βίντεο στο SSH Terminal
 
-Κανένας CLI πελάτης στη Γη δεν σας επιτρέπει να το κάνετε αυτό. Το κατασκευάσαμε.
+Δείξτε στην AI αυτό που βλέπετε — απευθείας από το τερματικό.
 
 Επικολλήστε ένα στιγμιότυπο οθόνης ενός σφάλματος στο SSH terminal σας. Σύρετε ένα αρχείο καταγραφής. Αφήστε ένα βίντεο μιας αποτυχίας ανάπτυξης. Η AI το βλέπει, το αναλύει και σας λέει τι πάει στραβά — όλα μέσα στην συνεδρία του τερματικού.
 
@@ -43,7 +43,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 - **Εξαγωγή καρέ βίντεο** — το ffmpeg αναλύει το βίντεο καρέ-καρέ
 - **Όλοι οι 3 πάροχοι AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Αυτή η δυνατότητα δεν έχει υπάρξει ποτέ σε κανέναν πελάτη τερματικού — πουθενά.
+Χωρίς να αντιγράψετε πρώτα αρχεία από τον διακομιστή — όλα γίνονται μέσα στην συνεδρία του τερματικού.
 
 ### 2. AI Arena — Μάχη Πολλαπλών Πρακτόρων
 
@@ -72,9 +72,9 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 | Postman / Bruno | Ενσωματωμένος πελάτης API (REST/GraphQL/WS) | **Δωρεάν** |
 | crontab.guru / Doppler | Οπτικός επεξεργαστής cron + διαχειριστής .env | **Δωρεάν** |
 
-### 5. Αυτό το README Υπάρχει σε 255 Εκδόσεις
+### 5. Αυτό το README Υπάρχει σε 87 Εκδόσεις
 
-254 γλώσσες + Braille. Συμπεριλαμβανομένων των αυτόχθονων και μειονοτικών γλωσσών. Διότι κάθε προγραμματιστής στη Γη αξίζει να διαβάσει για τα εργαλεία του στη δική του γλώσσα.
+86 γλώσσες + Braille. Συμπεριλαμβανομένων των αυτόχθονων και μειονοτικών γλωσσών. Διότι κάθε προγραμματιστής στη Γη αξίζει να διαβάσει για τα εργαλεία του στη δική του γλώσσα.
 
 ---
 
@@ -127,7 +127,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 
 **Φωνητική Διεπαφή** — Μιλήστε εντολές, ακούστε απαντήσεις. Διαχείριση διακομιστή χωρίς χέρια.
 
-### Πολυτροπική Φόρτωση (Πρώτη στον Κόσμο σε CLI)
+### Πολυτροπική Φόρτωση στο Τερματικό
 
 Επικολλήστε εικόνες, σύρετε αρχεία, αφήστε βίντεο — απευθείας στη συνεδρία του SSH terminal σας. Η AI αναλύει τα πάντα: στιγμιότυπα σφαλμάτων, αρχεία ρυθμίσεων, βίντεο ανάπτυξης, διαγράμματα αρχιτεκτονικής.
 
@@ -163,7 +163,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 
 ### Για Όλους
 
-**254 Γλώσσες** — Κάθε γλώσσα, κάθε σενάριο, υποστήριξη RTL. Χωρίς σύνορα.
+**88 Γλώσσες** — Κάθε γλώσσα, κάθε σενάριο, υποστήριξη RTL. Χωρίς σύνορα.
 
 **Πλήρης Προσβασιμότητα** — Αναγνώστης οθόνης (ARIA), έξοδος τερματικού Braille, λειτουργία υψηλής αντίθεσης, φωνητικές εντολές, πλοήγηση με πληκτρολόγιο, ρύθμιση μεγέθους γραμματοσειράς.
 
@@ -189,11 +189,11 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 
 Η AI απάντησε: *"Ναι, μπορώ να διαβάσω εικόνες! Τι χρειάζεσαι;"*
 
-Αυτές οι δύο ερωτήσεις, που έγιναν μέσα στην εφαρμογή μου από κάποιον που δεν ήξερε τι ήταν "αδύνατο" σε ένα CLI τερματικό, έγιναν το πρώτο SSH τερματικό στον κόσμο με φόρτωση εικόνας.
+Αυτές οι δύο ερωτήσεις, που έγιναν μέσα στην εφαρμογή μου από κάποιον που δεν ήξερε τι ήταν "αδύνατο" σε ένα CLI τερματικό, έγιναν ένα SSH τερματικό στο οποίο μπορείτε να σύρετε εικόνες, αρχεία και βίντεο.
 
-7 ημέρες αργότερα: 63.000+ γραμμές κώδικα. 59 πρόσθετα. 254 γλώσσες. AI Arena. Αυτοθεραπευτικοί πράκτορες.
+7 ημέρες αργότερα: 63.000+ γραμμές κώδικα. 59 πρόσθετα. 88 γλώσσες. AI Arena. Αυτοθεραπευτικοί πράκτορες.
 
-Οι έμπειροι προγραμματιστές δεν το είχαν κατασκευάσει αυτό — γιατί "ήξεραν" ότι οι εικόνες δεν λειτουργούν σε CLI τερματικά. Εγώ δεν το ήξερα. Έτσι απλά ρώτησα.
+Δεν ήξερα ότι οι εικόνες δεν έπρεπε να λειτουργούν σε ένα CLI τερματικό. Έτσι απλά ρώτησα.
 
 > *Η προετοιμασία πήρε 2 χρόνια. Η κατασκευή πήρε 1 εβδομάδα.*
 > *Το ξηρό ξύλο ήταν στοιβαγμένο για 2 χρόνια. Άναψε σε 1 δευτερόλεπτο.*
@@ -220,7 +220,7 @@ SSH Terminal + AI Agent + Code Editor + SFTP + Παρακολούθηση<br>
 | SSH + SFTP + Επεξεργαστής | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Πολυτροπική Φόρτωση | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (απεριόριστο) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Γλώσσες | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Γλώσσες | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Προσβασιμότητα | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Αυτόματη Συμπλήρωση | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Συμβούλιο | 33 δοκιμές | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Συμβολή
 
-Καλωσορίζουμε τις συμβολές! Δείτε [CONTRIBUTING.md](CONTRIBUTING.md) για οδηγίες.
+Το WIA SOOM είναι ιδιόκτητο λογισμικό. Αναφορές σφαλμάτων και αιτήματα για νέα χαρακτηριστικά είναι ευπρόσδεκτα — δείτε [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

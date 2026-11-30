@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Szerver Műveleti Platform</strong></p>
 <p align="center">
 SSH Terminál + AI Ügynök + Kód Szerkesztő + SFTP + Megfigyelhetőség<br>
-Minden egy alkalmazásban. Ingyenes. Nyílt forráskódú. 254 Nyelv.
+Minden egy alkalmazásban. Ingyenes csomag elérhető. 88 Nyelv.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Kiadás"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Nyelv">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Nyelv">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Bővítmény">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Licenc">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Minden egy alkalmazásban. Ingyenes. Nyílt forráskódú. 254 Nyelv.
 <p align="center"><em>SUI (Soom Felhasználói Felület) — Lélegezz be életet, az AI életre kel.</em></p>
 
 <p align="center">
-  <a href="#download">Letöltés</a> · <a href="https://wiasoom.com">Weboldal</a> · <a href="#-whats-never-been-done-before">Mi az újdonság</a> · <a href="#features">Jellemzők</a> · <a href="#pricing">Árak</a>
+  <a href="#download">Letöltés</a> · <a href="https://wiasoom.com">Weboldal</a> · <a href="#-mitől-más">Mi az újdonság</a> · <a href="#features">Jellemzők</a> · <a href="#pricing">Árak</a>
 </p>
 
 <p align="center">
   🌐 <strong>Olvasd a nyelveden:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Összes 255 Nyelv →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Összes 87 Nyelv →</a>
 </p>
 
 ---
 
-## 🔥 Mi az, ami soha nem történt meg
+## 🔥 Mitől más
 
-### 1. Kép, Fájl és Videó Feltöltés SSH Terminálban — A Világ Elsője
+### 1. Kép, Fájl és Videó Feltöltés az SSH Terminálban
 
-Egyetlen CLI kliens a Földön sem teszi lehetővé ezt. Mi megépítettük.
+Mutasd meg az AI-nak, amit te látsz — közvetlenül a terminálból.
 
 Illessz be egy hiba képernyőképet az SSH terminálodba. Húzz be egy naplófájlt. Dobd be egy hibás telepítés videóját. Az AI látja, elemzi, és megmondja, mi a probléma — mindez a terminál munkamenetben.
 
@@ -43,7 +43,7 @@ Illessz be egy hiba képernyőképet az SSH terminálodba. Húzz be egy naplóf�
 - **Videó kulcskép kivonás** — az ffmpeg videót elemez képkockáról képkockára
 - **Mindhárom AI szolgáltató** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ez a funkció soha nem létezett egyetlen terminál kliensben sem — sehol.
+Nem kell előbb átmásolni a fájlokat a szerverről — minden a terminál munkameneten belül történik.
 
 ### 2. AI Arena — Több Ügynök Harc
 
@@ -72,9 +72,9 @@ A WIA SOOM AI ügynöke észleli a problémát, diagnosztizálja az okot, gener�
 | Postman / Bruno | Beépített API kliens (REST/GraphQL/WS) | **Ingyenes** |
 | crontab.guru / Doppler | Vizualizált cron szerkesztő + .env kezelő | **Ingyenes** |
 
-### 5. Ez a README 255 Verzióban Létezik
+### 5. Ez a README 87 Verzióban Létezik
 
-254 nyelv + Braille. Beleértve az őslakos és kisebbségi nyelveket. Mert minden fejlesztőnek a Földön megérdemli, hogy a saját nyelvén olvassa a szerszázaikról.
+86 nyelv + Braille. Beleértve az őslakos és kisebbségi nyelveket. Mert minden fejlesztőnek a Földön megérdemli, hogy a saját nyelvén olvassa a szerszázaikról.
 
 ---
 
@@ -127,7 +127,7 @@ Más eszközök egy dolgot csinálnak. A WIA SOOM ötöt csinál — egy ablakba
 
 **Hangfelület** — Parancsok beszéde, válaszok hallása. Kéz nélküli szerverkezelés.
 
-### Multimodális Feltöltés (A Világ Elsője CLI-ben)
+### Multimodális Feltöltés a Terminálban
 
 Illessz be képeket, húzz be fájlokat, dobj be videókat — közvetlenül az SSH terminál munkamenetedbe. Az AI mindent elemez: hiba képernyőképek, konfigurációs fájlok, telepítési videók, architektúra diagramok.
 
@@ -163,7 +163,7 @@ Illessz be képeket, húzz be fájlokat, dobj be videókat — közvetlenül az 
 
 ### Mindenki Számára
 
-**254 Nyelv** — Minden nyelv, minden írásmód, RTL támogatás. Nincsenek határok.
+**88 Nyelv** — Minden nyelv, minden írásmód, RTL támogatás. Nincsenek határok.
 
 **Teljes Hozzáférhetőség** — Képernyőolvasó (ARIA), braille terminál kimenet, magas kontraszt mód, hangparancsok, billentyűzet navigáció, betűméret állítás.
 
@@ -189,11 +189,11 @@ Aztán megkérdeztem: **"Olvashatsz képeket?"**
 
 Az AI válaszolt: *"Igen, tudok képeket olvasni! Mire van szükséged?"*
 
-Ez a két kérdés, amelyet a saját alkalmazásomban tettem fel, valaki által, aki nem tudta, mi az, ami "lehetetlen" egy CLI terminálban, a világ első SSH termináljává vált, amely képfeltöltést tesz lehetővé.
+Ez a két kérdés, amelyet a saját alkalmazásomban tettem fel, valaki által, aki nem tudta, mi az, ami "lehetetlen" egy CLI terminálban, olyan SSH terminállá vált, amelybe képeket, fájlokat és videókat lehet behúzni.
 
-7 nappal később: 67,000+ sor kód. 59 bővítmény. 254 nyelv. AI Arena. Öngyógyító ügynökök.
+7 nappal később: 67,000+ sor kód. 59 bővítmény. 88 nyelv. AI Arena. Öngyógyító ügynökök.
 
-A tapasztalt fejlesztők soha nem építettek ilyet — mert "tudták", hogy a képek nem működnek CLI terminálokban. Én nem tudtam ezt. Szóval csak megkérdeztem.
+Én nem tudtam, hogy a képeknek nem kellene működniük egy CLI terminálban. Szóval csak megkérdeztem.
 
 > *A felkészülés 2 évig tartott. Az építés 1 hétig tartott.*
 > *A száraz fát 2 évig halmozták. 1 másodperc alatt lángra kapott.*
@@ -220,7 +220,7 @@ A tapasztalt fejlesztők soha nem építettek ilyet — mert "tudták", hogy a k
 | SSH + SFTP + Szerkesztő | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodális Feltöltés | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (korlátlan) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Nyelv | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Nyelv | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Hozzáférhetőség | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Ügynök / Automatikus Kiegészítés | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Tanács | 33 próba | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Közreműködés
 
-Örömmel fogadjuk a hozzájárulásokat! Lásd a [CONTRIBUTING.md](CONTRIBUTING.md) fájlt az irányelvekért.
+A WIA SOOM zárt forráskódú (proprietary) szoftver. Hibajelentéseket és funkciókéréseket szívesen fogadunk — lásd a [CONTRIBUTING.md](CONTRIBUTING.md) fájlt.
 
 ---
 

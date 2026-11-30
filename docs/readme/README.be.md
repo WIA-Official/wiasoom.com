@@ -6,12 +6,12 @@
 <p align="center"><strong>Платформа для аперацый сервераў AI-First 5 у 1</strong></p>
 <p align="center">
 SSH Тэрмінал + AI Агент + Рэдктар кода + SFTP + Нагляднасць<br>
-Усё ў адным дадатку. Бясплатна. З адкрытым кодам. 254 мовы.
+Усё ў адным дадатку. Ёсць бясплатны тарыф. 88 мовы.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH Тэрмінал + AI Агент + Рэдктар кода + SFTP + Нагл
 <p align="center"><em>SUI (Soom User Interface) — Удыхніце жыццё, AI ажывае.</em></p>
 
 <p align="center">
-  <a href="#download">Спампаваць</a> · <a href="https://wiasoom.com">Сайт</a> · <a href="#-whats-never-been-done-before">Што новага</a> · <a href="#features">Асаблівасці</a> · <a href="#pricing">Кошт</a>
+  <a href="#download">Спампаваць</a> · <a href="https://wiasoom.com">Сайт</a> · <a href="#-чым-гэта-адрозніваецца">Што новага</a> · <a href="#features">Асаблівасці</a> · <a href="#pricing">Кошт</a>
 </p>
 
 <p align="center">
   🌐 <strong>Чытайце на сваёй мове:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Усе 255 моў →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Усе 90 моў →</a>
 </p>
 
 ---
 
-## 🔥 Што новага
+## 🔥 Чым гэта адрозніваецца
 
-### 1. Загружанне малюнкаў, файлаў і відэа ў SSH Тэрмінале — першы ў свеце
+### 1. Загружанне малюнкаў, файлаў і відэа ў SSH Тэрмінале
 
-Ніводны кліент CLI на Зямлі не дазваляе вам гэтага зрабіць. Мы гэта стварылі.
+Пакажыце AI тое, што бачыце вы самі — проста з тэрмінала.
 
 Уставце скрыншот памылкі ў ваш SSH тэрмінал. Перацягніце файл журнала. Скіньце відэа з няўдалай разгорткі. AI бачыць гэта, аналізуе і кажа вам, што не так — усё ў рамках сесіі тэрмінала.
 
@@ -43,7 +43,7 @@ SSH Тэрмінал + AI Агент + Рэдктар кода + SFTP + Нагл
 - **Выдзяленне ключавых кадраў відэа** — ffmpeg аналізуе відэа кадр за кадрам
 - **Усе 3 пастаўшчыкі AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Гэтая функцыя ніколі не існавала ў ніводным кліенце тэрмінала — нідзе.
+Не трэба спачатку капіяваць файлы з сервера — усё адбываецца ў рамках сесіі тэрмінала.
 
 ### 2. AI Арэна — Бітва Мульты-Агентаў
 
@@ -72,9 +72,9 @@ AI агент WIA SOOM выяўляе праблему, дыягнастуе п�
 | Postman / Bruno | Убудаваны API кліент (REST/GraphQL/WS) | **Бясплатна** |
 | crontab.guru / Doppler | Візуальны рэдактар cron + менеджар .env | **Бясплатна** |
 
-### 5. Гэты README існуе ў 255 версіях
+### 5. Гэты README існуе ў 87 версіях
 
-254 мовы + Брайль. Уключаючы аўтахтонныя і меншасці мовы. Бо кожны распрацоўшчык на Зямлі заслугоўвае чытаць пра свае інструменты на сваёй мове.
+86 мовы + Брайль. Уключаючы аўтахтонныя і меншасці мовы. Бо кожны распрацоўшчык на Зямлі заслугоўвае чытаць пра свае інструменты на сваёй мове.
 
 ---
 
@@ -127,7 +127,7 @@ AI агент WIA SOOM выяўляе праблему, дыягнастуе п�
 
 **Голасны інтэрфейс** — Гаварыце каманды, слухайце адказы. Кіраванне серверам без рук.
 
-### Мультымадальны загрузка (першы ў свеце ў CLI)
+### Мультымадальная загрузка ў тэрмінале
 
 Устаўце малюнкі, перацягвайце файлы, скідвайце відэа — непасрэдна ў вашу сесію SSH тэрмінала. AI аналізуе ўсё: скрыншоты памылак, файлы канфігурацыі, відэа разгорткі, схемы архітэктуры.
 
@@ -163,7 +163,7 @@ AI агент WIA SOOM выяўляе праблему, дыягнастуе п�
 
 ### Для ўсіх
 
-**254 мовы** — Кожная мова, кожны шрыфт, падтрымка RTL. Без межаў.
+**88 мовы** — Кожная мова, кожны шрыфт, падтрымка RTL. Без межаў.
 
 **Поўная даступнасць** — Чытач экрана (ARIA), выхад тэрмінала Брайля, рэжым высокага кантрасту, галасавыя каманды, навігацыя з клавіятуры, рэгуляванне памеру шрыфта.
 
@@ -189,11 +189,11 @@ AI адказаў: *"Так, я магу размаўляць. Чым я маг�
 
 AI адказаў: *"Так, я магу чытаць малюнкі! Што вам трэба?"*
 
-Гэтыя два пытанні, зададзеныя ўнутры майго ўласнага дадатку чалавекам, які не ведаў, што такое "немагчыма" ў тэрмінале CLI, сталі першым у свеце SSH тэрміналам з загрузкай малюнкаў.
+Гэтыя два пытанні, зададзеныя ўнутры майго ўласнага дадатку чалавекам, які не ведаў, што такое "немагчыма" ў тэрмінале CLI, ператварылі яго ў SSH тэрмінал, у які можна перацягваць малюнкі, файлы і відэа.
 
-7 дзён праз: больш за 67,000 радкоў кода. 59 плагінаў. 254 мовы. AI Арэна. Агенты самапапраўлення.
+7 дзён праз: больш за 67,000 радкоў кода. 59 плагінаў. 88 мовы. AI Арэна. Агенты самапапраўлення.
 
-Досведчаныя распрацоўшчыкі ніколі гэтага не стварылі — бо яны "ведалі", што малюнкі не працуюць у тэрміналах CLI. Я гэтага не ведаў. Таму я проста спытаў.
+Я не ведаў, што малюнкі не павінны працаваць у тэрмінале CLI. Таму я проста спытаў.
 
 > *Падрыхтоўка заняла 2 гады. Стварэнне заняло 1 тыдзень.*
 > *Сухое дрэва складалася на працягу 2 гадоў. Яно загарэлася за 1 секунду.*
@@ -220,7 +220,7 @@ AI адказаў: *"Так, я магу чытаць малюнкі! Што в�
 | SSH + SFTP + Рэдктар | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Мультымадальная загрузка | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (бесперапынна) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Мовы | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Мовы | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Даступнасць | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Агент / Аўтазавяршэнне | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Арэна / Савет | 33 выпрабаванні | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Уклад
 
-Мы вітаем уклад! Даведайцеся [CONTRIBUTING.md](CONTRIBUTING.md) для кіраўніцтва.
+WIA SOOM — прапрыетарнае праграмнае забеспячэнне. Справаздачы пра памылкі і запыты на функцыі вітаюцца — глядзіце [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

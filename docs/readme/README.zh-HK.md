@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5合1 伺服器操作平台</strong></p>
 <p align="center">
 SSH 終端 + AI 代理 + 代碼編輯器 + SFTP + 可觀察性<br>
-一個應用程式，免費，開源，支持 254 種語言。
+一個應用程式，提供免費方案，支持 88 種語言。
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ SSH 終端 + AI 代理 + 代碼編輯器 + SFTP + 可觀察性<br>
 <p align="center"><em>SUI (Soom 用戶界面) — 讓生命進入，AI 變得生動。</em></p>
 
 <p align="center">
-  <a href="#download">下載</a> · <a href="https://wiasoom.com">網站</a> · <a href="#-whats-never-been-done-before">新功能</a> · <a href="#features">功能</a> · <a href="#pricing">定價</a>
+  <a href="#download">下載</a> · <a href="https://wiasoom.com">網站</a> · <a href="#-與眾不同之處">新功能</a> · <a href="#features">功能</a> · <a href="#pricing">定價</a>
 </p>
 
 <p align="center">
   🌐 <strong>以您的語言閱讀：</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">所有 255 種語言 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">所有 88 種語言 →</a>
 </p>
 
 ---
 
-## 🔥 從未做過的事情
+## 🔥 與眾不同之處
 
-### 1. 在 SSH 終端上上傳圖片、文件和視頻 — 世界首創
+### 1. 在 SSH 終端上上傳圖片、文件和視頻
 
-地球上沒有任何 CLI 客戶端可以做到這一點。我們做到了。
+把您所見的畫面展示給 AI — 直接在終端中完成。
 
 將錯誤的截圖粘貼到您的 SSH 終端中。拖放日誌文件。放下失敗部署的視頻。AI 會看到它，分析它，告訴您問題出在哪裡 — 所有這一切都在終端會話中進行。
 
@@ -43,7 +43,7 @@ SSH 終端 + AI 代理 + 代碼編輯器 + SFTP + 可觀察性<br>
 - **視頻關鍵幀提取** — ffmpeg 按幀分析視頻
 - **所有 3 個 AI 提供者** — GPT-4o Vision、Gemini Vision、Claude Vision
 
-這一功能在任何終端客戶端中從未存在過 — 在任何地方。
+無需先把文件從伺服器複製出來 — 一切都在終端會話中完成。
 
 ### 2. AI 體育館 — 多代理戰鬥
 
@@ -72,9 +72,9 @@ WIA SOOM 的 AI 代理檢測到問題，診斷根本原因，生成修復計劃�
 | Postman / Bruno | 內置 API 客戶端 (REST/GraphQL/WS) | **免費** |
 | crontab.guru / Doppler | 可視化 cron 編輯器 + .env 管理器 | **免費** |
 
-### 5. 此 README 存在 255 個版本
+### 5. 此 README 存在 87 個版本
 
-254 種語言 + 盲文。包括土著和少數民族語言。因為地球上的每位開發者都應該能用自己的語言了解他們的工具。
+86 種語言 + 盲文。包括土著和少數民族語言。因為地球上的每位開發者都應該能用自己的語言了解他們的工具。
 
 ---
 
@@ -126,7 +126,7 @@ WIA SOOM 的 AI 代理檢測到問題，診斷根本原因，生成修復計劃�
 
 **語音界面** — 說出命令，聽取響應。免提伺服器管理。
 
-### 多模態上傳（CLI 中的世界首創）
+### 終端中的多模態上傳
 
 將圖片粘貼、拖放文件、放下視頻 — 直接進入您的 SSH 終端會話。AI 會分析所有內容：錯誤截圖、配置文件、部署視頻、架構圖。
 
@@ -162,7 +162,7 @@ WIA SOOM 的 AI 代理檢測到問題，診斷根本原因，生成修復計劃�
 
 ### 服務每個人
 
-**254 種語言** — 每種語言、每種字母、支持 RTL。沒有邊界。
+**88 種語言** — 每種語言、每種字母、支持 RTL。沒有邊界。
 
 **全面無障礙** — 螢幕閱讀器 (ARIA)、盲文終端輸出、高對比度模式、語音命令、鍵盤導航、字體大小調整。
 
@@ -188,11 +188,11 @@ AI 回答：*“是的，我可以說話。我能幫助您什麼？”*
 
 AI 回答：*“是的，我可以讀取圖片！你需要什麼？”*
 
-這兩個問題，是在我的應用內由一個不知道 CLI 終端中「不可能」是什麼的人問的，成為了世界上第一個支持圖片上傳的 SSH 終端。
+這兩個問題，是在我的應用內由一個不知道 CLI 終端中「不可能」是什麼的人問的，成為了一個可以拖放圖片、文件和視頻的 SSH 終端。
 
-7 天後：67,000 多行代碼。59 個插件。254 種語言。AI 體育館。自我修復代理。
+7 天後：67,000 多行代碼。59 個插件。88 種語言。AI 體育館。自我修復代理。
 
-有經驗的開發者從未構建過這個 — 因為他們「知道」圖片在 CLI 終端中無法工作。我不知道這一點。所以我只是問了。
+我不知道圖片在 CLI 終端中本來是不能用的。所以我只是問了。
 
 > *準備花了 2 年。構建花了 1 週。*
 > *枯木堆了 2 年。在 1 秒內著火。*
@@ -219,7 +219,7 @@ AI 回答：*“是的，我可以讀取圖片！你需要什麼？”*
 | SSH + SFTP + 編輯器 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 多模態上傳 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (無限) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 種語言 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 種語言 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 可及性 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI 代理 / 自動完成 | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 體育館 / 諮詢 | 33 次試用 | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## 貢獻
 
-我們歡迎貢獻！請參見 [CONTRIBUTING.md](CONTRIBUTING.md) 以獲取指導。
+WIA SOOM 是專有軟件。歡迎提交錯誤報告和功能建議 — 請參見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ---
 

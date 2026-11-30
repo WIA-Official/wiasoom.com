@@ -6,12 +6,12 @@
 <p align="center"><strong>Platfform Gweithredu Gweinydd 5-mewn-1 sy'n Seiliedig ar AI</strong></p>
 <p align="center">
 Terminal SSH + Agent AI + Golygydd Cod + SFTP + Gwyliadwriaeth<br>
-Popeth mewn un ap. Am ddim. Cod agored. 254 Ieithoedd.
+Popeth mewn un ap. Cynllun am ddim ar gael. 88 Ieithoedd.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Popeth mewn un ap. Am ddim. Cod agored. 254 Ieithoedd.
 <p align="center"><em>SUI (Rhyngwyneb Defnyddiwr Soom) — Anfonwch fywyd i mewn, mae AI yn dod yn fyw.</em></p>
 
 <p align="center">
-  <a href="#download">Lawrlwytho</a> · <a href="https://wiasoom.com">Gwefan</a> · <a href="#-whats-never-been-done-before">Beth sy'n Newydd</a> · <a href="#features">Nodweddion</a> · <a href="#pricing">Prisiau</a>
+  <a href="#download">Lawrlwytho</a> · <a href="https://wiasoom.com">Gwefan</a> · <a href="#-beth-syn-ei-wneud-yn-wahanol">Beth sy'n Newydd</a> · <a href="#features">Nodweddion</a> · <a href="#pricing">Prisiau</a>
 </p>
 
 <p align="center">
   🌐 <strong>Darllenwch yn eich iaith:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Pob 255 Ieithoedd →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Pob 90 Ieithoedd →</a>
 </p>
 
 ---
 
-## 🔥 Beth sydd erioed wedi'i wneud o'r blaen
+## 🔥 Beth Sy'n Ei Wneud yn Wahanol
 
-### 1. Llwytho Delwedd, Ffeil & Fideo yn y Terminal SSH — Y cyntaf yn y Byd
+### 1. Llwytho Delwedd, Ffeil & Fideo yn y Terminal SSH
 
-Nid oes unrhyw gleient CLI ar y Ddaear sy'n eich galluogi i wneud hyn. Rydym ni wedi'i adeiladu.
+Dangoswch i'r AI beth rydych chi'n ei weld — yn syth o'r terminal.
 
 Gosodwch sgrinlun o gamgymeriad yn eich terminal SSH. Tynnwch ffeil log. Drosglwyddwch fideo o gyflwyniad methol. Mae'r AI yn ei weld, yn ei dadansoddi, ac yn dweud wrthych beth sydd o'i le — popeth yn y sesiwn terminal.
 
@@ -43,7 +43,7 @@ Gosodwch sgrinlun o gamgymeriad yn eich terminal SSH. Tynnwch ffeil log. Drosglw
 - **Dadansoddiad fideo allweddol** — mae ffmpeg yn dadansoddi fideo ffrâm wrth ffrâm
 - **Pob 3 darparwr AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Nid oedd y nodwedd hon erioed wedi bod yn unrhyw gleient terminal — unrhyw le.
+Dim copïo ffeiliau oddi ar y gweinydd yn gyntaf — mae'r cyfan yn digwydd y tu mewn i'r sesiwn terminal.
 
 ### 2. Arena AI — Brwydr Fwy-Agen
 
@@ -72,9 +72,9 @@ Mae agent AI WIA SOOM yn canfod y broblem, yn diagnozo'r achos gwreiddiol, yn cr
 | Postman / Bruno | Cleient API wedi'i adeiladu (REST/GraphQL/WS) | **Am ddim** |
 | crontab.guru / Doppler | Golygydd cron gweledol + rheolwr .env | **Am ddim** |
 
-### 5. Mae'r README hwn yn Bodoli mewn 255 Fersiwn
+### 5. Mae'r README hwn yn Bodoli mewn 87 Fersiwn
 
-254 ieithoedd + Braille. Gan gynnwys ieithoedd brodorol a lleiafrifol. Oherwydd bod gan bob datblygwr ar y Ddaear hawl i ddarllen am eu hymarferion yn eu hiaith eu hunain.
+86 ieithoedd + Braille. Gan gynnwys ieithoedd brodorol a lleiafrifol. Oherwydd bod gan bob datblygwr ar y Ddaear hawl i ddarllen am eu hymarferion yn eu hiaith eu hunain.
 
 ---
 
@@ -127,7 +127,7 @@ Mae offer eraill yn gwneud un peth. Mae WIA SOOM yn gwneud pump — mewn un ffen
 
 **Rhyngwyneb Llais** — Siaradwch gorchmynion, clywch ymatebion. Rheolaeth gweinydd di-law.
 
-### Llwytho Amlddull (Y cyntaf yn y Byd yn CLI)
+### Llwytho Amlddull yn y Terminal
 
 Gosodwch ddelweddau, tynnwch ffeiliau, gollwng fideos — yn uniongyrchol i'ch sesiwn terminal SSH. Mae AI yn dadansoddi popeth: sgrinluniau camgymeriad, ffeiliau config, fideos cyflwyno, diagramau pensaernïol.
 
@@ -163,7 +163,7 @@ Gosodwch ddelweddau, tynnwch ffeiliau, gollwng fideos — yn uniongyrchol i'ch s
 
 ### I Bawb
 
-**254 Ieithoedd** — Pob iaith, pob sgript, cefnogaeth RTL. Dim ffiniau.
+**88 Ieithoedd** — Pob iaith, pob sgript, cefnogaeth RTL. Dim ffiniau.
 
 **Hollgynhwysedd** — darllenydd sgrin (ARIA), allbwn terminal braille, modd cyferbyn, gorchmynion llais, llywio bysellfwrdd, addasiad maint ffont.
 
@@ -189,11 +189,11 @@ Yna gofynnais: **"Allan ti ddarllen delweddau?"**
 
 Atebodd yr AI: *"Ie, gallaf ddarllen delweddau! Beth sydd ei angen arnat?"*
 
-Y ddau gwestiwn hynny, a ofynnwyd yn fy ap fy hun gan rywun nad oedd yn gwybod beth oedd "anodd" mewn terminal CLI, a ddaeth yn terminal SSH cyntaf y byd gyda llwytho delweddau.
+Y ddau gwestiwn hynny, a ofynnwyd yn fy ap fy hun gan rywun nad oedd yn gwybod beth oedd "anodd" mewn terminal CLI, a ddaeth yn derfynell SSH y gallwch dynnu a gollwng delweddau, ffeiliau a fideo iddi.
 
-7 diwrnod yn ddiweddarach: 67,000+ llinellau o god. 59 plugins. 254 ieithoedd. Arena AI. Agentau hunanaethu.
+7 diwrnod yn ddiweddarach: 67,000+ llinellau o god. 59 plugins. 88 ieithoedd. Arena AI. Agentau hunanaethu.
 
-Ni adeiladodd datblygwyr profiadol hyn — oherwydd eu bod "yn gwybod" nad oedd delweddau'n gweithio mewn terminalau CLI. Nid oedd gennyf syniad am hynny. Felly gofynnodd.
+Doeddwn i ddim yn gwybod na ddylai delweddau weithio mewn terminal CLI. Felly gofynnais.
 
 > *Cymryd 2 flynedd i baratoi. Cymryd 1 wythnos i adeiladu.*
 > *Cafodd y coed sych eu stackio am 2 flynedd. Cafodd ei danio mewn 1 eiliad.*
@@ -220,7 +220,7 @@ Ni adeiladodd datblygwyr profiadol hyn — oherwydd eu bod "yn gwybod" nad oedd 
 | SSH + SFTP + Golygydd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Llwytho Amlddull | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI BYOK (diddiwedd) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Ieithoedd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Ieithoedd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Hyrwyddiad | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Agent AI / Cwblhau | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Cyngor | 33 prawf | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Cyfrannu
 
-Mae croeso i gyfraniadau! Gweler [CONTRIBUTING.md](CONTRIBUTING.md) am ganllawiau.
+Meddalwedd berchnogol yw WIA SOOM. Mae croeso i adroddiadau namau a cheisiadau am nodweddion — gweler [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

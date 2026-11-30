@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-First 5-in-1 Server Operations Platform</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Code Editor + SFTP + Observability<br>
-All in one app. Free. Open Source. 254 Languages.
+All in one app. Free plan available. 88 Languages.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ All in one app. Free. Open Source. 254 Languages.
 <p align="center"><em>SUI (Soom User Interface) — Breathe life in, AI comes alive.</em></p>
 
 <p align="center">
-  <a href="#download">Download</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-whats-never-been-done-before">What's New</a> · <a href="#features">Features</a> · <a href="#pricing">Pricing</a>
+  <a href="#download">Download</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-what-makes-it-different">What's New</a> · <a href="#features">Features</a> · <a href="#pricing">Pricing</a>
 </p>
 
 <p align="center">
   🌐 <strong>Read in your language:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All 255 Languages →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">All Languages →</a>
 </p>
 
 ---
 
-## 🔥 What's Never Been Done Before
+## 🔥 What Makes It Different
 
-### 1. Image, File & Video Upload in SSH Terminal — World's First
+### 1. Image, File & Video Upload in the SSH Terminal
 
-No CLI client on Earth lets you do this. We built it.
+Show the AI what you see — right from the terminal.
 
 Paste a screenshot of an error into your SSH terminal. Drag a log file. Drop a video of a failing deployment. The AI sees it, analyzes it, and tells you what's wrong — all inside the terminal session.
 
@@ -43,7 +43,7 @@ Paste a screenshot of an error into your SSH terminal. Drag a log file. Drop a v
 - **Video keyframe extraction** — ffmpeg analyzes video frame by frame
 - **All 3 AI providers** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-This feature has never existed in any terminal client — anywhere.
+No copying files off the server first — it all happens inside the terminal session.
 
 ### 2. AI Arena — Multi-Agent Battle
 
@@ -72,9 +72,9 @@ WIA SOOM's AI agent detects the problem, diagnoses the root cause, generates a f
 | Postman / Bruno | Built-in API client (REST/GraphQL/WS) | **Free** |
 | crontab.guru / Doppler | Visual cron editor + .env manager | **Free** |
 
-### 5. This README Exists in 255 Versions
+### 5. This README Exists in 87 Versions
 
-254 languages + Braille. Including indigenous and minority languages. Because every developer on Earth deserves to read about their tools in their own language.
+86 languages + Braille. Including indigenous and minority languages. Because every developer on Earth deserves to read about their tools in their own language.
 
 ---
 
@@ -127,7 +127,7 @@ Other tools do one thing. WIA SOOM does five — in one window.
 
 **Voice Interface** — Speak commands, hear responses. Hands-free server management.
 
-### Multimodal Upload (World's First in CLI)
+### Multimodal Upload in the Terminal
 
 Paste images, drag files, drop videos — directly into your SSH terminal session. AI analyzes everything: error screenshots, config files, deployment videos, architecture diagrams.
 
@@ -163,7 +163,7 @@ Paste images, drag files, drop videos — directly into your SSH terminal sessio
 
 ### For Everyone
 
-**254 Languages** — Every language, every script, RTL support. No borders.
+**88 Languages** — Every language, every script, RTL support. No borders.
 
 **Full Accessibility** — Screen reader (ARIA), braille terminal output, high contrast mode, voice commands, keyboard navigation, font size adjustment.
 
@@ -189,11 +189,11 @@ Then I asked: **"Can you read images?"**
 
 The AI replied: *"Yes, I can read images! What do you need?"*
 
-Those two questions, asked inside my own app by someone who didn't know what was "impossible" in a CLI terminal, became the world's first SSH terminal with image upload.
+Those two questions, asked inside my own app by someone who didn't know what was "impossible" in a CLI terminal, became an SSH terminal you can drop images, files and video into.
 
-7 days later: 67,000+ lines of code. 59 plugins. 254 languages. AI Arena. Self-healing agents.
+7 days later: 67,000+ lines of code. 59 plugins. 88 languages. AI Arena. Self-healing agents.
 
-Experienced developers never built this — because they "knew" images don't work in CLI terminals. I didn't know that. So I just asked.
+I didn't know images weren't supposed to work in a CLI terminal. So I just asked.
 
 > *Preparing took 2 years. Building took 1 week.*
 > *The dry wood was stacked for 2 years. It caught fire in 1 second.*
@@ -220,7 +220,7 @@ Experienced developers never built this — because they "knew" images don't wor
 | SSH + SFTP + Editor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodal Upload | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (unlimited) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Languages | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Languages | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Accessibility | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Autocomplete | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 trials | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+WIA SOOM is proprietary software. Bug reports and feature requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

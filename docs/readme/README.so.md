@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Ku Horeeya 5-in-1 Madal Hawlgal Server</strong></p>
 <p align="center">
 SSH Terminal + AI Agent + Tafatiraha Koodhka + SFTP + Kormeer<br>
-Dhammaan hal codsi. Bilaash. Furan. 254 Luqadood.
+Dhammaan hal codsi. Qorshe bilaash ah ayaa jira. 88 Luqadood.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Dhammaan hal codsi. Bilaash. Furan. 254 Luqadood.
 <p align="center"><em>SUI (Soom User Interface) — Nolosha ku soo dhawoow, AI-na way noolaaneysaa.</em></p>
 
 <p align="center">
-  <a href="#download">Soo Degso</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-whats-never-been-done-before">Waxyaabaha Cusub</a> · <a href="#features">Astaamaha</a> · <a href="#pricing">Qiimaha</a>
+  <a href="#download">Soo Degso</a> · <a href="https://wiasoom.com">Website</a> · <a href="#-waxa-ka-dhigaya-mid-gaar-ah">Waxyaabaha Cusub</a> · <a href="#features">Astaamaha</a> · <a href="#pricing">Qiimaha</a>
 </p>
 
 <p align="center">
   🌐 <strong>Akhriso luqaddaada:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Dhammaan 255 Luqadood →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Dhammaan 87 Luqadood →</a>
 </p>
 
 ---
 
-## 🔥 Waxyaabaha Aan Horey Looga Sameyn
+## 🔥 Waxa Ka Dhigaya Mid Gaar Ah
 
-### 1. Sawir, Fayl & Fiidiyow Ku Shubid SSH Terminal — Kaliya Dunida
+### 1. Sawir, Fayl & Fiidiyow Ku Shubid SSH Terminal-ka
 
-Ma jiro CLI macmiil dhulka ku yaal oo kuu oggolaanaya inaad tan sameyso. Waxaan dhisnay.
+Tus AI-da waxa aad aragto — si toos ah terminal-ka dhexdiisa.
 
 Ku dhaji sawir shaashad qalad ah terminal-kaaga SSH. Jiid faylka log. Dhig fiidiyow ku saabsan hawlgal guuldareystay. AI-da ayaa aragta, falanqeyneysa, oo kuu sheegta waxa qaldan — dhammaan gudaha kalfadhiga terminal-ka.
 
@@ -43,7 +43,7 @@ Ku dhaji sawir shaashad qalad ah terminal-kaaga SSH. Jiid faylka log. Dhig fiidi
 - **Ka soo saaris fiidiyowga** — ffmpeg ayaa falanqeeya fiidiyowga mid mid
 - **Dhammaan 3 bixiyeyaasha AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Astaantan horey uma jirin wax macmiil terminal ah — meel kasta.
+Looma baahna inaad marka hore faylasha ka koobiyeyso server-ka — wax walba waxay ka dhacaan gudaha kalfadhiga terminal-ka.
 
 ### 2. AI Arena — Dagaal Multi-Agent
 
@@ -72,9 +72,9 @@ WIA SOOM's AI agent ayaa ogaanaya dhibaatada, baaraya sababta asaasiga ah, soo s
 | Postman / Bruno | Macmiilka API ee ku dhex jira (REST/GraphQL/WS) | **Bilaash** |
 | crontab.guru / Doppler | Tafatiraha cron muuqaal + maareeyaha .env | **Bilaash** |
 
-### 5. README-kan wuxuu jiraa 255 Nooc
+### 5. README-kan wuxuu jiraa 87 Nooc
 
-254 luqadood + Braille. Waxaa ku jira luqadaha asaliga ah iyo kuwa yaryar. Maxaa yeelay, dhammaan horumariyeyaasha dhulka ku nool waxay xaq u leeyihiin inay akhriyaan agabkooda luqaddooda.
+86 luqadood + Braille. Waxaa ku jira luqadaha asaliga ah iyo kuwa yaryar. Maxaa yeelay, dhammaan horumariyeyaasha dhulka ku nool waxay xaq u leeyihiin inay akhriyaan agabkooda luqaddooda.
 
 ---
 
@@ -127,7 +127,7 @@ Qalab kale wuxuu sameeyaa hal shay. WIA SOOM waxay sameysaa shan — hal daaqad 
 
 **Interface Cod** — Ku hadal amarada, maqel jawaabaha. Maareynta server-ka oo aan gacanta ku hayn.
 
-### Ku Shubid Multimodal (Kaliya Dunida)
+### Ku Shubid Multimodal ee Terminal-ka
 
 Ku dhaji sawirada, jiid faylasha, dhig fiidiyowyada — si toos ah gudaha kalfadhigaaga SSH. AI-da ayaa falanqeyneysa wax walba: sawirada qaladka, faylasha qaabeynta, fiidiyowyada hawlgalka, khariidadaha qaab dhismeedka.
 
@@ -163,7 +163,7 @@ Ku dhaji sawirada, jiid faylasha, dhig fiidiyowyada — si toos ah gudaha kalfad
 
 ### Qof Walba
 
-**254 Luqadood** — Luqad kasta, qoraal kasta, taageero RTL. Ma jiraan xuduud.
+**88 Luqadood** — Luqad kasta, qoraal kasta, taageero RTL. Ma jiraan xuduud.
 
 **Helitaanka Buuxa** — Akhristaha shaashadda (ARIA), soo saarka terminal-ka Braille, qaabka kala duwan ee sare, amarada codka, navigaashinka kiiboodhka, hagaajinta cabbirka farta.
 
@@ -189,11 +189,11 @@ Markaas ayaan weydiiyay: **"Ma akhrin kartaa sawirada?"**
 
 AI-da ayaa ka jawaabtay: *"Haa, waan akhrin karaa sawirada! Maxaad u baahan tahay?"*
 
-Labada su'aalood, oo lagu weydiiyay gudaha codsiga aan leeyahay oo aan garanayn waxa "aan suurtagal ahayn" ee terminal-ka CLI, ayaa noqday terminal-ka SSH ee ugu horreeya ee leh sawir ku shubid.
+Labada su'aalood, oo lagu weydiiyay gudaha codsiga aan leeyahay oo aan garanayn waxa "aan suurtagal ahayn" ee terminal-ka CLI, ayaa noqday terminal SSH oo aad ku jiidi karto sawirada, faylasha iyo fiidiyowga.
 
-7 maalmood kadib: 67,000+ xariiq oo koodh ah. 59 plugins. 254 luqadood. AI Arena. Agents is-dhiska.
+7 maalmood kadib: 67,000+ xariiq oo koodh ah. 59 plugins. 88 luqadood. AI Arena. Agents is-dhiska.
 
-Horumariyeyaasha khibrad leh ma aysan dhisin tan — maxaa yeelay waxay "ogeen" in sawirada aysan ka shaqeynaynin terminal-yada CLI. Anigu ma aanan garan taas. Sidaas darteed, waxaan kaliya weydiiyay.
+Anigu ma aanan garanayn in sawirada aysan ku shaqayn karin terminal-ka CLI. Sidaas darteed, waxaan kaliya weydiiyay.
 
 > *Diyaarinta waxay qaadatay 2 sano. Dhisida waxay qaadatay 1 todobaad.*
 > *Dhoobada qallalan ayaa la ururiyay 2 sano. Waxay dab qabsatay 1 ilbiriqsi.*
@@ -220,7 +220,7 @@ Horumariyeyaasha khibrad leh ma aysan dhisin tan — maxaa yeelay waxay "ogeen" 
 | SSH + SFTP + Tafatiraha | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ku Shubid Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (aan xadidnayn) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Luqadood | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Luqadood | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Helitaanka | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agent / Dhammaystir | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | 33 tijaabo | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Ka Qaybqaado
 
-Waxaan soo dhaweyneynaa ka qaybqaadashada! Eeg [CONTRIBUTING.md](CONTRIBUTING.md) tilmaamaha.
+WIA SOOM waa software gaar ah (proprietary). Warbixinnada cilladaha iyo codsiyada astaamaha waa lagu soo dhaweynayaa — eeg [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

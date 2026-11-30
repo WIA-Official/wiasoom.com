@@ -6,12 +6,12 @@
 <p align="center"><strong>Jukwaa la Operesheni za Server 5-in-1 la Kwanza kwa AI</strong></p>
 <p align="center">
 Terminal ya SSH + Wakala wa AI + Mhariri wa Msimbo + SFTP + Uangalizi<br>
-Yote katika programu moja. Bure. Chanzo wazi. Lugha 254.
+Yote katika programu moja. Mpango wa bure unapatikana. Lugha 88.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Yote katika programu moja. Bure. Chanzo wazi. Lugha 254.
 <p align="center"><em>SUI (Soom User Interface) — Pumzika ndani, AI inakuwa hai.</em></p>
 
 <p align="center">
-  <a href="#download">Pakua</a> · <a href="https://wiasoom.com">Tovuti</a> · <a href="#-whats-never-been-done-before">Nini Kipya</a> · <a href="#features">Vipengele</a> · <a href="#pricing">Bei</a>
+  <a href="#download">Pakua</a> · <a href="https://wiasoom.com">Tovuti</a> · <a href="#-nini-kinachoifanya-tofauti">Nini Kipya</a> · <a href="#features">Vipengele</a> · <a href="#pricing">Bei</a>
 </p>
 
 <p align="center">
   🌐 <strong>Soma katika lugha yako:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Lugha zote 255 →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Lugha zote 90 →</a>
 </p>
 
 ---
 
-## 🔥 Nini Hakijawahi Kufanywa Kabla
+## 🔥 Nini Kinachoifanya Tofauti
 
-### 1. Upakuaji wa Picha, Faili & Video katika Terminal ya SSH — Kwanza Duniani
+### 1. Upakuaji wa Picha, Faili & Video katika Terminal ya SSH
 
-Hakuna mteja wa CLI duniani anayeweza kufanya hivi. Tulijenga.
+Mwonyeshe AI unachokiona — moja kwa moja kutoka kwenye terminal.
 
 Bandika picha ya skrini ya kosa katika terminal yako ya SSH. Buruta faili la log. Achia video ya kutekeleza ambayo imefeli. AI inaona, inachambua, na inakuambia ni nini kibaya — yote ndani ya kikao cha terminal.
 
@@ -43,7 +43,7 @@ Bandika picha ya skrini ya kosa katika terminal yako ya SSH. Buruta faili la log
 - **Uchimbaji wa video keyframe** — ffmpeg inachambua video frame kwa frame
 - **Watoa huduma 3 wa AI** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Kipengele hiki hakijawahi kuwepo katika mteja wowote wa terminal — popote.
+Hakuna haja ya kunakili faili kutoka kwenye server kwanza — kila kitu kinafanyika ndani ya kikao cha terminal.
 
 ### 2. AI Arena — Mapambano ya Wakala Mbalimbali
 
@@ -72,9 +72,9 @@ Wakala wa AI wa WIA SOOM anagundua tatizo, anachambua sababu ya msingi, anaunda 
 | Postman / Bruno | Mteja wa API uliojengwa ndani (REST/GraphQL/WS) | **Bure** |
 | crontab.guru / Doppler | Mhariri wa cron wa kuona + meneja wa .env | **Bure** |
 
-### 5. README Hii Ipo Katika Matoleo 255
+### 5. README Hii Ipo Katika Matoleo 87
 
-Lugha 254 + Braille. Ikiwemo lugha za asili na za wachache. Kwa sababu kila mendelevu duniani anastahili kusoma kuhusu zana zao katika lugha yao wenyewe.
+Lugha 86 + Braille. Ikiwemo lugha za asili na za wachache. Kwa sababu kila mendelevu duniani anastahili kusoma kuhusu zana zao katika lugha yao wenyewe.
 
 ---
 
@@ -127,7 +127,7 @@ Zana nyingine hufanya kitu kimoja. WIA SOOM inafanya vitano — katika dirisha m
 
 **Kiolesura cha Sauti** — Zungumza amri, sikiliza majibu. Usimamizi wa server bila mikono.
 
-### Upakuaji wa Multimodal (Kwanza Duniani katika CLI)
+### Upakuaji wa Multimodal katika Terminal
 
 Bandika picha, buruta faili, achia video — moja kwa moja kwenye kikao chako cha terminal ya SSH. AI inachambua kila kitu: picha za makosa, faili za usanidi, video za kutekeleza, michoro ya usanifu.
 
@@ -163,7 +163,7 @@ Bandika picha, buruta faili, achia video — moja kwa moja kwenye kikao chako ch
 
 ### Kwa Kila Mtu
 
-**Lugha 254** — Kila lugha, kila maandiko, msaada wa RTL. Hakuna mipaka.
+**Lugha 88** — Kila lugha, kila maandiko, msaada wa RTL. Hakuna mipaka.
 
 **Upatikanaji Kamili** — Msomaji wa skrini (ARIA), matokeo ya terminal ya braille, hali ya mkataba wa juu, amri za sauti, urambazaji wa kibodi, marekebisho ya ukubwa wa font.
 
@@ -189,11 +189,11 @@ Kisha nilimuuliza: **"Je, unaweza kusoma picha?"**
 
 AI ilijibu: *"Ndio, naweza kusoma picha! Unahitaji nini?"*
 
-Maswali hayo mawili, yaliyo ulizwa ndani ya programu yangu mwenyewe na mtu ambaye hakuwa na wazo ni nini "haiwezekani" katika terminal ya CLI, yaligeuka kuwa terminal ya kwanza ya SSH duniani yenye upakuaji wa picha.
+Maswali hayo mawili, yaliyo ulizwa ndani ya programu yangu mwenyewe na mtu ambaye hakuwa na wazo ni nini "haiwezekani" katika terminal ya CLI, yaligeuka kuwa terminal ya SSH ambayo unaweza kuburuta na kuachia picha, faili na video ndani yake.
 
-Siku 7 baadaye: mistari 67,000+ ya msimbo. Plugins 59. Lugha 254. AI Arena. Wakala wa kujitibu.
+Siku 7 baadaye: mistari 67,000+ ya msimbo. Plugins 59. Lugha 88. AI Arena. Wakala wa kujitibu.
 
-Wendelevu wenye uzoefu hawakujenga hiki — kwa sababu walijua "hawajui" picha hazifanyi kazi katika terminal za CLI. Sikuwa na habari hiyo. Kwa hivyo nilikuwa tu nauliza.
+Sikujua kwamba picha hazikupaswa kufanya kazi katika terminal ya CLI. Kwa hivyo nilikuwa tu nauliza.
 
 > *Kuandaa ilichukua miaka 2. Kujenga ilichukua wiki 1.*
 > *Mbao kavu zilikuwa zimepangwa kwa miaka 2. Ilichoma moto kwa sekunde 1.*
@@ -220,7 +220,7 @@ Wendelevu wenye uzoefu hawakujenga hiki — kwa sababu walijua "hawajui" picha h
 | SSH + SFTP + Mhariri | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Upakuaji wa Multimodal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (bila kikomo) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Lugha 254 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Lugha 88 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Upatikanaji | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wakala wa AI / Ukamilishaji | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Council | Majaribio 33 | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Kuchangia
 
-Tunakaribisha michango! Angalia [CONTRIBUTING.md](CONTRIBUTING.md) kwa miongozo.
+WIA SOOM ni programu miliki (proprietary). Ripoti za hitilafu na maombi ya vipengele zinakaribishwa — angalia [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

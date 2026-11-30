@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Pirmas 5-in-1 Serverių Operacijų Platforma</strong></p>
 <p align="center">
 SSH Terminalas + AI Agentas + Kodo Redaktorius + SFTP + Stebėjimas<br>
-Viskas vienoje programoje. Nemokama. Atvirojo kodo. 254 kalbos.
+Viskas vienoje programoje. Galimas nemokamas planas. 88 kalbos.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Išleidimas"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Kalbos">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Kalbos">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Priedai">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Licencija">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platforma">
@@ -20,21 +20,21 @@ Viskas vienoje programoje. Nemokama. Atvirojo kodo. 254 kalbos.
 <p align="center"><em>SUI (Soom Vartotojo Sąsaja) — Įkvėpkite gyvybės, AI atgyja.</em></p>
 
 <p align="center">
-  <a href="#download">Atsisiųsti</a> · <a href="https://wiasoom.com">Tinklalapis</a> · <a href="#-whats-never-been-done-before">Kas Naujo</a> · <a href="#features">Funkcijos</a> · <a href="#pricing">Kainos</a>
+  <a href="#download">Atsisiųsti</a> · <a href="https://wiasoom.com">Tinklalapis</a> · <a href="#-kuo-jis-skiriasi">Kas Naujo</a> · <a href="#features">Funkcijos</a> · <a href="#pricing">Kainos</a>
 </p>
 
 <p align="center">
   🌐 <strong>Perskaitykite savo kalba:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Visos 255 Kalbos →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Visos 90 Kalbos →</a>
 </p>
 
 ---
 
-## 🔥 Kas Niekada Nebuvo Padaryta Anksčiau
+## 🔥 Kuo Jis Skiriasi
 
-### 1. Vaizdų, Failų ir Vaizdo Įrašų Įkėlimas SSH Terminale — Pirmas Pasaulyje
+### 1. Vaizdų, Failų ir Vaizdo Įrašų Įkėlimas SSH Terminale
 
-Nė viena CLI programa Žemėje to neleido. Mes tai sukūrėme.
+Parodykite AI tai, ką matote jūs — tiesiai iš terminalo.
 
 Įklijuokite klaidos ekrano nuotrauką į savo SSH terminalą. Tempkite žurnalo failą. Paleiskite vaizdo įrašą apie nesėkmingą diegimą. AI tai mato, analizuoja ir sako, kas negerai — viskas terminalo sesijoje.
 
@@ -43,7 +43,7 @@ Nė viena CLI programa Žemėje to neleido. Mes tai sukūrėme.
 - **Vaizdo raktinių kadrų išgavimas** — ffmpeg analizuoja vaizdo įrašą kadrą po kadro
 - **Visi 3 AI tiekėjai** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Ši funkcija niekada nebuvo egzistavusi jokioje terminalo programoje — niekur.
+Pirmiausia nereikia kopijuoti failų iš serverio — viskas vyksta terminalo sesijos viduje.
 
 ### 2. AI Arena — Daugiaagentinė Kova
 
@@ -72,9 +72,9 @@ WIA SOOM AI agentas nustato problemą, diagnozuoja šaknies priežastį, generuo
 | Postman / Bruno | Integruotas API klientas (REST/GraphQL/WS) | **Nemokamai** |
 | crontab.guru / Doppler | Vizualus cron redaktorius + .env valdymas | **Nemokamai** |
 
-### 5. Šis README Egzistuoja 255 Versijose
+### 5. Šis README Egzistuoja 87 Versijose
 
-254 kalbos + Braille. Įskaitant vietines ir mažumų kalbas. Nes kiekvienas programuotojas Žemėje turi teisę skaityti apie savo įrankius savo kalba.
+86 kalbos + Braille. Įskaitant vietines ir mažumų kalbas. Nes kiekvienas programuotojas Žemėje turi teisę skaityti apie savo įrankius savo kalba.
 
 ---
 
@@ -127,7 +127,7 @@ Kitos priemonės daro vieną dalyką. WIA SOOM daro penkis — viename lange.
 
 **Balso Sąsaja** — Kalbėkite komandas, girdėkite atsakymus. Be rankų serverio valdymas.
 
-### Multimodalinio Įkėlimo (Pirmas Pasaulyje CLI)
+### Multimodalinis Įkėlimas Terminale
 
 Įklijuokite vaizdus, tempkite failus, nuleiskite vaizdo įrašus — tiesiai į savo SSH terminalo sesiją. AI analizuoja viską: klaidų ekrano nuotraukas, konfigūracijos failus, diegimo vaizdo įrašus, architektūros diagramas.
 
@@ -163,7 +163,7 @@ Kitos priemonės daro vieną dalyką. WIA SOOM daro penkis — viename lange.
 
 ### Visiems
 
-**254 Kalbos** — Kiekviena kalba, kiekviena raštas, RTL palaikymas. Be sienų.
+**88 Kalbos** — Kiekviena kalba, kiekviena raštas, RTL palaikymas. Be sienų.
 
 **Pilnas Prieinamumas** — Ekrano skaitytuvas (ARIA), brailio terminalo išvestis, didelio kontrasto režimas, balso komandos, klaviatūros navigacija, šrifto dydžio reguliavimas.
 
@@ -189,11 +189,11 @@ Tada aš paklausiau: **"Ar gali skaityti vaizdus?"**
 
 AI atsakė: *"Taip, galiu skaityti vaizdus! Ko jums reikia?"*
 
-Šie du klausimai, užduoti mano pačių programoje, kurioje niekas nežinojo, kas yra "neįmanoma" CLI terminale, tapo pirmuoju pasaulyje SSH terminalu su vaizdo įkėlimu.
+Šie du klausimai, užduoti mano pačių programoje, kurioje niekas nežinojo, kas yra "neįmanoma" CLI terminale, tapo SSH terminalu, į kurį galima nutempti vaizdus, failus ir vaizdo įrašus.
 
-Po 7 dienų: 67,000+ kodo eilučių. 59 priedai. 254 kalbos. AI Arena. Savęs gydantys agentai.
+Po 7 dienų: 67,000+ kodo eilučių. 59 priedai. 88 kalbos. AI Arena. Savęs gydantys agentai.
 
-Patyrę programuotojai to niekada nesukūrė — nes jie "žinojo", kad vaizdai neveikia CLI terminaluose. Aš to nežinojau. Taigi aš tiesiog paklausiau.
+Aš nežinojau, kad vaizdai neturėtų veikti CLI terminale. Taigi aš tiesiog paklausiau.
 
 > *Pasiruošimas užtruko 2 metus. Statyba užtruko 1 savaitę.*
 > *Sausa mediena buvo sukrauta 2 metus. Ji užsidegė per 1 sekundę.*
@@ -220,7 +220,7 @@ Patyrę programuotojai to niekada nesukūrė — nes jie "žinojo", kad vaizdai 
 | SSH + SFTP + Redaktorius | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Multimodalinio Įkėlimo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (neribota) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Kalbos | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Kalbos | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Prieinamumas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Agentas / Automatinis užbaigimas | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Taryba | 33 bandymai | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Prisidėjimas
 
-Mes laukiame indėlių! Žiūrėkite [CONTRIBUTING.md](CONTRIBUTING.md) gairėms.
+WIA SOOM yra uždaro kodo (proprietary) programinė įranga. Pranešimai apie klaidas ir funkcijų pasiūlymai laukiami — žr. [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

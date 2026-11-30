@@ -6,12 +6,12 @@
 <p align="center"><strong>AI-Öncelikli 5-in-1 Sunucu Operasyonları Platformu</strong></p>
 <p align="center">
 SSH Terminal + AI Ajanı + Kod Editörü + SFTP + Gözlemlenebilirlik<br>
-Hepsi tek bir uygulamada. Ücretsiz. Açık Kaynak. 254 Dil.
+Hepsi tek bir uygulamada. Ücretsiz plan mevcut. 88 Dil.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Diller">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Diller">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Eklenti">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="MIT Lisansı">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@ Hepsi tek bir uygulamada. Ücretsiz. Açık Kaynak. 254 Dil.
 <p align="center"><em>SUI (Soom Kullanıcı Arayüzü) — Hayat verin, AI canlanır.</em></p>
 
 <p align="center">
-  <a href="#download">İndir</a> · <a href="https://wiasoom.com">Web Sitesi</a> · <a href="#-whats-never-been-done-before">Yeni Neler Var</a> · <a href="#features">Özellikler</a> · <a href="#pricing">Fiyatlandırma</a>
+  <a href="#download">İndir</a> · <a href="https://wiasoom.com">Web Sitesi</a> · <a href="#-onu-farklı-kılan-nedir">Yeni Neler Var</a> · <a href="#features">Özellikler</a> · <a href="#pricing">Fiyatlandırma</a>
 </p>
 
 <p align="center">
   🌐 <strong>Dilinizde okuyun:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tüm 255 Dili →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">Tüm 88 Dili →</a>
 </p>
 
 ---
 
-## 🔥 Daha Önce Hiç Yapılmamış Olanlar
+## 🔥 Onu Farklı Kılan Nedir
 
-### 1. SSH Terminalde Görüntü, Dosya & Video Yükleme — Dünyanın İlk
+### 1. SSH Terminalinde Görüntü, Dosya & Video Yükleme
 
-Dünyada hiçbir CLI istemcisi bunu yapmanıza izin vermez. Biz bunu inşa ettik.
+AI'ya gördüğünüzü gösterin — doğrudan terminalden.
 
 Bir hata ekran görüntüsünü SSH terminalinize yapıştırın. Bir günlük dosyasını sürükleyin. Başarısız bir dağıtımın videosunu bırakın. AI bunu görür, analiz eder ve neyin yanlış olduğunu size söyler — hepsi terminal oturumu içinde.
 
@@ -43,7 +43,7 @@ Bir hata ekran görüntüsünü SSH terminalinize yapıştırın. Bir günlük d
 - **Video anahtar kare çıkarımı** — ffmpeg videoyu kare kare analiz eder
 - **Tüm 3 AI sağlayıcısı** — GPT-4o Vision, Gemini Vision, Claude Vision
 
-Bu özellik, herhangi bir terminal istemcisinde — hiçbir yerde — daha önce mevcut olmamıştır.
+Önce dosyaları sunucudan kopyalamanıza gerek yok — her şey terminal oturumunun içinde gerçekleşir.
 
 ### 2. AI Arena — Çoklu Ajan Savaşı
 
@@ -72,9 +72,9 @@ WIA SOOM'un AI ajanı problemi tespit eder, kök nedenini teşhis eder, bir düz
 | Postman / Bruno | Yerleşik API istemcisi (REST/GraphQL/WS) | **Ücretsiz** |
 | crontab.guru / Doppler | Görsel cron editörü + .env yöneticisi | **Ücretsiz** |
 
-### 5. Bu README 255 Versiyonda Mevcut
+### 5. Bu README 87 Versiyonda Mevcut
 
-254 dil + Braille. Yerli ve azınlık dillerini de kapsar. Çünkü dünyadaki her geliştirici, araçları hakkında kendi dilinde bilgi edinmeyi hak eder.
+86 dil + Braille. Yerli ve azınlık dillerini de kapsar. Çünkü dünyadaki her geliştirici, araçları hakkında kendi dilinde bilgi edinmeyi hak eder.
 
 ---
 
@@ -126,7 +126,7 @@ Diğer araçlar bir şey yapar. WIA SOOM beş şey yapar — tek bir pencerede.
 
 **Ses Arayüzü** — Komutları konuşun, yanıtları duyun. Elleri serbest sunucu yönetimi.
 
-### Çok Modlu Yükleme (CLI'de Dünyanın İlk)
+### Terminalde Çok Modlu Yükleme
 
 Görüntüleri yapıştırın, dosyaları sürükleyin, videoları bırakın — doğrudan SSH terminal oturumunuza. AI her şeyi analiz eder: hata ekran görüntüleri, yapılandırma dosyaları, dağıtım videoları, mimari diyagramlar.
 
@@ -162,7 +162,7 @@ Görüntüleri yapıştırın, dosyaları sürükleyin, videoları bırakın —
 
 ### Herkes İçin
 
-**254 Dil** — Her dil, her yazı tipi, RTL desteği. Sınır yok.
+**88 Dil** — Her dil, her yazı tipi, RTL desteği. Sınır yok.
 
 **Tam Erişilebilirlik** — Ekran okuyucu (ARIA), braille terminal çıktısı, yüksek kontrast modu, sesli komutlar, klavye navigasyonu, yazı tipi boyutu ayarı.
 
@@ -188,11 +188,11 @@ Sonra sordum: **"Görüntüleri okuyabilir misin?"**
 
 AI yanıtladı: *"Evet, görüntüleri okuyabilirim! Neye ihtiyacınız var?"*
 
-Bu iki soru, "CLI terminalinde neyin 'imkansız' olduğunu bilmeyen" biri tarafından kendi uygulamam içinde sorulduğunda, dünyanın ilk görüntü yüklemeli SSH terminalinin ortaya çıkmasına neden oldu.
+Bu iki soru, "CLI terminalinde neyin 'imkansız' olduğunu bilmeyen" biri tarafından kendi uygulamam içinde sorulduğunda, görüntü, dosya ve video sürükleyip bırakabileceğiniz bir SSH terminalinin ortaya çıkmasına neden oldu.
 
-7 gün sonra: 67,000'den fazla satır kod. 59 eklenti. 254 dil. AI Arena. Kendini iyileştiren ajanlar.
+7 gün sonra: 67,000'den fazla satır kod. 59 eklenti. 88 dil. AI Arena. Kendini iyileştiren ajanlar.
 
-Deneyimli geliştiriciler bunu hiç inşa etmedi — çünkü "görüntülerin CLI terminallerinde çalışmadığını biliyorlardı." Ben bunu bilmiyordum. Bu yüzden sadece sordum.
+Görüntülerin bir CLI terminalinde çalışmaması gerektiğini bilmiyordum. Bu yüzden sadece sordum.
 
 > *Hazırlık 2 yıl sürdü. İnşa etmek 1 hafta aldı.*
 > *Kuru odun 2 yıl boyunca birikti. 1 saniyede ateş aldı.*
@@ -219,7 +219,7 @@ Deneyimli geliştiriciler bunu hiç inşa etmedi — çünkü "görüntülerin C
 | SSH + SFTP + Editör | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Çok Modlu Yükleme | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | BYOK AI (sınırsız) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 254 Dil | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 88 Dil | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Erişilebilirlik | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI Ajanı / Tamamlama | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / Konsey | 33 deneme | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -253,7 +253,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## Katkıda Bulunma
 
-Katkılara açığız! Yönergeler için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına bakın.
+WIA SOOM tescilli (proprietary) bir yazılımdır. Hata bildirimleri ve özellik istekleri memnuniyetle karşılanır — bkz. [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

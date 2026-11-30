@@ -6,12 +6,12 @@
 <p align="center"><strong>پلتفرم عملیات سرور ۵ در ۱ با اولویت AI</strong></p>
 <p align="center">
 ترمینال SSH + عامل AI + ویرایشگر کد + SFTP + قابلیت مشاهده<br>
-همه در یک اپلیکیشن. رایگان. متن باز. ۲۵۴ زبان.
+همه در یک اپلیکیشن. پلن رایگان موجود است. ۸۸ زبان.
 </p>
 
 <p align="center">
   <a href="https://github.com/WIA-Official/wiasoom.com/releases/latest"><img src="https://img.shields.io/github/v/release/WIA-Official/wiasoom.com?style=flat-square" alt="Release"></a>
-  <img src="https://img.shields.io/badge/languages-254-blueviolet?style=flat-square" alt="254 Languages">
+  <img src="https://img.shields.io/badge/languages-88-blueviolet?style=flat-square" alt="88 Languages">
   <img src="https://img.shields.io/badge/plugins-59-green?style=flat-square" alt="59 Plugins">
   <img src="https://img.shields.io/badge/license-Proprietary-blue?style=flat-square" alt="Proprietary License">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platform">
@@ -20,21 +20,21 @@
 <p align="center"><em>SUI (رابط کاربری سووم) — زندگی را به داخل بکشید، AI زنده می‌شود.</em></p>
 
 <p align="center">
-  <a href="#download">دانلود</a> · <a href="https://wiasoom.com">وب‌سایت</a> · <a href="#-whats-never-been-done-before">چه خبر است</a> · <a href="#features">ویژگی‌ها</a> · <a href="#pricing">قیمت‌گذاری</a>
+  <a href="#download">دانلود</a> · <a href="https://wiasoom.com">وب‌سایت</a> · <a href="#-چه-چیزی-آن-را-متفاوت-میکند">چه خبر است</a> · <a href="#features">ویژگی‌ها</a> · <a href="#pricing">قیمت‌گذاری</a>
 </p>
 
 <p align="center">
   🌐 <strong>به زبان خود بخوانید:</strong>
-  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">همه ۲۵۵ زبان →</a>
+  <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.pt-BR.md">Português</a> · <a href="docs/readme/README.sw.md">Kiswahili</a> · <a href="docs/readme/README.bn.md">বাংলা</a> · <a href="docs/readme/README.braille.md">⠺⠊⠁ ⠎⠕⠕⠍ (Braille)</a> · <a href="docs/readme/">همه ۸۸ زبان →</a>
 </p>
 
 ---
 
-## 🔥 چه چیزی هرگز انجام نشده است
+## 🔥 چه چیزی آن را متفاوت می‌کند
 
-### ۱. بارگذاری تصویر، فایل و ویدیو در ترمینال SSH — اولین در جهان
+### ۱. بارگذاری تصویر، فایل و ویدیو در ترمینال SSH
 
-هیچ کلاینت CLI در زمین به شما اجازه نمی‌دهد این کار را انجام دهید. ما این را ساختیم.
+آنچه را می‌بینید به AI نشان دهید — مستقیماً از ترمینال.
 
 یک اسکرین‌شات از یک خطا را در ترمینال SSH خود بچسبانید. یک فایل لاگ را بکشید. یک ویدیو از یک استقرار ناموفق را رها کنید. AI آن را می‌بیند، تحلیل می‌کند و به شما می‌گوید چه مشکلی وجود دارد — همه این‌ها در داخل جلسه ترمینال.
 
@@ -43,7 +43,7 @@
 - **استخراج کلید فریم ویدیو** — ffmpeg ویدیو را فریم به فریم تحلیل می‌کند
 - **همه ۳ ارائه‌دهنده AI** — GPT-4o Vision، Gemini Vision، Claude Vision
 
-این ویژگی هرگز در هیچ کلاینت ترمینالی وجود نداشته است — در هیچ‌جا.
+بدون نیاز به کپی کردن فایل‌ها از سرور — همه چیز در داخل جلسه ترمینال انجام می‌شود.
 
 ### ۲. Arena AI — نبرد چندعاملی
 
@@ -72,9 +72,9 @@ CPU سرور شما در حال اوج‌گیری است. دیسک پر است. 
 | Postman / Bruno | کلاینت API داخلی (REST/GraphQL/WS) | **رایگان** |
 | crontab.guru / Doppler | ویرایشگر کرون بصری + مدیر .env | **رایگان** |
 
-### ۵. این README در ۲۵۵ نسخه وجود دارد
+### ۵. این README در ۸۷ نسخه وجود دارد
 
-۲۵۴ زبان + بریل. شامل زبان‌های بومی و اقلیت. زیرا هر توسعه‌دهنده‌ای در زمین حق دارد درباره ابزارهای خود به زبان خود بخواند.
+۸۶ زبان + بریل. شامل زبان‌های بومی و اقلیت. زیرا هر توسعه‌دهنده‌ای در زمین حق دارد درباره ابزارهای خود به زبان خود بخواند.
 
 ---
 
@@ -127,7 +127,7 @@ CPU سرور شما در حال اوج‌گیری است. دیسک پر است. 
 
 **رابط صوتی** — دستورات را بگویید، پاسخ‌ها را بشنوید. مدیریت سرور بدون دست.
 
-### بارگذاری چندمدلی (اولین در جهان در CLI)
+### بارگذاری چندمدلی در ترمینال
 
 تصاویر را بچسبانید، فایل‌ها را بکشید، ویدیوها را رها کنید — مستقیماً به جلسه ترمینال SSH خود. AI همه چیز را تحلیل می‌کند: اسکرین‌شات‌های خطا، فایل‌های پیکربندی، ویدیوهای استقرار، نمودارهای معماری.
 
@@ -163,7 +163,7 @@ CPU سرور شما در حال اوج‌گیری است. دیسک پر است. 
 
 ### برای همه
 
-**۲۵۴ زبان** — هر زبان، هر اسکریپت، پشتیبانی از RTL. بدون مرز.
+**۸۸ زبان** — هر زبان، هر اسکریپت، پشتیبانی از RTL. بدون مرز.
 
 **دسترس‌پذیری کامل** — خواننده صفحه (ARIA)، خروجی ترمینال بریل، حالت کنتراست بالا، دستورات صوتی، ناوبری با کیبورد، تنظیم اندازه فونت.
 
@@ -189,11 +189,11 @@ AI پاسخ داد: *"بله، می‌توانم صحبت کنم. چه کمکی 
 
 AI پاسخ داد: *"بله، می‌توانم تصاویر را بخوانم! چه نیازی داری؟"*
 
-این دو سوال، که در داخل اپلیکیشن خودم توسط کسی که نمی‌دانست در یک ترمینال CLI چه چیزی "غیرممکن" است پرسیده شد، اولین ترمینال SSH در جهان با بارگذاری تصویر شد.
+این دو سوال، که در داخل اپلیکیشن خودم توسط کسی که نمی‌دانست در یک ترمینال CLI چه چیزی "غیرممکن" است پرسیده شد، به یک ترمینال SSH تبدیل شد که می‌توانید تصاویر، فایل‌ها و ویدیو را در آن بکشید و رها کنید.
 
-۷ روز بعد: بیش از ۵۸,۰۰۰ خط کد. ۵۹ پلاگین. ۲۵۴ زبان. Arena AI. عوامل خودترمیمی.
+۷ روز بعد: بیش از ۵۸,۰۰۰ خط کد. ۵۹ پلاگین. ۸۸ زبان. Arena AI. عوامل خودترمیمی.
 
-توسعه‌دهندگان با تجربه هرگز این را نساخته‌اند — زیرا آن‌ها "می‌دانستند" که تصاویر در ترمینال‌های CLI کار نمی‌کنند. من این را نمی‌دانستم. بنابراین فقط پرسیدم.
+من نمی‌دانستم قرار نیست تصاویر در ترمینال CLI کار کنند. بنابراین فقط پرسیدم.
 
 > *آماده‌سازی ۲ سال طول کشید. ساخت ۱ هفته.*
 > *چوب خشک به مدت ۲ سال انباشته شد. در ۱ ثانیه آتش گرفت.*
@@ -220,7 +220,7 @@ AI پاسخ داد: *"بله، می‌توانم تصاویر را بخوانم!
 | SSH + SFTP + ویرایشگر | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | بارگذاری چندمدلی | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | AI BYOK (نامحدود) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| ۲۵۴ زبان | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ۸۸ زبان | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | دسترس‌پذیری | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | عامل AI / تکمیل خودکار | — | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arena / شورای | ۳۳ آزمایش | BYOK | ✅ | ✅ | ✅ | ✅ |
@@ -254,7 +254,7 @@ Electron · React 18 · TypeScript · xterm.js · Monaco Editor · ssh2 · node-
 
 ## مشارکت
 
-ما از مشارکت‌ها استقبال می‌کنیم! برای راهنماها به [CONTRIBUTING.md](CONTRIBUTING.md) مراجعه کنید.
+WIA SOOM نرم‌افزار اختصاصی (غیرمتن‌باز) است. گزارش اشکال و درخواست ویژگی پذیرفته می‌شود — به [CONTRIBUTING.md](CONTRIBUTING.md) مراجعه کنید.
 
 ---
 
